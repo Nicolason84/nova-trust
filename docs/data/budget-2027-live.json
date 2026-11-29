@@ -1,8 +1,8 @@
 {
   "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
   "version": "2026-09-21",
-  "sequence": 714,
-  "updated_at": "2026-11-29T09:04:48Z",
+  "sequence": 715,
+  "updated_at": "2026-11-29T09:17:53Z",
   "policy": {
     "canonical_mutation": "NEVER_FROM_FINGERPRINT_ALONE",
     "source_change": "EMIT_DELTA_THEN_RECONCILE",
@@ -24,7 +24,7 @@
       "etag": "\"1795921523-gzip\"",
       "last_modified": "Sun, 29 Nov 2026 03:05:23 GMT",
       "digest": "fa50fc55840e1e040e15bd35f1c2dc5d9b8ebbf1f27d65170325f1d12c878336",
-      "checked_at": "2026-11-29T09:04:42Z",
+      "checked_at": "2026-11-29T09:17:47Z",
       "candidate_observations": [
         {
           "needle": "0,9 %",
@@ -56,7 +56,7 @@
       "etag": null,
       "last_modified": null,
       "digest": "3d28853bdd0cc14f05a6e92d2e6ca255bf96222f8d6414d33705cabed29e0e55",
-      "checked_at": "2026-11-29T09:04:42Z",
+      "checked_at": "2026-11-29T09:17:48Z",
       "candidate_observations": [],
       "error": null
     },
@@ -76,8 +76,8 @@
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "digest": "fbaa2fb12451bf5a2e9d05c3e2ca7f19555dd2185b70bf5c2d47dc2c99bfb461",
-      "checked_at": "2026-11-29T09:04:43Z",
+      "digest": "90178fb127c19fc5113ebc80570c548cc62886b5b495f83abfcaf9239bf7f9ef",
+      "checked_at": "2026-11-29T09:17:48Z",
       "candidate_observations": [],
       "error": null
     },
@@ -95,7 +95,7 @@
       "etag": null,
       "last_modified": null,
       "digest": "884ea6f7a2d7c99a8792feb2551a502a4a05f15815a79f5cafba3ad4edd8adce",
-      "checked_at": "2026-11-29T09:04:44Z",
+      "checked_at": "2026-11-29T09:17:49Z",
       "candidate_observations": [],
       "error": null
     },
@@ -106,14 +106,23 @@
       "organ": "MEASURES",
       "claims": [],
       "url": "https://www.igf.gouv.fr/toutes-les-actualites/publication-de-5-revues-de-depenses",
-      "health": "ERROR",
-      "http_status": 503,
-      "etag": null,
-      "last_modified": null,
-      "digest": null,
-      "checked_at": "2026-11-29T09:04:45Z",
-      "candidate_observations": [],
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "health": "OK",
+      "http_status": 200,
+      "etag": "\"1795790095\"",
+      "last_modified": "Fri, 27 Nov 2026 14:34:55 GMT",
+      "digest": "60ced727ef56302c469b97602a7eeaa5bc5dd2fa02ccddbe492460cc5cd10fd9",
+      "checked_at": "2026-11-29T09:17:50Z",
+      "candidate_observations": [
+        {
+          "needle": "151",
+          "snippet": "         \n             \n     Les rapports publiés ces derniers mois portent sur 151 milliards d'euros de dépenses publiques en matière : \n \n de logement social \n de prescriptions en ville et à l'hôpital \n de gestion des déchets ménag"
+        },
+        {
+          "needle": "10",
+          "snippet": "cumentent des pistes d’économies en recettes et en dépenses s’élevant à près de 10 milliards d'euros. \n Ces revues de dépenses visent à améliorer la qualité de la dépense. Les rapports de mission documentent ainsi des économies stru"
+        }
+      ],
+      "error": null
     },
     {
       "id": "EURLEX_EDP",
@@ -128,8 +137,8 @@
       "http_status": 202,
       "etag": null,
       "last_modified": null,
-      "digest": "7e34920a0977412eabb422a7b481913e2a74056470f1219447edf6803de21bd2",
-      "checked_at": "2026-11-29T09:04:46Z",
+      "digest": "854071e6f3cf89c69a919d60c526fbc6359d5f40c5c5e3a0ec9909494ec6af16",
+      "checked_at": "2026-11-29T09:17:51Z",
       "candidate_observations": [],
       "error": null
     },
@@ -149,9 +158,9 @@
       "health": "OK",
       "http_status": 200,
       "etag": null,
-      "last_modified": "Sun, 29 Nov 2026 09:04:47 GMT",
+      "last_modified": "Sun, 29 Nov 2026 09:17:52 GMT",
       "digest": "72e0bf9f33dcfc90928c80c0a4e31f72841ecb311c96880a609d88f66ab086b3",
-      "checked_at": "2026-11-29T09:04:46Z",
+      "checked_at": "2026-11-29T09:17:51Z",
       "candidate_observations": [
         {
           "needle": "54 milliards",
@@ -180,7 +189,7 @@
         "F10",
         "F11"
       ],
-      "at": "2026-11-29T09:04:43Z",
+      "at": "2026-11-29T09:17:48Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     },
     {
@@ -188,8 +197,8 @@
       "kind": "SOURCE_HEALTH_CHANGED",
       "organ": "MEASURES",
       "claims": [],
-      "at": "2026-11-29T09:04:45Z",
-      "detail": "OK → ERROR"
+      "at": "2026-11-29T09:17:50Z",
+      "detail": "ERROR → OK"
     },
     {
       "source_id": "EURLEX_EDP",
@@ -198,45 +207,11 @@
       "claims": [
         "F12"
       ],
-      "at": "2026-11-29T09:04:46Z",
+      "at": "2026-11-29T09:17:51Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     }
   ],
   "events": [
-    {
-      "source_id": "INSEE_APU",
-      "kind": "SOURCE_CHANGED",
-      "organ": "ACCOUNTS",
-      "claims": [
-        "F8",
-        "F9"
-      ],
-      "at": "2026-11-29T00:12:33Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
-    {
-      "source_id": "INSEE_BDM_RSS",
-      "kind": "SOURCE_CHANGED",
-      "organ": "MACRO",
-      "claims": [
-        "F8",
-        "F9",
-        "F10",
-        "F11"
-      ],
-      "at": "2026-11-29T00:12:34Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
-    {
-      "source_id": "DGFIP_SMB",
-      "kind": "SOURCE_CHANGED",
-      "organ": "EXECUTION",
-      "claims": [
-        "F8"
-      ],
-      "at": "2026-11-29T00:12:35Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
     {
       "source_id": "EURLEX_EDP",
       "kind": "SOURCE_CHANGED",
@@ -1118,12 +1093,43 @@
       ],
       "at": "2026-11-29T09:04:46Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
+      "source_id": "INSEE_BDM_RSS",
+      "kind": "SOURCE_CHANGED",
+      "organ": "MACRO",
+      "claims": [
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "at": "2026-11-29T09:17:48Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
+      "source_id": "IGF_REVUES",
+      "kind": "SOURCE_HEALTH_CHANGED",
+      "organ": "MEASURES",
+      "claims": [],
+      "at": "2026-11-29T09:17:50Z",
+      "detail": "ERROR → OK"
+    },
+    {
+      "source_id": "EURLEX_EDP",
+      "kind": "SOURCE_CHANGED",
+      "organ": "RULES",
+      "claims": [
+        "F12"
+      ],
+      "at": "2026-11-29T09:17:51Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     }
   ],
   "summary": {
     "monitored": 7,
-    "healthy": 6,
-    "errors": 1,
+    "healthy": 7,
+    "errors": 0,
     "changed_this_sequence": 3
   }
 }
