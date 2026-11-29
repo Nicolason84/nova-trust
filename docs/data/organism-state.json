@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-11-29T01:47:11Z",
+  "updated_at": "2026-11-29T02:06:30Z",
   "source_sequences": {
-    "budget": 685,
-    "environment": 683,
-    "combined": "685:683"
+    "budget": 686,
+    "environment": 684,
+    "combined": "686:684"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-11-29T01:47:11Z",
-    "strain": 0.1744,
+    "ts": "2026-11-29T02:06:30Z",
+    "strain": 0.1749,
     "vigilance": 0.3667,
-    "asymmetry": 0.1432,
+    "asymmetry": 0.143,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.0992,
+      "energy": 0.1026,
       "finance": 0.0099,
       "logistics": 0.2992,
       "climate": 0.0,
@@ -36,7 +36,7 @@
     "sensor_health": 1.0,
     "blindness": 0.0,
     "active_arms": 1,
-    "source_seq": "685:683"
+    "source_seq": "686:684"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,25 +56,25 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 0.000199,
-      "variance_previous": 3e-05,
-      "lag1_autocorr_recent": 0.152,
-      "slope_recent": -0.001692,
+      "variance_recent": 0.000185,
+      "variance_previous": 2.4e-05,
+      "lag1_autocorr_recent": 0.3577,
+      "slope_recent": -0.003019,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1753,
-      "horizon_4": 0.1773,
-      "band": 0.0232,
+      "next": 0.1752,
+      "horizon_4": 0.1764,
+      "band": 0.0228,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
       {
         "from": "CALM",
         "to": "CALM",
-        "count": 259
+        "count": 260
       },
       {
         "from": "VIGILANT",
@@ -82,14 +82,14 @@
         "count": 252
       },
       {
-        "from": "CALM",
-        "to": "VIGILANT",
-        "count": 80
-      },
-      {
         "from": "VIGILANT",
         "to": "CALM",
         "count": 80
+      },
+      {
+        "from": "CALM",
+        "to": "VIGILANT",
+        "count": 79
       }
     ]
   },
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-09-21T21:02:54Z",
-      "strain": 0.1504,
-      "vigilance": 0.3667,
-      "asymmetry": 0.1377,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.3667,
-        "energy": 0.1103,
-        "finance": 0.0063,
-        "logistics": 0.1481,
-        "climate": 0.0,
-        "health": 0.0108,
-        "geopolitics": 0.0167
-      },
-      "regime": "CALM",
-      "top_arm": "budget",
-      "heart_rate_visual": 64,
-      "respiration_visual": 11.5,
-      "contraction": 0.228,
-      "luminance": 0.828,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "14:12"
-    },
     {
       "ts": "2026-09-22T00:05:24Z",
       "strain": 0.1715,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 1,
       "source_seq": "685:683"
+    },
+    {
+      "ts": "2026-11-29T02:06:30Z",
+      "strain": 0.1749,
+      "vigilance": 0.3667,
+      "asymmetry": 0.143,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.1026,
+        "finance": 0.0099,
+        "logistics": 0.2992,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.0507
+      },
+      "regime": "CALM",
+      "top_arm": "budget",
+      "heart_rate_visual": 66,
+      "respiration_visual": 11.7,
+      "contraction": 0.246,
+      "luminance": 0.816,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 1,
+      "source_seq": "686:684"
     }
   ]
 }
