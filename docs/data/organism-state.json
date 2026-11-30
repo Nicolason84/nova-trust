@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-11-30T03:06:43Z",
+  "updated_at": "2026-11-30T03:23:59Z",
   "source_sequences": {
-    "budget": 785,
-    "environment": 783,
-    "combined": "785:783"
+    "budget": 786,
+    "environment": 784,
+    "combined": "786:784"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-11-30T03:06:43Z",
-    "strain": 0.1802,
+    "ts": "2026-11-30T03:23:59Z",
+    "strain": 0.1783,
     "vigilance": 0.3667,
-    "asymmetry": 0.1419,
+    "asymmetry": 0.1421,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.1412,
+      "energy": 0.128,
       "finance": 0.0099,
       "logistics": 0.2984,
       "climate": 0.0,
@@ -30,13 +30,13 @@
     "regime": "CALM",
     "top_arm": "budget",
     "heart_rate_visual": 66,
-    "respiration_visual": 11.8,
-    "contraction": 0.25,
-    "luminance": 0.814,
-    "sensor_health": 1.0,
-    "blindness": 0.0,
+    "respiration_visual": 11.7,
+    "contraction": 0.248,
+    "luminance": 0.806,
+    "sensor_health": 0.9333,
+    "blindness": 0.0667,
     "active_arms": 1,
-    "source_seq": "785:783"
+    "source_seq": "786:784"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,17 +56,17 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 3.9e-05,
-      "variance_previous": 0.000468,
-      "lag1_autocorr_recent": 0.0802,
-      "slope_recent": 0.000675,
+      "variance_recent": 2.8e-05,
+      "variance_previous": 0.000455,
+      "lag1_autocorr_recent": 0.7271,
+      "slope_recent": 0.001927,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1782,
-      "horizon_4": 0.1788,
+      "next": 0.1781,
+      "horizon_4": 0.1782,
       "band": 0.0311,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
@@ -74,7 +74,7 @@
       {
         "from": "CALM",
         "to": "CALM",
-        "count": 330
+        "count": 331
       },
       {
         "from": "VIGILANT",
@@ -82,19 +82,19 @@
         "count": 178
       },
       {
-        "from": "VIGILANT",
-        "to": "CALM",
-        "count": 82
-      },
-      {
         "from": "CALM",
         "to": "VIGILANT",
+        "count": 81
+      },
+      {
+        "from": "VIGILANT",
+        "to": "CALM",
         "count": 81
       }
     ]
   },
   "control_readiness": {
-    "sensor_coverage": 1.0,
+    "sensor_coverage": 0.9333,
     "mathematical_observability": "UNPROVEN",
     "dynamic_edges_validated": 0,
     "actuators_validated": 0,
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-10-10T20:38:26Z",
-      "strain": 0.1975,
-      "vigilance": 0.5857,
-      "asymmetry": 0.1925,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.5857,
-        "energy": 0.1758,
-        "finance": 0.0111,
-        "logistics": 0.1447,
-        "climate": 0.0,
-        "health": 0.0108,
-        "geopolitics": 0.0212
-      },
-      "regime": "VIGILANT",
-      "top_arm": "budget",
-      "heart_rate_visual": 70,
-      "respiration_visual": 13.7,
-      "contraction": 0.262,
-      "luminance": 0.797,
-      "sensor_health": 0.9333,
-      "blindness": 0.0667,
-      "active_arms": 1,
-      "source_seq": "114:112"
-    },
     {
       "ts": "2026-10-10T23:49:48Z",
       "strain": 0.1608,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 1,
       "source_seq": "785:783"
+    },
+    {
+      "ts": "2026-11-30T03:23:59Z",
+      "strain": 0.1783,
+      "vigilance": 0.3667,
+      "asymmetry": 0.1421,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.128,
+        "finance": 0.0099,
+        "logistics": 0.2984,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.0507
+      },
+      "regime": "CALM",
+      "top_arm": "budget",
+      "heart_rate_visual": 66,
+      "respiration_visual": 11.7,
+      "contraction": 0.248,
+      "luminance": 0.806,
+      "sensor_health": 0.9333,
+      "blindness": 0.0667,
+      "active_arms": 1,
+      "source_seq": "786:784"
     }
   ]
 }
