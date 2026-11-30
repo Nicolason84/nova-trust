@@ -1,7 +1,7 @@
 {
   "schema": "OJO_FRANCE_ORGANISM_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-11-30T15:33:38Z",
+  "updated_at": "2026-11-30T15:47:51Z",
   "identity": {
     "name": "France",
     "type": "DISTRIBUTED_TERRITORIAL_ORGANISM",
@@ -467,17 +467,17 @@
       "early_warning": {
         "status": "NO_GENERIC_WARNING",
         "samples": 672,
-        "variance_recent": 0.000141,
-        "variance_previous": 0.00023,
-        "lag1_autocorr_recent": 0.1177,
-        "slope_recent": -0.003352,
+        "variance_recent": 0.000212,
+        "variance_previous": 0.00025,
+        "lag1_autocorr_recent": 0.6358,
+        "slope_recent": -0.004673,
         "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
       },
       "prediction": {
         "status": "EXPLORATORY",
         "samples": 672,
-        "next": 0.1862,
-        "horizon_4": 0.1862,
+        "next": 0.1783,
+        "horizon_4": 0.1769,
         "band": 0.0305,
         "note": "Projection de dynamique du score visuel, pas une prévision économique."
       },
@@ -485,7 +485,7 @@
         {
           "from": "CALM",
           "to": "CALM",
-          "count": 346
+          "count": 347
         },
         {
           "from": "VIGILANT",
@@ -493,14 +493,14 @@
           "count": 171
         },
         {
-          "from": "CALM",
-          "to": "VIGILANT",
-          "count": 77
-        },
-        {
           "from": "VIGILANT",
           "to": "CALM",
           "count": 77
+        },
+        {
+          "from": "CALM",
+          "to": "VIGILANT",
+          "count": 76
         }
       ]
     },
@@ -521,7 +521,7 @@
     }
   },
   "environment": {
-    "sequence": 831,
+    "sequence": 832,
     "summary": {
       "sources": 8,
       "healthy": 7,
