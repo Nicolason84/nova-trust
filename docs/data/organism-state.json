@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-11-30T06:37:41Z",
+  "updated_at": "2026-11-30T07:00:49Z",
   "source_sequences": {
-    "budget": 798,
-    "environment": 796,
-    "combined": "798:796"
+    "budget": 799,
+    "environment": 797,
+    "combined": "799:797"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-11-30T06:37:41Z",
-    "strain": 0.1811,
+    "ts": "2026-11-30T07:00:49Z",
+    "strain": 0.1728,
     "vigilance": 0.3667,
-    "asymmetry": 0.1419,
+    "asymmetry": 0.1436,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.1476,
+      "energy": 0.0884,
       "finance": 0.0099,
       "logistics": 0.2984,
       "climate": 0.0,
@@ -30,13 +30,13 @@
     "regime": "CALM",
     "top_arm": "budget",
     "heart_rate_visual": 66,
-    "respiration_visual": 11.8,
-    "contraction": 0.25,
-    "luminance": 0.813,
+    "respiration_visual": 11.7,
+    "contraction": 0.244,
+    "luminance": 0.817,
     "sensor_health": 1.0,
     "blindness": 0.0,
     "active_arms": 1,
-    "source_seq": "798:796"
+    "source_seq": "799:797"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,30 +56,30 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 1.6e-05,
+      "variance_recent": 2.3e-05,
       "variance_previous": 2.5e-05,
-      "lag1_autocorr_recent": -0.3369,
-      "slope_recent": 0.000171,
+      "lag1_autocorr_recent": -0.0934,
+      "slope_recent": -0.001126,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1824,
-      "horizon_4": 0.1831,
-      "band": 0.0091,
+      "next": 0.1788,
+      "horizon_4": 0.1785,
+      "band": 0.0097,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
       {
         "from": "CALM",
         "to": "CALM",
-        "count": 343
+        "count": 344
       },
       {
         "from": "VIGILANT",
         "to": "VIGILANT",
-        "count": 167
+        "count": 166
       },
       {
         "from": "VIGILANT",
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-10-13T21:50:30Z",
-      "strain": 0.1683,
-      "vigilance": 0.55,
-      "asymmetry": 0.1881,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.55,
-        "energy": 0.0123,
-        "finance": 0.0123,
-        "logistics": 0.1409,
-        "climate": 0.0,
-        "health": 0.0108,
-        "geopolitics": 0.0223
-      },
-      "regime": "VIGILANT",
-      "top_arm": "budget",
-      "heart_rate_visual": 67,
-      "respiration_visual": 13.1,
-      "contraction": 0.241,
-      "luminance": 0.819,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "127:125"
-    },
     {
       "ts": "2026-10-14T00:48:34Z",
       "strain": 0.1841,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 1,
       "source_seq": "798:796"
+    },
+    {
+      "ts": "2026-11-30T07:00:49Z",
+      "strain": 0.1728,
+      "vigilance": 0.3667,
+      "asymmetry": 0.1436,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.0884,
+        "finance": 0.0099,
+        "logistics": 0.2984,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.0507
+      },
+      "regime": "CALM",
+      "top_arm": "budget",
+      "heart_rate_visual": 66,
+      "respiration_visual": 11.7,
+      "contraction": 0.244,
+      "luminance": 0.817,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 1,
+      "source_seq": "799:797"
     }
   ]
 }
