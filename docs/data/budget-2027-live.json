@@ -1,8 +1,8 @@
 {
   "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
   "version": "2026-09-21",
-  "sequence": 834,
-  "updated_at": "2026-11-30T15:47:14Z",
+  "sequence": 835,
+  "updated_at": "2026-11-30T16:05:32Z",
   "policy": {
     "canonical_mutation": "NEVER_FROM_FINGERPRINT_ALONE",
     "source_change": "EMIT_DELTA_THEN_RECONCILE",
@@ -21,10 +21,10 @@
       "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-intermediaires-septembre-2026",
       "health": "OK",
       "http_status": 200,
-      "etag": "\"1796053629-gzip\"",
-      "last_modified": "Mon, 30 Nov 2026 15:47:09 GMT",
-      "digest": "fa50fc55840e1e040e15bd35f1c2dc5d9b8ebbf1f27d65170325f1d12c878336",
-      "checked_at": "2026-11-30T15:47:08Z",
+      "etag": "\"1796054273-gzip\"",
+      "last_modified": "Mon, 30 Nov 2026 15:57:53 GMT",
+      "digest": "23e9ed763634fd92d35aa6b8b2745cbb69d6c21b8e897dbb8f23bd0016587cb7",
+      "checked_at": "2026-11-30T16:05:25Z",
       "candidate_observations": [
         {
           "needle": "0,9 %",
@@ -56,7 +56,7 @@
       "etag": null,
       "last_modified": null,
       "digest": "9ece678d4425d05e188a265163fe861f0b764c1bc556dbe705e46133f5513f89",
-      "checked_at": "2026-11-30T15:47:10Z",
+      "checked_at": "2026-11-30T16:05:26Z",
       "candidate_observations": [],
       "error": null
     },
@@ -76,8 +76,8 @@
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "digest": "6b4a5256a9395b816efac33e0aaa952edfd243da9e600f159f8f609d6883d9ae",
-      "checked_at": "2026-11-30T15:47:10Z",
+      "digest": "2a20ac9d2b6aa887173e9700eb14eacd950e9cd789c4ca508a4e070d9cba0f2b",
+      "checked_at": "2026-11-30T16:05:27Z",
       "candidate_observations": [],
       "error": null
     },
@@ -95,7 +95,7 @@
       "etag": null,
       "last_modified": null,
       "digest": "e7c0eef812839367d939064c8f2929875454d3c296622c64a933165c27f650eb",
-      "checked_at": "2026-11-30T15:47:11Z",
+      "checked_at": "2026-11-30T16:05:28Z",
       "candidate_observations": [],
       "error": null
     },
@@ -111,7 +111,7 @@
       "etag": "\"1795790095\"",
       "last_modified": "Fri, 27 Nov 2026 14:34:55 GMT",
       "digest": "60ced727ef56302c469b97602a7eeaa5bc5dd2fa02ccddbe492460cc5cd10fd9",
-      "checked_at": "2026-11-30T15:47:11Z",
+      "checked_at": "2026-11-30T16:05:28Z",
       "candidate_observations": [
         {
           "needle": "151",
@@ -137,8 +137,8 @@
       "http_status": 202,
       "etag": null,
       "last_modified": null,
-      "digest": "e4c6426da4ebb7b4d85dd0641a30067d2db05287e31828067f485bc82a0108dd",
-      "checked_at": "2026-11-30T15:47:12Z",
+      "digest": "b3b27b6d90f00613a2ec94b1e81f42b069c30e68f70fd6a1b73e9d934bf455fa",
+      "checked_at": "2026-11-30T16:05:29Z",
       "candidate_observations": [],
       "error": null
     },
@@ -158,9 +158,9 @@
       "health": "OK",
       "http_status": 200,
       "etag": null,
-      "last_modified": "Mon, 30 Nov 2026 15:47:13 GMT",
+      "last_modified": "Mon, 30 Nov 2026 16:05:32 GMT",
       "digest": "40e3cea9b255f5136c942147c6d814332e0051cd4de70f9e40ace0068a61364f",
-      "checked_at": "2026-11-30T15:47:12Z",
+      "checked_at": "2026-11-30T16:05:30Z",
       "candidate_observations": [
         {
           "needle": "54 milliards",
@@ -180,6 +180,17 @@
   ],
   "material_changes": [
     {
+      "source_id": "BDF_SEPT_2026",
+      "kind": "SOURCE_CHANGED",
+      "organ": "MACRO",
+      "claims": [
+        "F10",
+        "F11"
+      ],
+      "at": "2026-11-30T16:05:25Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
       "source_id": "INSEE_BDM_RSS",
       "kind": "SOURCE_CHANGED",
       "organ": "MACRO",
@@ -189,7 +200,7 @@
         "F10",
         "F11"
       ],
-      "at": "2026-11-30T15:47:10Z",
+      "at": "2026-11-30T16:05:27Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     },
     {
@@ -199,44 +210,11 @@
       "claims": [
         "F12"
       ],
-      "at": "2026-11-30T15:47:12Z",
+      "at": "2026-11-30T16:05:29Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     }
   ],
   "events": [
-    {
-      "source_id": "EURLEX_EDP",
-      "kind": "SOURCE_CHANGED",
-      "organ": "RULES",
-      "claims": [
-        "F12"
-      ],
-      "at": "2026-11-30T08:46:54Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
-    {
-      "source_id": "INSEE_BDM_RSS",
-      "kind": "SOURCE_CHANGED",
-      "organ": "MACRO",
-      "claims": [
-        "F8",
-        "F9",
-        "F10",
-        "F11"
-      ],
-      "at": "2026-11-30T09:06:47Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
-    {
-      "source_id": "EURLEX_EDP",
-      "kind": "SOURCE_CHANGED",
-      "organ": "RULES",
-      "claims": [
-        "F12"
-      ],
-      "at": "2026-11-30T09:06:50Z",
-      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
-    },
     {
       "source_id": "INSEE_BDM_RSS",
       "kind": "SOURCE_CHANGED",
@@ -1117,12 +1095,46 @@
       ],
       "at": "2026-11-30T15:47:12Z",
       "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
+      "source_id": "BDF_SEPT_2026",
+      "kind": "SOURCE_CHANGED",
+      "organ": "MACRO",
+      "claims": [
+        "F10",
+        "F11"
+      ],
+      "at": "2026-11-30T16:05:25Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
+      "source_id": "INSEE_BDM_RSS",
+      "kind": "SOURCE_CHANGED",
+      "organ": "MACRO",
+      "claims": [
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "at": "2026-11-30T16:05:27Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
+    },
+    {
+      "source_id": "EURLEX_EDP",
+      "kind": "SOURCE_CHANGED",
+      "organ": "RULES",
+      "claims": [
+        "F12"
+      ],
+      "at": "2026-11-30T16:05:29Z",
+      "detail": "Public source fingerprint changed; canonical claims require reconciliation before mutation."
     }
   ],
   "summary": {
     "monitored": 7,
     "healthy": 7,
     "errors": 0,
-    "changed_this_sequence": 2
+    "changed_this_sequence": 3
   }
 }
