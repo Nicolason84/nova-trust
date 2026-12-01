@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-01T22:47:49Z",
+  "updated_at": "2026-12-01T23:05:21Z",
   "source_sequences": {
-    "budget": 946,
-    "environment": 944,
-    "combined": "946:944"
+    "budget": 947,
+    "environment": 945,
+    "combined": "947:945"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,16 +13,16 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-12-01T22:47:49Z",
-    "strain": 0.1388,
+    "ts": "2026-12-01T23:05:21Z",
+    "strain": 0.1278,
     "vigilance": 0.32,
-    "asymmetry": 0.1168,
+    "asymmetry": 0.1224,
     "arms": {
       "macro": 0.32,
       "budget": 0.1833,
-      "energy": 0.0863,
+      "energy": 0.0078,
       "finance": 0.0075,
-      "logistics": 0.2815,
+      "logistics": 0.2811,
       "climate": 0.0,
       "health": 0.0435,
       "geopolitics": 0.049
@@ -30,13 +30,13 @@
     "regime": "CALM",
     "top_arm": "macro",
     "heart_rate_visual": 62,
-    "respiration_visual": 11.0,
-    "contraction": 0.22,
-    "luminance": 0.833,
+    "respiration_visual": 10.9,
+    "contraction": 0.212,
+    "luminance": 0.839,
     "sensor_health": 1.0,
     "blindness": 0.0,
     "active_arms": 0,
-    "source_seq": "946:944"
+    "source_seq": "947:945"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,30 +56,30 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 0.000164,
-      "variance_previous": 8.8e-05,
-      "lag1_autocorr_recent": 0.1332,
-      "slope_recent": -0.003733,
+      "variance_recent": 0.000206,
+      "variance_previous": 9.8e-05,
+      "lag1_autocorr_recent": 0.214,
+      "slope_recent": -0.004748,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1419,
-      "horizon_4": 0.1346,
-      "band": 0.0258,
+      "next": 0.1356,
+      "horizon_4": 0.1269,
+      "band": 0.0233,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
       {
         "from": "CALM",
         "to": "CALM",
-        "count": 402
+        "count": 403
       },
       {
         "from": "VIGILANT",
         "to": "VIGILANT",
-        "count": 102
+        "count": 101
       },
       {
         "from": "VIGILANT",
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-11-11T03:00:21Z",
-      "strain": 0.1832,
-      "vigilance": 0.55,
-      "asymmetry": 0.1797,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.55,
-        "energy": 0.0687,
-        "finance": 0.0111,
-        "logistics": 0.1462,
-        "climate": 0.0,
-        "health": 0.0435,
-        "geopolitics": 0.0516
-      },
-      "regime": "VIGILANT",
-      "top_arm": "budget",
-      "heart_rate_visual": 69,
-      "respiration_visual": 13.3,
-      "contraction": 0.252,
-      "luminance": 0.812,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "275:273"
-    },
     {
       "ts": "2026-11-11T10:37:35Z",
       "strain": 0.1879,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 0,
       "source_seq": "946:944"
+    },
+    {
+      "ts": "2026-12-01T23:05:21Z",
+      "strain": 0.1278,
+      "vigilance": 0.32,
+      "asymmetry": 0.1224,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.1833,
+        "energy": 0.0078,
+        "finance": 0.0075,
+        "logistics": 0.2811,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.049
+      },
+      "regime": "CALM",
+      "top_arm": "macro",
+      "heart_rate_visual": 62,
+      "respiration_visual": 10.9,
+      "contraction": 0.212,
+      "luminance": 0.839,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 0,
+      "source_seq": "947:945"
     }
   ]
 }
