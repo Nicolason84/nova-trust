@@ -1,7 +1,7 @@
 {
   "schema": "OJO_FRANCE_ORGANISM_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-02T02:42:47Z",
+  "updated_at": "2026-12-02T02:54:43Z",
   "identity": {
     "name": "France",
     "type": "DISTRIBUTED_TERRITORIAL_ORGANISM",
@@ -438,7 +438,7 @@
     "vigilance": 0.32,
     "heart_rate_visual": 62,
     "respiration_visual": 10.9,
-    "sensor_health": 0.9333,
+    "sensor_health": 1.0,
     "systems": {
       "macro": 0.32,
       "budget": 0.1833,
@@ -457,25 +457,25 @@
       "early_warning": {
         "status": "NO_GENERIC_WARNING",
         "samples": 672,
-        "variance_recent": 0.000724,
-        "variance_previous": 0.00017,
-        "lag1_autocorr_recent": -0.2327,
-        "slope_recent": -0.002331,
+        "variance_recent": 0.000727,
+        "variance_previous": 5.6e-05,
+        "lag1_autocorr_recent": 0.1657,
+        "slope_recent": -0.007087,
         "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
       },
       "prediction": {
         "status": "EXPLORATORY",
         "samples": 672,
-        "next": 0.145,
-        "horizon_4": 0.1468,
-        "band": 0.0498,
+        "next": 0.1394,
+        "horizon_4": 0.1417,
+        "band": 0.0496,
         "note": "Projection de dynamique du score visuel, pas une prévision économique."
       },
       "regime_transitions": [
         {
           "from": "CALM",
           "to": "CALM",
-          "count": 409
+          "count": 410
         },
         {
           "from": "VIGILANT",
@@ -483,19 +483,19 @@
           "count": 93
         },
         {
-          "from": "VIGILANT",
-          "to": "CALM",
-          "count": 85
-        },
-        {
           "from": "CALM",
           "to": "VIGILANT",
+          "count": 84
+        },
+        {
+          "from": "VIGILANT",
+          "to": "CALM",
           "count": 84
         }
       ]
     },
     "control_readiness": {
-      "sensor_coverage": 0.9333,
+      "sensor_coverage": 1.0,
       "mathematical_observability": "UNPROVEN",
       "dynamic_edges_validated": 0,
       "actuators_validated": 0,
@@ -511,11 +511,11 @@
     }
   },
   "environment": {
-    "sequence": 955,
+    "sequence": 956,
     "summary": {
       "sources": 8,
-      "healthy": 7,
-      "errors": 1,
+      "healthy": 8,
+      "errors": 0,
       "current_events": 362,
       "new_events": 112
     },
