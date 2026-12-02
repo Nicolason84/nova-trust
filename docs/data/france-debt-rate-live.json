@@ -1,9 +1,9 @@
 {
   "schema": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
   "version": "2026-10-02.7",
-  "snapshot_id": "OJO-D128D6966514B8FC",
-  "sequence": 139,
-  "updated_at": "2026-12-02T09:27:13Z",
+  "snapshot_id": "OJO-0DAE98DE6C76B1C0",
+  "sequence": 140,
+  "updated_at": "2026-12-02T12:38:57Z",
   "policy": {
     "political_recommendation": "NONE",
     "market_yield_is_not_whole_debt_cost": true,
@@ -29,50 +29,50 @@
     "plf2026_end_2026_10y_assumption_pct": 3.8,
     "debt_charge_2027_bne": 72.9,
     "debt_charge_2026_bne": 62.6,
-    "tec10_pct": 4.669,
-    "tec10_date": "2026-12-01",
-    "tec10_vs_plf_assumption_bps": 86.9,
-    "yield_curve_date": "2026-12-01",
+    "tec10_pct": 4.686,
+    "tec10_date": "2026-12-02",
+    "tec10_vs_plf_assumption_bps": 88.6,
+    "yield_curve_date": "2026-12-02",
     "yield_curve": [
       {
         "tenor_years": 1,
-        "rate_pct": 3.355
+        "rate_pct": 3.378
       },
       {
         "tenor_years": 2,
-        "rate_pct": 3.487
+        "rate_pct": 3.537
       },
       {
         "tenor_years": 3,
-        "rate_pct": 3.715
+        "rate_pct": 3.756
       },
       {
         "tenor_years": 5,
-        "rate_pct": 4.029
+        "rate_pct": 4.058
       },
       {
         "tenor_years": 7,
-        "rate_pct": 4.338
+        "rate_pct": 4.35
       },
       {
         "tenor_years": 10,
-        "rate_pct": 4.669
+        "rate_pct": 4.686
       },
       {
         "tenor_years": 15,
-        "rate_pct": 4.998
+        "rate_pct": 5.003
       },
       {
         "tenor_years": 20,
-        "rate_pct": 5.145
+        "rate_pct": 5.158
       },
       {
         "tenor_years": 25,
-        "rate_pct": 5.147
+        "rate_pct": 5.152
       },
       {
         "tenor_years": 30,
-        "rate_pct": 5.275
+        "rate_pct": 5.285
       }
     ]
   },
@@ -289,48 +289,6 @@
     "dataset_rows": 214
   },
   "curve_history": [
-    {
-      "date": "2026-06-17",
-      "captured_at": "2026-10-02T02:59:27Z",
-      "curve": [
-        {
-          "tenor_years": 2,
-          "rate_pct": 2.71
-        },
-        {
-          "tenor_years": 3,
-          "rate_pct": 2.78
-        },
-        {
-          "tenor_years": 5,
-          "rate_pct": 2.99
-        },
-        {
-          "tenor_years": 7,
-          "rate_pct": 3.26
-        },
-        {
-          "tenor_years": 10,
-          "rate_pct": 3.62
-        },
-        {
-          "tenor_years": 15,
-          "rate_pct": 3.97
-        },
-        {
-          "tenor_years": 20,
-          "rate_pct": 4.19
-        },
-        {
-          "tenor_years": 25,
-          "rate_pct": 4.33
-        },
-        {
-          "tenor_years": 30,
-          "rate_pct": 4.44
-        }
-      ]
-    },
     {
       "date": "2026-06-18",
       "captured_at": "2026-10-02T02:59:27Z",
@@ -5488,111 +5446,156 @@
           "rate_pct": 5.275
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "captured_at": "2026-12-02T12:38:57Z",
+      "curve": [
+        {
+          "tenor_years": 1,
+          "rate_pct": 3.378
+        },
+        {
+          "tenor_years": 2,
+          "rate_pct": 3.537
+        },
+        {
+          "tenor_years": 3,
+          "rate_pct": 3.756
+        },
+        {
+          "tenor_years": 5,
+          "rate_pct": 4.058
+        },
+        {
+          "tenor_years": 7,
+          "rate_pct": 4.35
+        },
+        {
+          "tenor_years": 10,
+          "rate_pct": 4.686
+        },
+        {
+          "tenor_years": 15,
+          "rate_pct": 5.003
+        },
+        {
+          "tenor_years": 20,
+          "rate_pct": 5.158
+        },
+        {
+          "tenor_years": 25,
+          "rate_pct": 5.152
+        },
+        {
+          "tenor_years": 30,
+          "rate_pct": 5.285
+        }
+      ]
     }
   ],
   "curve_regime_memory": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "regime": "MIXED_OR_STABLE",
-    "daily_mean_move_bps": 2.7,
-    "daily_dispersion_bps": 0.9,
-    "short_vs_long_bps": 0.1,
+    "daily_mean_move_bps": 2.0,
+    "daily_dispersion_bps": 1.4,
+    "short_vs_long_bps": -2.8,
     "horizon_changes_bps": {
       "1d": {
         "days_requested": 1,
         "available": true,
-        "from_date": "2026-11-30",
-        "to_date": "2026-12-01",
+        "from_date": "2026-12-01",
+        "to_date": "2026-12-02",
         "actual_days": 1,
         "changes_bps": {
-          "1": 3.9,
-          "2": 2.1,
-          "3": 2.2,
-          "5": 2.2,
-          "7": 2.0,
-          "10": 1.8,
-          "15": 1.8,
-          "20": 2.7,
-          "25": 3.8,
-          "30": 4.1
+          "1": 2.3,
+          "2": 5.0,
+          "3": 4.1,
+          "5": 2.9,
+          "7": 1.2,
+          "10": 1.7,
+          "15": 0.5,
+          "20": 1.3,
+          "25": 0.5,
+          "30": 1.0
         }
       },
       "7d": {
         "days_requested": 7,
         "available": true,
-        "from_date": "2026-11-24",
-        "to_date": "2026-12-01",
+        "from_date": "2026-11-25",
+        "to_date": "2026-12-02",
         "actual_days": 7,
         "changes_bps": {
-          "1": 0.7,
-          "2": -6.8,
-          "3": -8.5,
-          "5": -11.7,
-          "7": -11.4,
-          "10": -9.7,
-          "15": -8.5,
-          "20": -6.7,
-          "25": -4.4,
-          "30": -3.8
+          "1": 6.0,
+          "2": 0.6,
+          "3": 0.1,
+          "5": -4.0,
+          "7": -5.9,
+          "10": -4.5,
+          "15": -6.2,
+          "20": -4.4,
+          "25": -3.5,
+          "30": -2.9
         }
       },
       "30d": {
         "days_requested": 30,
         "available": true,
-        "from_date": "2026-10-30",
-        "to_date": "2026-12-01",
-        "actual_days": 32,
+        "from_date": "2026-11-02",
+        "to_date": "2026-12-02",
+        "actual_days": 30,
         "changes_bps": {
-          "1": -0.9,
-          "2": -19.4,
-          "3": -19.5,
-          "5": -26.1,
-          "7": -26.3,
-          "10": -26.1,
-          "15": -21.2,
-          "20": -18.2,
-          "25": -13.6,
-          "30": -15.2
+          "2": -12.9,
+          "3": -13.7,
+          "5": -21.7,
+          "7": -22.6,
+          "10": -22.3,
+          "15": -18.6,
+          "20": -14.8,
+          "25": -9.2,
+          "30": -12.2
         }
       },
       "90d": {
         "days_requested": 90,
         "available": true,
-        "from_date": "2026-09-02",
-        "to_date": "2026-12-01",
+        "from_date": "2026-09-03",
+        "to_date": "2026-12-02",
         "actual_days": 90,
         "changes_bps": {
-          "2": 30.5,
-          "3": 40.3,
-          "5": 44.7,
-          "7": 46.7,
-          "10": 43.0,
-          "15": 43.2,
-          "20": 36.7,
-          "25": 25.6,
-          "30": 28.9
+          "2": 37.9,
+          "3": 48.5,
+          "5": 50.4,
+          "7": 50.7,
+          "10": 47.2,
+          "15": 45.5,
+          "20": 40.2,
+          "25": 27.9,
+          "30": 32.1
         }
       }
     },
     "similar_historical_configurations": [
       {
+        "date": "2026-12-01",
+        "shape_rmse_bps": 1.5
+      },
+      {
         "date": "2026-11-30",
-        "shape_rmse_bps": 1.2
+        "shape_rmse_bps": 1.9
       },
       {
         "date": "2026-09-29",
-        "shape_rmse_bps": 2.4
+        "shape_rmse_bps": 2.2
+      },
+      {
+        "date": "2026-09-28",
+        "shape_rmse_bps": 2.6
       },
       {
         "date": "2026-09-30",
-        "shape_rmse_bps": 2.4
-      },
-      {
-        "date": "2026-11-26",
-        "shape_rmse_bps": 3.3
-      },
-      {
-        "date": "2026-11-25",
-        "shape_rmse_bps": 3.4
+        "shape_rmse_bps": 2.8
       }
     ],
     "method": "Descriptive curve-shape comparison; no causal attribution and no forecast.",
@@ -5601,51 +5604,6 @@
   "decision_delta": {
     "status": "MATERIAL_CHANGE",
     "previous_state": {
-      "date": "2026-11-30",
-      "curve": [
-        {
-          "tenor_years": 1,
-          "rate_pct": 3.316
-        },
-        {
-          "tenor_years": 2,
-          "rate_pct": 3.466
-        },
-        {
-          "tenor_years": 3,
-          "rate_pct": 3.693
-        },
-        {
-          "tenor_years": 5,
-          "rate_pct": 4.007
-        },
-        {
-          "tenor_years": 7,
-          "rate_pct": 4.318
-        },
-        {
-          "tenor_years": 10,
-          "rate_pct": 4.651
-        },
-        {
-          "tenor_years": 15,
-          "rate_pct": 4.98
-        },
-        {
-          "tenor_years": 20,
-          "rate_pct": 5.118
-        },
-        {
-          "tenor_years": 25,
-          "rate_pct": 5.109
-        },
-        {
-          "tenor_years": 30,
-          "rate_pct": 5.234
-        }
-      ]
-    },
-    "current_state": {
       "date": "2026-12-01",
       "curve": [
         {
@@ -5690,22 +5648,67 @@
         }
       ]
     },
+    "current_state": {
+      "date": "2026-12-02",
+      "curve": [
+        {
+          "tenor_years": 1,
+          "rate_pct": 3.378
+        },
+        {
+          "tenor_years": 2,
+          "rate_pct": 3.537
+        },
+        {
+          "tenor_years": 3,
+          "rate_pct": 3.756
+        },
+        {
+          "tenor_years": 5,
+          "rate_pct": 4.058
+        },
+        {
+          "tenor_years": 7,
+          "rate_pct": 4.35
+        },
+        {
+          "tenor_years": 10,
+          "rate_pct": 4.686
+        },
+        {
+          "tenor_years": 15,
+          "rate_pct": 5.003
+        },
+        {
+          "tenor_years": 20,
+          "rate_pct": 5.158
+        },
+        {
+          "tenor_years": 25,
+          "rate_pct": 5.152
+        },
+        {
+          "tenor_years": 30,
+          "rate_pct": 5.285
+        }
+      ]
+    },
     "delta_bps": {
-      "1": 3.9,
-      "2": 2.1,
-      "3": 2.2,
-      "5": 2.2,
-      "7": 2.0,
-      "10": 1.8,
-      "15": 1.8,
-      "20": 2.7,
-      "25": 3.8,
-      "30": 4.1
+      "1": 2.3,
+      "2": 5.0,
+      "3": 4.1,
+      "5": 2.9,
+      "7": 1.2,
+      "10": 1.7,
+      "15": 0.5,
+      "20": 1.3,
+      "25": 0.5,
+      "30": 1.0
     },
     "transmission_channel": "Yield curve → new issuance/refinancing → portfolio average cost → interest charge over time.",
     "possible_impact": "Directional exposure may change if the move persists and reaches maturities that must be financed; no automatic budget amount is inferred from TEC10 alone.",
     "curve_regime": "MIXED_OR_STABLE",
-    "confidence": "LIVE_VERIFIED",
+    "confidence": "CROSSCHECKED",
     "what_requires_review": [
       "Persistence of the observed curve move.",
       "Maturity stock actually exposed after buybacks and indexation.",
@@ -5761,11 +5764,11 @@
       "claim_id": "TEC10",
       "label": "TEC10 observé",
       "type": "OBSERVED",
-      "value": 4.669,
+      "value": 4.686,
       "unit": "pct",
-      "date": "2026-12-01",
-      "state": "LIVE_VERIFIED",
-      "confidence": "MEDIUM",
+      "date": "2026-12-02",
+      "state": "CROSSCHECKED",
+      "confidence": "HIGH",
       "source_ids": [
         "BDF_TEC",
         "BDF_WEBSTAT"
@@ -5775,7 +5778,7 @@
       "organ_id": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
       "output_id": "EXECUTIVE_OUTPUT",
       "metric_id": "TEC10",
-      "observation_id": "TEC10:798987d869496a2766ab",
+      "observation_id": "TEC10:4f3e4c05ad0c587d3de6",
       "transformation_id": "SOURCE_OBSERVATION_IDENTITY",
       "scenario_id": null,
       "source_id": "BDF_TEC",
@@ -5785,27 +5788,28 @@
           "id": "BDF_TEC",
           "publisher": "Banque de France",
           "label": "Courbe TEC quotidienne · page officielle",
-          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01",
+          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02",
           "health": "LIVE_VERIFIED",
-          "digest": "0d56a6ff5034311bfd8a4ee556b76a3c6e368c404c23e92756fa1c72295e6af0",
-          "checked_at": "2026-12-02T09:27:13Z",
+          "digest": "5d53cc327ac847b4fe8bc8436d87e843a925cf1a08261e55ee63278fdfec71f1",
+          "checked_at": "2026-12-02T12:38:56Z",
           "error": null,
-          "etag": "\"1796203408-gzip\"",
-          "last_modified": "Wed, 02 Dec 2026 09:23:28 GMT",
-          "observation_date": "2026-12-01"
+          "etag": "\"1796214615-gzip\"",
+          "last_modified": "Wed, 02 Dec 2026 12:30:15 GMT",
+          "observation_date": "2026-12-02"
         },
         {
           "id": "BDF_WEBSTAT",
           "publisher": "Banque de France · Webstat",
           "label": "Historique CNO-TEC · export CSV",
           "url": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693",
-          "health": "UNAVAILABLE",
-          "digest": null,
-          "checked_at": "2026-12-02T09:27:11Z",
-          "error": "ValueError: TEC_COLUMNS_NOT_FOUND | Error: field larger than field limit (131072)",
+          "health": "CROSSCHECKED",
+          "digest": "4d1657fc45fe7168c0ff18832ef016fc1720beb8661dce4c1bbf27270462755d",
+          "checked_at": "2026-12-02T12:38:57Z",
+          "error": null,
           "etag": null,
-          "last_modified": null,
-          "observation_date": "2026-12-01"
+          "last_modified": "Wed, 02 Dec 2026 12:27:38 UTC",
+          "history_rows": 120,
+          "observation_date": "2026-12-02"
         }
       ]
     },
@@ -5816,48 +5820,48 @@
       "value": [
         {
           "tenor_years": 1,
-          "rate_pct": 3.355
+          "rate_pct": 3.378
         },
         {
           "tenor_years": 2,
-          "rate_pct": 3.487
+          "rate_pct": 3.537
         },
         {
           "tenor_years": 3,
-          "rate_pct": 3.715
+          "rate_pct": 3.756
         },
         {
           "tenor_years": 5,
-          "rate_pct": 4.029
+          "rate_pct": 4.058
         },
         {
           "tenor_years": 7,
-          "rate_pct": 4.338
+          "rate_pct": 4.35
         },
         {
           "tenor_years": 10,
-          "rate_pct": 4.669
+          "rate_pct": 4.686
         },
         {
           "tenor_years": 15,
-          "rate_pct": 4.998
+          "rate_pct": 5.003
         },
         {
           "tenor_years": 20,
-          "rate_pct": 5.145
+          "rate_pct": 5.158
         },
         {
           "tenor_years": 25,
-          "rate_pct": 5.147
+          "rate_pct": 5.152
         },
         {
           "tenor_years": 30,
-          "rate_pct": 5.275
+          "rate_pct": 5.285
         }
       ],
-      "date": "2026-12-01",
-      "state": "LIVE_VERIFIED",
-      "confidence": "MEDIUM",
+      "date": "2026-12-02",
+      "state": "CROSSCHECKED",
+      "confidence": "HIGH",
       "source_ids": [
         "BDF_TEC",
         "BDF_WEBSTAT"
@@ -5867,7 +5871,7 @@
       "organ_id": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
       "output_id": "EXECUTIVE_OUTPUT",
       "metric_id": "TEC_CURVE",
-      "observation_id": "TEC_CURVE:d08fe132e7de7025f524",
+      "observation_id": "TEC_CURVE:4a8f478d5e1c0f846870",
       "transformation_id": "SOURCE_OBSERVATION_IDENTITY",
       "scenario_id": null,
       "source_id": "BDF_TEC",
@@ -5877,27 +5881,28 @@
           "id": "BDF_TEC",
           "publisher": "Banque de France",
           "label": "Courbe TEC quotidienne · page officielle",
-          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01",
+          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02",
           "health": "LIVE_VERIFIED",
-          "digest": "0d56a6ff5034311bfd8a4ee556b76a3c6e368c404c23e92756fa1c72295e6af0",
-          "checked_at": "2026-12-02T09:27:13Z",
+          "digest": "5d53cc327ac847b4fe8bc8436d87e843a925cf1a08261e55ee63278fdfec71f1",
+          "checked_at": "2026-12-02T12:38:56Z",
           "error": null,
-          "etag": "\"1796203408-gzip\"",
-          "last_modified": "Wed, 02 Dec 2026 09:23:28 GMT",
-          "observation_date": "2026-12-01"
+          "etag": "\"1796214615-gzip\"",
+          "last_modified": "Wed, 02 Dec 2026 12:30:15 GMT",
+          "observation_date": "2026-12-02"
         },
         {
           "id": "BDF_WEBSTAT",
           "publisher": "Banque de France · Webstat",
           "label": "Historique CNO-TEC · export CSV",
           "url": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693",
-          "health": "UNAVAILABLE",
-          "digest": null,
-          "checked_at": "2026-12-02T09:27:11Z",
-          "error": "ValueError: TEC_COLUMNS_NOT_FOUND | Error: field larger than field limit (131072)",
+          "health": "CROSSCHECKED",
+          "digest": "4d1657fc45fe7168c0ff18832ef016fc1720beb8661dce4c1bbf27270462755d",
+          "checked_at": "2026-12-02T12:38:57Z",
+          "error": null,
           "etag": null,
-          "last_modified": null,
-          "observation_date": "2026-12-01"
+          "last_modified": "Wed, 02 Dec 2026 12:27:38 UTC",
+          "history_rows": 120,
+          "observation_date": "2026-12-02"
         }
       ]
     },
@@ -5906,7 +5911,7 @@
       "label": "Régime descriptif de courbe",
       "type": "DERIVED",
       "value": "MIXED_OR_STABLE",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "state": "DERIVED_FROM_OFFICIAL",
       "confidence": "MEDIUM",
       "source_ids": [
@@ -5918,7 +5923,7 @@
       "organ_id": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
       "output_id": "EXECUTIVE_OUTPUT",
       "metric_id": "CURVE_REGIME",
-      "observation_id": "CURVE_REGIME:b61cd3a69257ed7aaa51",
+      "observation_id": "CURVE_REGIME:dffea8d64c7418a1284c",
       "transformation_id": "curve_regime_memory",
       "scenario_id": null,
       "source_id": "BDF_TEC",
@@ -5928,27 +5933,28 @@
           "id": "BDF_TEC",
           "publisher": "Banque de France",
           "label": "Courbe TEC quotidienne · page officielle",
-          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01",
+          "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02",
           "health": "LIVE_VERIFIED",
-          "digest": "0d56a6ff5034311bfd8a4ee556b76a3c6e368c404c23e92756fa1c72295e6af0",
-          "checked_at": "2026-12-02T09:27:13Z",
+          "digest": "5d53cc327ac847b4fe8bc8436d87e843a925cf1a08261e55ee63278fdfec71f1",
+          "checked_at": "2026-12-02T12:38:56Z",
           "error": null,
-          "etag": "\"1796203408-gzip\"",
-          "last_modified": "Wed, 02 Dec 2026 09:23:28 GMT",
-          "observation_date": "2026-12-01"
+          "etag": "\"1796214615-gzip\"",
+          "last_modified": "Wed, 02 Dec 2026 12:30:15 GMT",
+          "observation_date": "2026-12-02"
         },
         {
           "id": "BDF_WEBSTAT",
           "publisher": "Banque de France · Webstat",
           "label": "Historique CNO-TEC · export CSV",
           "url": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693",
-          "health": "UNAVAILABLE",
-          "digest": null,
-          "checked_at": "2026-12-02T09:27:11Z",
-          "error": "ValueError: TEC_COLUMNS_NOT_FOUND | Error: field larger than field limit (131072)",
+          "health": "CROSSCHECKED",
+          "digest": "4d1657fc45fe7168c0ff18832ef016fc1720beb8661dce4c1bbf27270462755d",
+          "checked_at": "2026-12-02T12:38:57Z",
+          "error": null,
           "etag": null,
-          "last_modified": null,
-          "observation_date": "2026-12-01"
+          "last_modified": "Wed, 02 Dec 2026 12:27:38 UTC",
+          "history_rows": 120,
+          "observation_date": "2026-12-02"
         }
       ]
     },
@@ -6000,7 +6006,7 @@
           "url": "https://www.aft.gouv.fr/fr",
           "health": "RETAINED_LAST_GOOD",
           "digest": "9410017f63f2964a204534faec4e7ef4f3403cb822d423b239dff66d8a969318",
-          "checked_at": "2026-12-02T09:27:13Z",
+          "checked_at": "2026-12-02T12:38:57Z",
           "error": null,
           "etag": null,
           "last_modified": null,
@@ -6176,26 +6182,26 @@
     "output_id": "EXECUTIVE_OUTPUT"
   },
   "derived": {
-    "slope_2s10s_bps": 118.2,
-    "slope_10s30s_bps": 60.6,
-    "slope_1s30s_bps": 192.0,
+    "slope_2s10s_bps": 114.9,
+    "slope_10s30s_bps": 59.9,
+    "slope_1s30s_bps": 190.7,
     "curve_delta_vs_previous_bps": {
-      "1": 3.9,
-      "2": 2.1,
-      "3": 2.2,
-      "5": 2.2,
-      "7": 2.0,
-      "10": 1.8,
-      "15": 1.8,
-      "20": 2.7,
-      "25": 3.8,
-      "30": 4.1
+      "1": 2.3,
+      "2": 5.0,
+      "3": 4.1,
+      "5": 2.9,
+      "7": 1.2,
+      "10": 1.7,
+      "15": 0.5,
+      "20": 1.3,
+      "25": 0.5,
+      "30": 1.0
     },
     "curve_history_points": 120,
     "model_divergence_5y_bne": 5.1,
     "maturity_mode": "RETAINED_LAST_GOOD",
     "latest_budget_execution_period": "2026-09",
-    "webstat_crosscheck_bps": null
+    "webstat_crosscheck_bps": 0.0
   },
   "supra_bindings": {
     "mode": "READ_ONLY_PUBLIC_PROJECTION",
@@ -6280,25 +6286,26 @@
       "id": "BDF_TEC",
       "publisher": "Banque de France",
       "label": "Courbe TEC quotidienne · page officielle",
-      "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01",
+      "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02",
       "health": "LIVE_VERIFIED",
-      "digest": "0d56a6ff5034311bfd8a4ee556b76a3c6e368c404c23e92756fa1c72295e6af0",
-      "checked_at": "2026-12-02T09:27:13Z",
+      "digest": "5d53cc327ac847b4fe8bc8436d87e843a925cf1a08261e55ee63278fdfec71f1",
+      "checked_at": "2026-12-02T12:38:56Z",
       "error": null,
-      "etag": "\"1796203408-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 09:23:28 GMT"
+      "etag": "\"1796214615-gzip\"",
+      "last_modified": "Wed, 02 Dec 2026 12:30:15 GMT"
     },
     {
       "id": "BDF_WEBSTAT",
       "publisher": "Banque de France · Webstat",
       "label": "Historique CNO-TEC · export CSV",
       "url": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693",
-      "health": "UNAVAILABLE",
-      "digest": null,
-      "checked_at": "2026-12-02T09:27:11Z",
-      "error": "ValueError: TEC_COLUMNS_NOT_FOUND | Error: field larger than field limit (131072)",
+      "health": "CROSSCHECKED",
+      "digest": "4d1657fc45fe7168c0ff18832ef016fc1720beb8661dce4c1bbf27270462755d",
+      "checked_at": "2026-12-02T12:38:57Z",
+      "error": null,
       "etag": null,
-      "last_modified": null
+      "last_modified": "Wed, 02 Dec 2026 12:27:38 UTC",
+      "history_rows": 120
     },
     {
       "id": "AFT_RSS",
@@ -6324,7 +6331,7 @@
       "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/situation-mensuelle-de-l-etat/exports/json",
       "health": "LIVE_VERIFIED",
       "digest": "b925eec338f42aff7e5b33701280efdd5e43563b30fc73e0c1917b4a0d250d3a",
-      "checked_at": "2026-12-02T09:27:09Z",
+      "checked_at": "2026-12-02T12:38:56Z",
       "error": null,
       "etag": null,
       "last_modified": null,
@@ -6337,7 +6344,7 @@
       "url": "https://www.aft.gouv.fr/fr",
       "health": "OFFICIAL_VINTAGE",
       "digest": "4e5bb942ec1b466f53d1eda4d5bff3e28c8e8848da2071d5d23a97ca4bc67127",
-      "checked_at": "2026-12-02T09:27:13Z",
+      "checked_at": "2026-12-02T12:38:57Z",
       "error": null,
       "etag": null,
       "last_modified": null,
@@ -6402,7 +6409,7 @@
       "url": "https://www.aft.gouv.fr/fr",
       "health": "RETAINED_LAST_GOOD",
       "digest": "9410017f63f2964a204534faec4e7ef4f3403cb822d423b239dff66d8a969318",
-      "checked_at": "2026-12-02T09:27:13Z",
+      "checked_at": "2026-12-02T12:38:57Z",
       "error": null,
       "etag": null,
       "last_modified": null,
@@ -6413,48 +6420,6 @@
     }
   ],
   "events": [
-    {
-      "kind": "SOURCE_HEALTH_CHANGED",
-      "source_id": "BDF_WEBSTAT",
-      "at": "2026-11-16T01:06:43Z",
-      "detail": "CROSSCHECKED → UNAVAILABLE"
-    },
-    {
-      "kind": "SOURCE_HEALTH_CHANGED",
-      "source_id": "BDF_WEBSTAT",
-      "at": "2026-11-16T01:15:38Z",
-      "detail": "UNAVAILABLE → CROSSCHECKED"
-    },
-    {
-      "kind": "SOURCE_HEALTH_CHANGED",
-      "source_id": "BDF_WEBSTAT",
-      "at": "2026-11-16T12:18:04Z",
-      "detail": "CROSSCHECKED → LIVE_VERIFIED"
-    },
-    {
-      "kind": "SOURCE_CHANGED",
-      "source_id": "BDF_TEC",
-      "at": "2026-11-16T12:34:37Z",
-      "detail": "Public source fingerprint changed."
-    },
-    {
-      "kind": "SOURCE_HEALTH_CHANGED",
-      "source_id": "BDF_WEBSTAT",
-      "at": "2026-11-16T12:34:39Z",
-      "detail": "LIVE_VERIFIED → CROSSCHECKED"
-    },
-    {
-      "kind": "METRIC_CHANGED",
-      "metric": "tec10_pct",
-      "at": "2026-11-16T12:34:39Z",
-      "detail": "4.888 → 4.93"
-    },
-    {
-      "kind": "METRIC_CHANGED",
-      "metric": "tec10_date",
-      "at": "2026-11-16T12:34:39Z",
-      "detail": "2026-11-13 → 2026-11-16"
-    },
     {
       "kind": "METRIC_CHANGED",
       "metric": "tec10_vs_plf_assumption_bps",
@@ -7132,30 +7097,108 @@
       "source_id": "BDF_WEBSTAT",
       "at": "2026-12-02T09:27:11Z",
       "detail": "CROSSCHECKED → UNAVAILABLE"
+    },
+    {
+      "kind": "SOURCE_CHANGED",
+      "source_id": "BDF_TEC",
+      "at": "2026-12-02T12:38:56Z",
+      "detail": "Public source fingerprint changed."
+    },
+    {
+      "kind": "SOURCE_HEALTH_CHANGED",
+      "source_id": "BDF_WEBSTAT",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "UNAVAILABLE → CROSSCHECKED"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_pct",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "4.669 → 4.686"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_date",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "2026-12-01 → 2026-12-02"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_vs_plf_assumption_bps",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "86.9 → 88.6"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "yield_curve_date",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "2026-12-01 → 2026-12-02"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "yield_curve",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "[{'tenor_years': 1, 'rate_pct': 3.355}, {'tenor_years': 2, 'rate_pct': 3.487}, {'tenor_years': 3, 'rate_pct': 3.715}, {'tenor_years': 5, 'rate_pct': 4.029}, {'tenor_years': 7, 'rate_pct': 4.338}, {'tenor_years': 10, 'rate_pct': 4.669}, {'tenor_years': 15, 'rate_pct': 4.998}, {'tenor_years': 20, 'rate_pct': 5.145}, {'tenor_years': 25, 'rate_pct': 5.147}, {'tenor_years': 30, 'rate_pct': 5.275}] → [{'tenor_years': 1, 'rate_pct': 3.378}, {'tenor_years': 2, 'rate_pct': 3.537}, {'tenor_years': 3, 'rate_pct': 3.756}, {'tenor_years': 5, 'rate_pct': 4.058}, {'tenor_years': 7, 'rate_pct': 4.35}, {'tenor_years': 10, 'rate_pct': 4.686}, {'tenor_years': 15, 'rate_pct': 5.003}, {'tenor_years': 20, 'rate_pct': 5.158}, {'tenor_years': 25, 'rate_pct': 5.152}, {'tenor_years': 30, 'rate_pct': 5.285}]"
     }
   ],
   "material_changes": [
     {
+      "kind": "SOURCE_CHANGED",
+      "source_id": "BDF_TEC",
+      "at": "2026-12-02T12:38:56Z",
+      "detail": "Public source fingerprint changed."
+    },
+    {
       "kind": "SOURCE_HEALTH_CHANGED",
       "source_id": "BDF_WEBSTAT",
-      "at": "2026-12-02T09:27:11Z",
-      "detail": "CROSSCHECKED → UNAVAILABLE"
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "UNAVAILABLE → CROSSCHECKED"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_pct",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "4.669 → 4.686"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_date",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "2026-12-01 → 2026-12-02"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "tec10_vs_plf_assumption_bps",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "86.9 → 88.6"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "yield_curve_date",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "2026-12-01 → 2026-12-02"
+    },
+    {
+      "kind": "METRIC_CHANGED",
+      "metric": "yield_curve",
+      "at": "2026-12-02T12:38:57Z",
+      "detail": "[{'tenor_years': 1, 'rate_pct': 3.355}, {'tenor_years': 2, 'rate_pct': 3.487}, {'tenor_years': 3, 'rate_pct': 3.715}, {'tenor_years': 5, 'rate_pct': 4.029}, {'tenor_years': 7, 'rate_pct': 4.338}, {'tenor_years': 10, 'rate_pct': 4.669}, {'tenor_years': 15, 'rate_pct': 4.998}, {'tenor_years': 20, 'rate_pct': 5.145}, {'tenor_years': 25, 'rate_pct': 5.147}, {'tenor_years': 30, 'rate_pct': 5.275}] → [{'tenor_years': 1, 'rate_pct': 3.378}, {'tenor_years': 2, 'rate_pct': 3.537}, {'tenor_years': 3, 'rate_pct': 3.756}, {'tenor_years': 5, 'rate_pct': 4.058}, {'tenor_years': 7, 'rate_pct': 4.35}, {'tenor_years': 10, 'rate_pct': 4.686}, {'tenor_years': 15, 'rate_pct': 5.003}, {'tenor_years': 20, 'rate_pct': 5.158}, {'tenor_years': 25, 'rate_pct': 5.152}, {'tenor_years': 30, 'rate_pct': 5.285}]"
     }
   ],
   "summary": {
-    "healthy": 4,
+    "healthy": 5,
     "monitored": 9,
-    "warnings": 5,
+    "warnings": 4,
     "source_state_counts": {
       "LIVE_VERIFIED": 2,
-      "CROSSCHECKED": 0,
+      "CROSSCHECKED": 1,
       "OFFICIAL_VINTAGE": 1,
       "RETAINED_LAST_GOOD": 1,
       "DEGRADED": 0,
-      "UNAVAILABLE": 5,
+      "UNAVAILABLE": 4,
       "CONTRADICTED": 0
     },
-    "changed_this_sequence": 1,
+    "changed_this_sequence": 7,
     "curve_history_points": 120,
     "maturity_mode": "RETAINED_LAST_GOOD",
     "decision_delta_status": "MATERIAL_CHANGE"
@@ -7190,8 +7233,8 @@
     "identity_note": "Existing schema + JSON pointer is the identity where no opaque ID existed. No second country object is allocated."
   },
   "freshness": {
-    "last_material_change_at": "2026-12-02T09:27:13Z",
-    "last_market_observation_date": "2026-12-01",
+    "last_material_change_at": "2026-12-02T12:38:57Z",
+    "last_market_observation_date": "2026-12-02",
     "runner_truth": "GitHub Actions workflow run status; independent from material state",
     "runner_api_unavailable": "UNKNOWN_KEEP_LAST_MATERIAL_STATE"
   }

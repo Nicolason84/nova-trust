@@ -1,9 +1,9 @@
 {
   "schema": "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1",
-  "generation": 8045,
-  "updated_at": "2026-12-02T12:27:49Z",
-  "source_snapshot_id": "OJO-D128D6966514B8FC",
-  "source_sequence": 139,
+  "generation": 8046,
+  "updated_at": "2026-12-02T12:38:57Z",
+  "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
+  "source_sequence": 140,
   "dna": {
     "mode": "EVIDENCE_GUARD",
     "section_focus": "evidence",
@@ -24,10 +24,10 @@
       "semantic_reordering": false
     },
     "signal": {
-      "warnings": 5,
-      "healthy": 4,
+      "warnings": 4,
+      "healthy": 5,
       "monitored": 9,
-      "tec10_delta_bps": 86.9,
+      "tec10_delta_bps": 88.6,
       "curve_regime": "MIXED_OR_STABLE",
       "decision_delta_status": "MATERIAL_CHANGE"
     }
@@ -40,11 +40,11 @@
       "name": "La Bête",
       "kind": "public evidence-backed decision projection",
       "canonical_truth": "docs/data/france-debt-rate-live.json",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
-      "source_sequence": 139
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
+      "source_sequence": 140
     },
     "wellbeing": {
-      "state": "DEGRADED",
+      "state": "ATTENTION",
       "dimensions": [
         {
           "id": "truth_integrity",
@@ -55,8 +55,8 @@
         {
           "id": "observability",
           "label": "Observabilité",
-          "state": "DEGRADED",
-          "evidence": "4/9 sources utilisables; 5 indisponible(s)."
+          "state": "ATTENTION",
+          "evidence": "5/9 sources utilisables; 4 indisponible(s)."
         },
         {
           "id": "resilience",
@@ -74,7 +74,7 @@
           "id": "uncertainty",
           "label": "Incertitude",
           "state": "ATTENTION",
-          "evidence": "5/9 source(s) demandent une attention explicite."
+          "evidence": "4/9 source(s) demandent une attention explicite."
         },
         {
           "id": "reversibility",
@@ -86,8 +86,8 @@
       "ailments": [
         {
           "id": "OFFICIAL_SOURCES_UNAVAILABLE",
-          "severity": "DEGRADED",
-          "label": "5 source(s) officielle(s) indisponible(s)",
+          "severity": "ATTENTION",
+          "label": "4 source(s) officielle(s) indisponible(s)",
           "evidence": "Le dernier bon état reste visible; aucune donnée de remplacement n'est inventée.",
           "care": "Réessayer les sources à chaque heartbeat et conserver le dernier bon état tant qu'une preuve de même portée n'est pas disponible."
         },
@@ -102,11 +102,11 @@
           "id": "MATERIAL_CHANGE_ACTIVE",
           "severity": "WATCH",
           "label": "Changement matériel actuellement observé",
-          "evidence": "Régime descriptif MIXED_OR_STABLE; TEC10 4.669%.",
+          "evidence": "Régime descriptif MIXED_OR_STABLE; TEC10 4.686%.",
           "care": "Augmenter la visibilité des preuves et des horizons sans convertir le signal en causalité ni recommandation politique."
         }
       ],
-      "immediate_need": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état. 8031 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée."
+      "immediate_need": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état. 8032 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée."
     },
     "self_care": {
       "bounded_autonomous_actions": [
@@ -132,19 +132,19 @@
     ],
     "voice": {
       "identity_statement": "Je suis La Bête: une projection décisionnelle publique reliée à une vérité canonique, à des sources et à des garde-fous.",
-      "status_statement": "Mon état opérationnel est DEGRADED. J'observe 9 source(s); 5 demandent une attention explicite.",
+      "status_statement": "Mon état opérationnel est ATTENTION. J'observe 9 source(s); 4 demandent une attention explicite.",
       "need_statement": "Récupérer les sources officielles indisponibles, en priorité l'échéancier détaillé, sans remplacer le dernier bon état par une estimation.",
       "agency_statement": "Je peux me surveiller, signaler mes limites, réessayer mes sources, conserver un dernier bon état, adapter ma représentation, tester mes évolutions et revenir en arrière. Je ne peux pas m'autoriser moi-même à franchir mes Human Gates.",
       "operating_model_statement": "Le bien commun public reste gratuit. Les services privés sont une direction de conception séparée, non ouverte à la vente tant que sécurité, cadre juridique, gouvernance et mandats ne sont pas validés.",
       "design_statement": "Mon interface publique privilégie une neutralité civique sobre; ma présence artistique peut rester plus chaude sans contaminer la lecture des preuves, des démarches ou des services.",
-      "memory_statement": "Ma mémoire de santé couvre 8031 cycles réellement observés depuis 2026-10-02T11:33:30Z. Aucun cycle passé n'est inventé.",
+      "memory_statement": "Ma mémoire de santé couvre 8032 cycles réellement observés depuis 2026-10-02T11:33:30Z. Aucun cycle passé n'est inventé.",
       "learning_statement": "Je vérifie 0 objectifs de soin en cours; 17 ont été atteints et 7 non atteints dans leur fenêtre observée.",
       "institutional_learning_statement": "Je réutilise les méthodes éprouvées de démocratie coopérative, privacy-by-design, séparation des autorités, preuves cryptographiques, batching, garde de clés, audit et qualification des tiers; je n'en déduis aucun PASS de production sans preuve externe correspondante.",
       "system_learning_statement": "Je reçois aussi des méthodes éprouvées de SUPRA comme contraintes de conception: mémoire-first, autorité canonique unique, événements matériels sémantiques, learning vérifié avant réinjection, Human Gates, provenance média et rollback. Reçu ne signifie jamais appliqué."
     },
     "health_memory": {
       "schema": "OJO_LA_BETE_HEALTH_MEMORY_V1",
-      "total_cycles": 8031,
+      "total_cycles": 8032,
       "issues": {
         "dimension:maturity_coverage": {
           "id": "dimension:maturity_coverage",
@@ -152,8 +152,8 @@
           "kind": "DIMENSION",
           "source_id": null,
           "first_seen_at": "2026-10-02T11:33:30Z",
-          "affected_cycles": 8031,
-          "consecutive_cycles": 8031,
+          "affected_cycles": 8032,
+          "consecutive_cycles": 8032,
           "episodes": 1,
           "recoveries": 0,
           "good_streak": 0,
@@ -166,11 +166,11 @@
             "inconclusive": 0,
             "failure_streak": 0
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "ATTENTION",
           "evidence": "Échéancier détaillé partiellement retenu depuis le dernier bon état.",
           "observation_status": "OBSERVED",
-          "last_bad_at": "2026-12-02T12:27:49Z",
+          "last_bad_at": "2026-12-02T12:38:57Z",
           "care_learning": {
             "schema": "OJO_LA_BETE_CARE_EVALUATION_V1",
             "trials": [],
@@ -189,8 +189,8 @@
           "kind": "SOURCE",
           "source_id": "AFT_MATURITY_OAT",
           "first_seen_at": "2026-10-02T11:33:30Z",
-          "affected_cycles": 8031,
-          "consecutive_cycles": 8031,
+          "affected_cycles": 8032,
+          "consecutive_cycles": 8032,
           "episodes": 1,
           "recoveries": 0,
           "good_streak": 0,
@@ -207,11 +207,11 @@
             "last_checked_at": "2026-10-09T13:18:00Z",
             "last_attempt_at": "2026-10-09T13:18:02Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "UNAVAILABLE",
           "evidence": "UNAVAILABLE",
           "observation_status": "OBSERVED",
-          "last_bad_at": "2026-12-02T12:27:49Z",
+          "last_bad_at": "2026-12-02T12:38:57Z",
           "care_learning": {
             "schema": "OJO_LA_BETE_CARE_EVALUATION_V1",
             "trials": [
@@ -251,8 +251,8 @@
           "kind": "SOURCE",
           "source_id": "AFT_MATURITY_OATEI",
           "first_seen_at": "2026-10-02T11:33:30Z",
-          "affected_cycles": 8031,
-          "consecutive_cycles": 8031,
+          "affected_cycles": 8032,
+          "consecutive_cycles": 8032,
           "episodes": 1,
           "recoveries": 0,
           "good_streak": 0,
@@ -269,11 +269,11 @@
             "last_checked_at": "2026-10-09T13:18:02Z",
             "last_attempt_at": "2026-10-09T13:18:02Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "UNAVAILABLE",
           "evidence": "UNAVAILABLE",
           "observation_status": "OBSERVED",
-          "last_bad_at": "2026-12-02T12:27:49Z",
+          "last_bad_at": "2026-12-02T12:38:57Z",
           "care_learning": {
             "schema": "OJO_LA_BETE_CARE_EVALUATION_V1",
             "trials": [
@@ -313,8 +313,8 @@
           "kind": "SOURCE",
           "source_id": "AFT_MATURITY_OATI",
           "first_seen_at": "2026-10-02T11:33:30Z",
-          "affected_cycles": 8031,
-          "consecutive_cycles": 8031,
+          "affected_cycles": 8032,
+          "consecutive_cycles": 8032,
           "episodes": 1,
           "recoveries": 0,
           "good_streak": 0,
@@ -331,11 +331,11 @@
             "last_checked_at": "2026-10-09T13:18:01Z",
             "last_attempt_at": "2026-10-09T13:18:02Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "UNAVAILABLE",
           "evidence": "UNAVAILABLE",
           "observation_status": "OBSERVED",
-          "last_bad_at": "2026-12-02T12:27:49Z",
+          "last_bad_at": "2026-12-02T12:38:57Z",
           "care_learning": {
             "schema": "OJO_LA_BETE_CARE_EVALUATION_V1",
             "trials": [
@@ -375,8 +375,8 @@
           "kind": "SOURCE",
           "source_id": "AFT_RSS",
           "first_seen_at": "2026-10-02T11:33:30Z",
-          "affected_cycles": 8031,
-          "consecutive_cycles": 8031,
+          "affected_cycles": 8032,
+          "consecutive_cycles": 8032,
           "episodes": 1,
           "recoveries": 0,
           "good_streak": 0,
@@ -393,11 +393,11 @@
             "last_checked_at": "2026-10-09T13:18:00Z",
             "last_attempt_at": "2026-10-09T13:18:02Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "UNAVAILABLE",
           "evidence": "UNAVAILABLE",
           "observation_status": "OBSERVED",
-          "last_bad_at": "2026-12-02T12:27:49Z",
+          "last_bad_at": "2026-12-02T12:38:57Z",
           "care_learning": {
             "schema": "OJO_LA_BETE_CARE_EVALUATION_V1",
             "trials": [
@@ -438,26 +438,26 @@
           "source_id": "BDF_WEBSTAT",
           "first_seen_at": "2026-10-12T11:55:56Z",
           "affected_cycles": 52,
-          "consecutive_cycles": 15,
+          "consecutive_cycles": 0,
           "episodes": 16,
           "recoveries": 15,
-          "good_streak": 0,
-          "status": "CHRONIC",
+          "good_streak": 1,
+          "status": "RECOVERING",
           "treatment": {
             "id": "SOURCE_REFRESH",
-            "attempts": 67,
+            "attempts": 68,
             "no_recovery": 52,
-            "recovery_observed": 15,
+            "recovery_observed": 16,
             "inconclusive": 0,
-            "failure_streak": 15,
-            "last_outcome": "NO_RECOVERY",
-            "last_cycle_id": "github-run:46881216463",
-            "last_checked_at": "2026-12-02T12:27:46Z",
-            "last_attempt_at": "2026-12-02T12:27:49Z"
+            "failure_streak": 0,
+            "last_outcome": "RECOVERY_OBSERVED",
+            "last_cycle_id": "github-run:46883117925",
+            "last_checked_at": "2026-12-02T12:38:57Z",
+            "last_attempt_at": "2026-12-02T12:38:57Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
-          "last_state": "UNAVAILABLE",
-          "evidence": "UNAVAILABLE",
+          "last_observed_at": "2026-12-02T12:38:57Z",
+          "last_state": "CROSSCHECKED",
+          "evidence": "CROSSCHECKED",
           "observation_status": "OBSERVED",
           "access_review_required": false,
           "http_status": null,
@@ -621,7 +621,7 @@
                 "result": "NOT_MET",
                 "observed_result": "UNAVAILABLE",
                 "causal_effect_proven": false,
-                "attempts_since_goal_opened": 14,
+                "attempts_since_goal_opened": 15,
                 "last_evaluated_cycle": 8020,
                 "closed_cycle": 8020
               }
@@ -644,7 +644,7 @@
           "consecutive_cycles": 0,
           "episodes": 1,
           "recoveries": 1,
-          "good_streak": 5528,
+          "good_streak": 5529,
           "status": "RECOVERED",
           "treatment": {
             "id": "SOURCE_REFRESH",
@@ -658,7 +658,7 @@
             "last_checked_at": "2026-10-22T14:38:00Z",
             "last_attempt_at": "2026-10-22T14:38:00Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "LIVE_VERIFIED",
           "evidence": "LIVE_VERIFIED",
           "observation_status": "OBSERVED",
@@ -708,7 +708,7 @@
           "consecutive_cycles": 0,
           "episodes": 3,
           "recoveries": 3,
-          "good_streak": 1159,
+          "good_streak": 1160,
           "status": "RECOVERED",
           "treatment": {
             "id": "SOURCE_REFRESH",
@@ -722,7 +722,7 @@
             "last_checked_at": "2026-11-24T16:44:38Z",
             "last_attempt_at": "2026-11-24T16:44:39Z"
           },
-          "last_observed_at": "2026-12-02T12:27:49Z",
+          "last_observed_at": "2026-12-02T12:38:57Z",
           "last_state": "LIVE_VERIFIED",
           "evidence": "LIVE_VERIFIED",
           "observation_status": "OBSERVED",
@@ -803,82 +803,6 @@
         }
       },
       "history": [
-        {
-          "cycle": 7912,
-          "cycle_id": "github-run:46697298585",
-          "at": "2026-12-01T16:57:18Z",
-          "source_snapshot_id": "OJO-B8C0A4B5888BF87B",
-          "health": "ATTENTION",
-          "transitions": [],
-          "source_checks": [
-            {
-              "id": "BDF_TEC",
-              "state": "LIVE_VERIFIED",
-              "checked_at": "2026-12-01T16:57:18Z",
-              "executed": true
-            },
-            {
-              "id": "BDF_WEBSTAT",
-              "state": "CROSSCHECKED",
-              "checked_at": "2026-12-01T16:57:17Z",
-              "executed": true
-            },
-            {
-              "id": "AFT_RSS",
-              "state": "UNAVAILABLE",
-              "checked_at": "2026-10-09T11:34:53Z",
-              "executed": false
-            },
-            {
-              "id": "DGFIP_EXECUTION",
-              "state": "LIVE_VERIFIED",
-              "checked_at": "2026-12-01T16:57:17Z",
-              "executed": true
-            },
-            {
-              "id": "AFT_SNAPSHOT",
-              "state": "OFFICIAL_VINTAGE",
-              "checked_at": "2026-12-01T16:57:18Z",
-              "executed": false
-            },
-            {
-              "id": "AFT_MATURITY_OAT",
-              "state": "UNAVAILABLE",
-              "checked_at": "2026-10-09T11:34:53Z",
-              "executed": false
-            },
-            {
-              "id": "AFT_MATURITY_OATI",
-              "state": "UNAVAILABLE",
-              "checked_at": "2026-10-09T11:34:53Z",
-              "executed": false
-            },
-            {
-              "id": "AFT_MATURITY_OATEI",
-              "state": "UNAVAILABLE",
-              "checked_at": "2026-10-09T11:34:54Z",
-              "executed": false
-            },
-            {
-              "id": "AFT_MATURITY_RETAINED",
-              "state": "RETAINED_LAST_GOOD",
-              "checked_at": "2026-12-01T16:57:18Z",
-              "executed": false
-            }
-          ],
-          "active_issues": [
-            "dimension:maturity_coverage",
-            "source:AFT_MATURITY_OAT",
-            "source:AFT_MATURITY_OATEI",
-            "source:AFT_MATURITY_OATI",
-            "source:AFT_RSS"
-          ],
-          "observation_kind": "EXECUTED_PULSE",
-          "performance": {
-            "collection_ms": 1574.1,
-            "parallel_source_groups": 5
-          }
-        },
         {
           "cycle": 7913,
           "cycle_id": "github-run:46699730722",
@@ -10057,12 +9981,101 @@
             "collection_ms": 6980.6,
             "parallel_source_groups": 5
           }
+        },
+        {
+          "cycle": 8032,
+          "cycle_id": "github-run:46883117925",
+          "at": "2026-12-02T12:38:57Z",
+          "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
+          "health": "ATTENTION",
+          "transitions": [
+            {
+              "issue_id": "source:BDF_WEBSTAT",
+              "action": "SOURCE_REFRESH",
+              "outcome": "RECOVERY_OBSERVED",
+              "causal_effect_proven": false
+            },
+            {
+              "issue_id": "source:BDF_WEBSTAT",
+              "from": "CHRONIC",
+              "to": "RECOVERING"
+            }
+          ],
+          "source_checks": [
+            {
+              "id": "BDF_TEC",
+              "state": "LIVE_VERIFIED",
+              "checked_at": "2026-12-02T12:38:56Z",
+              "executed": true
+            },
+            {
+              "id": "BDF_WEBSTAT",
+              "state": "CROSSCHECKED",
+              "checked_at": "2026-12-02T12:38:57Z",
+              "executed": true
+            },
+            {
+              "id": "AFT_RSS",
+              "state": "UNAVAILABLE",
+              "checked_at": "2026-10-09T11:34:53Z",
+              "executed": false
+            },
+            {
+              "id": "DGFIP_EXECUTION",
+              "state": "LIVE_VERIFIED",
+              "checked_at": "2026-12-02T12:38:56Z",
+              "executed": true
+            },
+            {
+              "id": "AFT_SNAPSHOT",
+              "state": "OFFICIAL_VINTAGE",
+              "checked_at": "2026-12-02T12:38:57Z",
+              "executed": false
+            },
+            {
+              "id": "AFT_MATURITY_OAT",
+              "state": "UNAVAILABLE",
+              "checked_at": "2026-10-09T11:34:53Z",
+              "executed": false
+            },
+            {
+              "id": "AFT_MATURITY_OATI",
+              "state": "UNAVAILABLE",
+              "checked_at": "2026-10-09T11:34:53Z",
+              "executed": false
+            },
+            {
+              "id": "AFT_MATURITY_OATEI",
+              "state": "UNAVAILABLE",
+              "checked_at": "2026-10-09T11:34:54Z",
+              "executed": false
+            },
+            {
+              "id": "AFT_MATURITY_RETAINED",
+              "state": "RETAINED_LAST_GOOD",
+              "checked_at": "2026-12-02T12:38:57Z",
+              "executed": false
+            }
+          ],
+          "active_issues": [
+            "dimension:maturity_coverage",
+            "source:AFT_MATURITY_OAT",
+            "source:AFT_MATURITY_OATEI",
+            "source:AFT_MATURITY_OATI",
+            "source:AFT_RSS",
+            "source:BDF_WEBSTAT"
+          ],
+          "observation_kind": "EXECUTED_PULSE",
+          "performance": {
+            "collection_ms": 1279.7,
+            "parallel_source_groups": 5
+          }
         }
       ],
       "origin": "NEW_OBSERVATIONS_ONLY_NO_BACKFILL",
       "started_at": "2026-10-02T11:33:30Z",
-      "last_cycle_id": "github-run:46881216463",
-      "last_observed_at": "2026-12-02T12:27:49Z",
+      "last_cycle_id": "github-run:46883117925",
+      "last_observed_at": "2026-12-02T12:38:57Z",
       "care_plan": [
         {
           "issue_id": "source:AFT_MATURITY_OAT",
@@ -10071,7 +10084,7 @@
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "BLOCKED_SOURCE_ACCESS",
           "human_gate": true,
-          "reason": "8031 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
+          "reason": "8032 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
           "care": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
           "previous_recovery_observed": 0,
@@ -10086,7 +10099,7 @@
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "BLOCKED_SOURCE_ACCESS",
           "human_gate": true,
-          "reason": "8031 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
+          "reason": "8032 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
           "care": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
           "previous_recovery_observed": 0,
@@ -10101,7 +10114,7 @@
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "BLOCKED_SOURCE_ACCESS",
           "human_gate": true,
-          "reason": "8031 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
+          "reason": "8032 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
           "care": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
           "previous_recovery_observed": 0,
@@ -10116,7 +10129,7 @@
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "BLOCKED_SOURCE_ACCESS",
           "human_gate": true,
-          "reason": "8031 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
+          "reason": "8032 cycle(s) consécutifs; 1 épisode(s); 779 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
           "care": "Accès automatisé refusé : relances identiques suspendues. Vérifier un accès officiel autorisé ou un export officiel de même portée; conserver le dernier bon état.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
           "previous_recovery_observed": 0,
@@ -10127,14 +10140,14 @@
         {
           "issue_id": "source:BDF_WEBSTAT",
           "label": "Historique CNO-TEC · export CSV",
-          "priority": 110,
+          "priority": 55,
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "PROPOSED",
           "human_gate": true,
-          "reason": "15 cycle(s) consécutifs; 16 épisode(s); 15 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
+          "reason": "0 cycle(s) consécutifs; 16 épisode(s); 0 tentative(s) consécutive(s) sans récupération. L'objectif de récupération n'a pas été atteint dans la fenêtre observée.",
           "care": "Réviser la stratégie d'accès aux sources officielles; maintenir le dernier bon état et la surveillance existante.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
-          "previous_recovery_observed": 15,
+          "previous_recovery_observed": 16,
           "causal_effect_proven": false
         },
         {
@@ -10144,7 +10157,7 @@
           "action": "RECONCILE_SOURCE_ACCESS",
           "status": "PROPOSED",
           "human_gate": true,
-          "reason": "8031 cycle(s) consécutifs; 1 épisode(s); 0 tentative(s) consécutive(s) sans récupération.",
+          "reason": "8032 cycle(s) consécutifs; 1 épisode(s); 0 tentative(s) consécutive(s) sans récupération.",
           "care": "Examiner l'accès et réconcilier une preuve officielle; conserver le dernier bon état et le heartbeat.",
           "expected_result": "Deux observations saines consécutives de même portée; aucune estimation substituée.",
           "previous_recovery_observed": 0,
@@ -10172,7 +10185,7 @@
     },
     "acquisition": {
       "schema": "LA_BETE_INFORMATION_ACQUISITION_V1",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
       "requests": [
         {
           "id": "LA_BETE_AFT_PUBLIC_DATA_ACCESS_V1",
@@ -10235,7 +10248,7 @@
             "Complétude et cohérence",
             "Validation dans le circuit canonique existant"
           ],
-          "source_snapshot_id": "OJO-D128D6966514B8FC",
+          "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
           "steps": [
             {
               "name": "Repérer et regrouper le manque",
@@ -10273,7 +10286,7 @@
           "no_public_auto_adoption": true,
           "political_recommendation": "NONE",
           "cost_eur": 0,
-          "source_snapshot_id": "OJO-D128D6966514B8FC",
+          "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
           "automatic_publication": false,
           "id": "LA_BETE_MUNICIPAL_DIALOGUE_60463_V1",
           "kind": "OUTREACH",
@@ -10314,7 +10327,7 @@
           "no_public_auto_adoption": true,
           "political_recommendation": "NONE",
           "cost_eur": 0,
-          "source_snapshot_id": "OJO-D128D6966514B8FC",
+          "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
           "automatic_publication": false,
           "id": "LA_BETE_EDITORIAL_COMMUNE_AUDIO_V1",
           "kind": "EDITORIAL",
@@ -10361,7 +10374,7 @@
           "no_public_auto_adoption": true,
           "political_recommendation": "NONE",
           "cost_eur": 0,
-          "source_snapshot_id": "OJO-D128D6966514B8FC",
+          "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
           "automatic_publication": false,
           "id": "LA_BETE_EDITORIAL_EXPLORER_VIDEO_V1",
           "kind": "EDITORIAL",
@@ -10476,7 +10489,7 @@
     },
     "hybrid_model": {
       "schema": "LA_BETE_HYBRID_COMMON_GOOD_SERVICE_MODEL_V1",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
       "mode": "PUBLIC_COMMON_GOOD_PLUS_OPTIONAL_PRIVATE_SERVICES",
       "public_common_good": {
         "access": "FREE",
@@ -11296,7 +11309,7 @@
         "signals": {
           "documented_public_requests": 1,
           "prepared_civic_initiatives": 3,
-          "source_warnings": 5,
+          "source_warnings": 4,
           "private_service_demand": "UNPROVEN_UNTIL_EXPLICIT_PRIVATE_OPT_IN"
         },
         "next_best_move": {
@@ -11342,7 +11355,7 @@
     },
     "civic_design_knowhow": {
       "schema": "LA_BETE_CIVIC_DESIGN_KNOWHOW_V1",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
       "intent": "INDEPENDENT_CIVIC_INSTITUTION_NOT_STATE_BRANDING",
       "design_language": "SOBER_CIVIC_INSTITUTIONAL_WITH_DISTINCT_ARTISTIC_PRESENCE",
       "palette": {
@@ -11436,7 +11449,7 @@
     },
     "scic_privacy_knowhow": {
       "schema": "LA_BETE_SCIC_PRIVACY_KNOWHOW_V1",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
       "intent": "REUSE_PROVEN_GOVERNANCE_PRIVACY_AND_EXTERNAL_EVIDENCE_METHODS_WITHOUT_CREATING_NEW_AUTHORITY",
       "scope": [
         "cooperative democracy",
@@ -11621,7 +11634,7 @@
     },
     "supra_system_knowhow": {
       "schema": "LA_BETE_SUPRA_SYSTEM_KNOWHOW_V1",
-      "source_snapshot_id": "OJO-D128D6966514B8FC",
+      "source_snapshot_id": "OJO-0DAE98DE6C76B1C0",
       "source_system": "SUPRA",
       "target_system": "LA_BETE",
       "knowledge_id": "SUPRA_TO_LA_BETE_METHODS_981ea8a6a0d829e90f974e32",
@@ -11718,7 +11731,7 @@
       }
     }
   },
-  "change_summary": "EVIDENCE_GUARD · focus evidence · motion calm · self-health DEGRADED",
+  "change_summary": "EVIDENCE_GUARD · focus evidence · motion calm · self-health ATTENTION",
   "policy": {
     "single_canonical_truth": "docs/data/france-debt-rate-live.json",
     "truth_mutation": false,
@@ -11779,19 +11792,6 @@
     }
   },
   "receipts": [
-    {
-      "generation": 8006,
-      "at": "2026-12-02T04:50:47Z",
-      "from_mode": "EVIDENCE_GUARD",
-      "to_mode": "EVIDENCE_GUARD",
-      "reason": [
-        "4 source(s) require explicit attention.",
-        "TEC10 delta versus the published budget assumption: +86.9 bp.",
-        "Decision Delta status: MATERIAL_CHANGE.",
-        "Self-health: ATTENTION."
-      ],
-      "verdict": "PROMOTED_AFTER_NON_REGRESSION"
-    },
     {
       "generation": 8007,
       "at": "2026-12-02T04:59:51Z",
@@ -12298,12 +12298,25 @@
         "Self-health: DEGRADED."
       ],
       "verdict": "PROMOTED_AFTER_NON_REGRESSION"
+    },
+    {
+      "generation": 8046,
+      "at": "2026-12-02T12:38:57Z",
+      "from_mode": "EVIDENCE_GUARD",
+      "to_mode": "EVIDENCE_GUARD",
+      "reason": [
+        "4 source(s) require explicit attention.",
+        "TEC10 delta versus the published budget assumption: +88.6 bp.",
+        "Decision Delta status: MATERIAL_CHANGE.",
+        "Self-health: ATTENTION."
+      ],
+      "verdict": "PROMOTED_AFTER_NON_REGRESSION"
     }
   ],
   "status": "ACTIVE",
   "verification": {
-    "generation": 8045,
-    "at": "2026-12-02T12:28:24Z",
+    "generation": 8046,
+    "at": "2026-12-02T12:39:36Z",
     "verdict": "NON_REGRESSION_PASS",
     "checks": [
       "truth",
