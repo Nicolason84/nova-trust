@@ -29,10 +29,10 @@
     "unpopulated_kinds_are_not_fabricated": true
   },
   "state": "READ_ONLY_PUBLIC_PROOFGRAPH_DERIVED_PROJECTION",
-  "projection_fingerprint": "2bfefbd67e8dca82aea7a910f032ca1143d96a415451ec761e246d99c2123de7",
+  "projection_fingerprint": "c491582f3b3bfe0d1c33fb8c2efcdbf61a521a356f586f1af8ea2e6f1db40f82",
   "generated_from": {
-    "live_snapshot_id": "OJO-C94EA1ECE5C57B93",
-    "live_sequence": 162,
+    "live_snapshot_id": "OJO-9777AE8EBDCF2730",
+    "live_sequence": 163,
     "territory_discovery_fingerprint": "3f54a7a34f86d0cbd7efb2f90b8df3a9beb6962393d0049f388d9130e37fba65",
     "living_identity_fingerprint": "b6ce0928ff88074dcd5dbde2664ecfc019082f4cf60f1cc7f071791a1f768fd7"
   },
@@ -752,7 +752,7 @@
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
           "decision_delta",
-          "OJO-C94EA1ECE5C57B93"
+          "OJO-9777AE8EBDCF2730"
         ],
         "source_urls": [
           "data/france-debt-rate-live.json"
@@ -811,47 +811,6 @@
         "signal": {
           "status": "MATERIAL_CHANGE",
           "previous_state": {
-            "date": "2026-12-11",
-            "curve": [
-              {
-                "tenor_years": 2,
-                "rate_pct": 3.412
-              },
-              {
-                "tenor_years": 3,
-                "rate_pct": 3.548
-              },
-              {
-                "tenor_years": 5,
-                "rate_pct": 3.848
-              },
-              {
-                "tenor_years": 7,
-                "rate_pct": 4.138
-              },
-              {
-                "tenor_years": 10,
-                "rate_pct": 4.455
-              },
-              {
-                "tenor_years": 15,
-                "rate_pct": 4.817
-              },
-              {
-                "tenor_years": 20,
-                "rate_pct": 4.998
-              },
-              {
-                "tenor_years": 25,
-                "rate_pct": 5.007
-              },
-              {
-                "tenor_years": 30,
-                "rate_pct": 5.143
-              }
-            ]
-          },
-          "current_state": {
             "date": "2026-12-14",
             "curve": [
               {
@@ -892,20 +851,61 @@
               }
             ]
           },
+          "current_state": {
+            "date": "2026-12-15",
+            "curve": [
+              {
+                "tenor_years": 2,
+                "rate_pct": 3.375
+              },
+              {
+                "tenor_years": 3,
+                "rate_pct": 3.495
+              },
+              {
+                "tenor_years": 5,
+                "rate_pct": 3.788
+              },
+              {
+                "tenor_years": 7,
+                "rate_pct": 4.075
+              },
+              {
+                "tenor_years": 10,
+                "rate_pct": 4.396
+              },
+              {
+                "tenor_years": 15,
+                "rate_pct": 4.76
+              },
+              {
+                "tenor_years": 20,
+                "rate_pct": 4.937
+              },
+              {
+                "tenor_years": 25,
+                "rate_pct": 4.959
+              },
+              {
+                "tenor_years": 30,
+                "rate_pct": 5.087
+              }
+            ]
+          },
           "delta_bps": {
-            "2": 0.5,
-            "3": -1.0,
-            "5": -1.9,
-            "7": -2.9,
-            "10": -3.1,
-            "15": -4.0,
-            "20": -4.4,
-            "25": -3.7,
-            "30": -4.2
+            "2": -4.2,
+            "3": -4.3,
+            "5": -4.1,
+            "7": -3.4,
+            "10": -2.8,
+            "15": -1.7,
+            "20": -1.7,
+            "25": -1.1,
+            "30": -1.4
           },
           "transmission_channel": "Yield curve → new issuance/refinancing → portfolio average cost → interest charge over time.",
           "possible_impact": "Directional exposure may change if the move persists and reaches maturities that must be financed; no automatic budget amount is inferred from TEC10 alone.",
-          "curve_regime": "FLATTENING",
+          "curve_regime": "MIXED_OR_STABLE",
           "confidence": "LIVE_VERIFIED",
           "what_requires_review": [
             "Persistence of the observed curve move.",
@@ -1052,7 +1052,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "e4ed5d07d69fdf04fe968c50ad39e421259b59a04de71806647ca22ae48288fa",
+          "f1971dcf463e4b2edd32251c6c305236b9e4614e101401bdbfd808c227569358",
           "OJO_ORGANISM_STATE_V1"
         ],
         "source_urls": [
@@ -1108,20 +1108,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e4ed5d07d69fdf04fe968c50ad39e421259b59a04de71806647ca22ae48288fa",
+          "document_sha256": "f1971dcf463e4b2edd32251c6c305236b9e4614e101401bdbfd808c227569358",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e4ed5d07d69fdf04fe968c50ad39e421259b59a04de71806647ca22ae48288fa",
+          "document_sha256": "f1971dcf463e4b2edd32251c6c305236b9e4614e101401bdbfd808c227569358",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/organism-state.json",
-        "sha256": "e4ed5d07d69fdf04fe968c50ad39e421259b59a04de71806647ca22ae48288fa",
-        "bytes": 432323,
+        "sha256": "f1971dcf463e4b2edd32251c6c305236b9e4614e101401bdbfd808c227569358",
+        "bytes": 432320,
         "schema": "OJO_ORGANISM_STATE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1137,7 +1137,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "43a48ed53326b74a96510a59818aafe136eb22fe679bf42a02b1078f8695f8c4",
+          "223bb7d13a7fc9fa2bfab2838eb5c3264f11b0c824d3243f483cfe3acbf6c292",
           "OJO_FRANCE_DEBT_RATE_LIVE_V1"
         ],
         "source_urls": [
@@ -1193,20 +1193,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "43a48ed53326b74a96510a59818aafe136eb22fe679bf42a02b1078f8695f8c4",
+          "document_sha256": "223bb7d13a7fc9fa2bfab2838eb5c3264f11b0c824d3243f483cfe3acbf6c292",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "43a48ed53326b74a96510a59818aafe136eb22fe679bf42a02b1078f8695f8c4",
+          "document_sha256": "223bb7d13a7fc9fa2bfab2838eb5c3264f11b0c824d3243f483cfe3acbf6c292",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-live.json",
-        "sha256": "43a48ed53326b74a96510a59818aafe136eb22fe679bf42a02b1078f8695f8c4",
-        "bytes": 167677,
+        "sha256": "223bb7d13a7fc9fa2bfab2838eb5c3264f11b0c824d3243f483cfe3acbf6c292",
+        "bytes": 167699,
         "schema": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1345,7 +1345,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "81283fcb7dab139ea5567f08b10604806520c8f07c065bacfc77eb28779971ad",
+          "4d469a79dc3f4964024007a07d767c04bc05cfe1e17bf077218e7e521626ca73",
           "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1"
         ],
         "source_urls": [
@@ -1401,20 +1401,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "81283fcb7dab139ea5567f08b10604806520c8f07c065bacfc77eb28779971ad",
+          "document_sha256": "4d469a79dc3f4964024007a07d767c04bc05cfe1e17bf077218e7e521626ca73",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "81283fcb7dab139ea5567f08b10604806520c8f07c065bacfc77eb28779971ad",
+          "document_sha256": "4d469a79dc3f4964024007a07d767c04bc05cfe1e17bf077218e7e521626ca73",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-evolution.json",
-        "sha256": "81283fcb7dab139ea5567f08b10604806520c8f07c065bacfc77eb28779971ad",
-        "bytes": 428825,
+        "sha256": "4d469a79dc3f4964024007a07d767c04bc05cfe1e17bf077218e7e521626ca73",
+        "bytes": 428835,
         "schema": "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1724,7 +1724,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "c7a77ed78151366121712b03ad1efcf093a6e8cb1887d7a12cffe3baded40f03",
+          "eef99ede925ec74d5f5786ec4e268eded7674708fafcc9bedd4f2d11da9cdb42",
           "OJO_BUDGET_2027_LIVE_FEED_V1"
         ],
         "source_urls": [
@@ -1780,20 +1780,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "c7a77ed78151366121712b03ad1efcf093a6e8cb1887d7a12cffe3baded40f03",
+          "document_sha256": "eef99ede925ec74d5f5786ec4e268eded7674708fafcc9bedd4f2d11da9cdb42",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "c7a77ed78151366121712b03ad1efcf093a6e8cb1887d7a12cffe3baded40f03",
+          "document_sha256": "eef99ede925ec74d5f5786ec4e268eded7674708fafcc9bedd4f2d11da9cdb42",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/budget-2027-live.json",
-        "sha256": "c7a77ed78151366121712b03ad1efcf093a6e8cb1887d7a12cffe3baded40f03",
-        "bytes": 34293,
+        "sha256": "eef99ede925ec74d5f5786ec4e268eded7674708fafcc9bedd4f2d11da9cdb42",
+        "bytes": 34265,
         "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1932,7 +1932,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "8324c8cead1ececbc4b58cca16d6c7cf9803ad0d5404b285e07572d94c340537",
+          "abbbb8cfa65a5746d9dde771881142d4a1c252e4a0ff57967e7c208f76e275eb",
           "OJO_ENVIRONMENT_LIVE_V1"
         ],
         "source_urls": [
@@ -1988,20 +1988,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "8324c8cead1ececbc4b58cca16d6c7cf9803ad0d5404b285e07572d94c340537",
+          "document_sha256": "abbbb8cfa65a5746d9dde771881142d4a1c252e4a0ff57967e7c208f76e275eb",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "8324c8cead1ececbc4b58cca16d6c7cf9803ad0d5404b285e07572d94c340537",
+          "document_sha256": "abbbb8cfa65a5746d9dde771881142d4a1c252e4a0ff57967e7c208f76e275eb",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/environment-live.json",
-        "sha256": "8324c8cead1ececbc4b58cca16d6c7cf9803ad0d5404b285e07572d94c340537",
-        "bytes": 489018,
+        "sha256": "abbbb8cfa65a5746d9dde771881142d4a1c252e4a0ff57967e7c208f76e275eb",
+        "bytes": 528873,
         "schema": "OJO_ENVIRONMENT_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -2139,7 +2139,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "05e26ee039f499d6fe6fcfde85466750c747f1920a68fc70e1cc777dd10ec5ad",
+          "14369579b442877026d4988bd3cb33e11b89e091967f65a4481660c01acfc11f",
           "OJO_FRANCE_ORGANISM_V1"
         ],
         "source_urls": [
@@ -2195,20 +2195,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "05e26ee039f499d6fe6fcfde85466750c747f1920a68fc70e1cc777dd10ec5ad",
+          "document_sha256": "14369579b442877026d4988bd3cb33e11b89e091967f65a4481660c01acfc11f",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "05e26ee039f499d6fe6fcfde85466750c747f1920a68fc70e1cc777dd10ec5ad",
+          "document_sha256": "14369579b442877026d4988bd3cb33e11b89e091967f65a4481660c01acfc11f",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-organism.json",
-        "sha256": "05e26ee039f499d6fe6fcfde85466750c747f1920a68fc70e1cc777dd10ec5ad",
-        "bytes": 16099,
+        "sha256": "14369579b442877026d4988bd3cb33e11b89e091967f65a4481660c01acfc11f",
+        "bytes": 16080,
         "schema": "OJO_FRANCE_ORGANISM_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
