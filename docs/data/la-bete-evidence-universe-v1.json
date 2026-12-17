@@ -29,10 +29,10 @@
     "unpopulated_kinds_are_not_fabricated": true
   },
   "state": "READ_ONLY_PUBLIC_PROOFGRAPH_DERIVED_PROJECTION",
-  "projection_fingerprint": "ed22e0fbba0c7baa6c0d6838dfefa6bb0a08b4474f8bfb8d9cff6c0795afcd82",
+  "projection_fingerprint": "0da66352d95aa59f482f28aae4b959b5774840c690d2f3cdc4a3c1274a245ba0",
   "generated_from": {
-    "live_snapshot_id": "OJO-DA6FD46CCD3877E0",
-    "live_sequence": 167,
+    "live_snapshot_id": "OJO-7610D8C622EA3622",
+    "live_sequence": 168,
     "territory_discovery_fingerprint": "da4d00d7c42e4d68445450c60329f6d50f6d1ed453c087aca9cd0df519e701df",
     "living_identity_fingerprint": "b6ce0928ff88074dcd5dbde2664ecfc019082f4cf60f1cc7f071791a1f768fd7"
   },
@@ -605,7 +605,7 @@
       "label": "TEC10 observé",
       "department_code": null,
       "lane": null,
-      "evidence_state": "LIVE_VERIFIED",
+      "evidence_state": "CROSSCHECKED",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
@@ -619,13 +619,13 @@
         ]
       },
       "trust": {
-        "index": 73,
-        "label": "SOLIDE",
+        "index": 96,
+        "label": "FORTE",
         "components": {
-          "source_quality": 78,
+          "source_quality": 96,
           "provenance": 100,
-          "coherence": 52,
-          "crosscheck": 55,
+          "coherence": 96,
+          "crosscheck": 92,
           "media_structure": null
         },
         "reasons": {
@@ -637,18 +637,18 @@
             "empreinte / référence de preuve"
           ],
           "coherence": [
-            "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+            "Le claim est explicitement recoupé."
           ],
           "crosscheck": [
-            "Référence(s) liée(s), mais le claim n'est pas recoupé sur la même portée et le même millésime."
+            "2 références indépendantes ou complémentaires sont reliées."
           ],
           "media_structure": []
         }
       },
       "coherence": {
-        "score": 52,
+        "score": 96,
         "reasons": [
-          "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+          "Le claim est explicitement recoupé."
         ],
         "contradictions": []
       },
@@ -662,7 +662,7 @@
       "uscrc": {
         "status": "COMPATIBILITY_PROFILE_NOT_CERTIFICATE",
         "engine_binding": "USCRC_PRE_EVENT_PATTERN_CORE_V1_READ_ONLY_CONTEXT",
-        "reliability_index": 73,
+        "reliability_index": 96,
         "certificate_issued": false
       },
       "patrimonial_analysis": {},
@@ -676,7 +676,7 @@
       "label": "Courbe TEC 1–30 ans",
       "department_code": null,
       "lane": null,
-      "evidence_state": "LIVE_VERIFIED",
+      "evidence_state": "CROSSCHECKED",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
@@ -690,13 +690,13 @@
         ]
       },
       "trust": {
-        "index": 73,
-        "label": "SOLIDE",
+        "index": 96,
+        "label": "FORTE",
         "components": {
-          "source_quality": 78,
+          "source_quality": 96,
           "provenance": 100,
-          "coherence": 52,
-          "crosscheck": 55,
+          "coherence": 96,
+          "crosscheck": 92,
           "media_structure": null
         },
         "reasons": {
@@ -708,18 +708,18 @@
             "empreinte / référence de preuve"
           ],
           "coherence": [
-            "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+            "Le claim est explicitement recoupé."
           ],
           "crosscheck": [
-            "Référence(s) liée(s), mais le claim n'est pas recoupé sur la même portée et le même millésime."
+            "2 références indépendantes ou complémentaires sont reliées."
           ],
           "media_structure": []
         }
       },
       "coherence": {
-        "score": 52,
+        "score": 96,
         "reasons": [
-          "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+          "Le claim est explicitement recoupé."
         ],
         "contradictions": []
       },
@@ -733,7 +733,7 @@
       "uscrc": {
         "status": "COMPATIBILITY_PROFILE_NOT_CERTIFICATE",
         "engine_binding": "USCRC_PRE_EVENT_PATTERN_CORE_V1_READ_ONLY_CONTEXT",
-        "reliability_index": 73,
+        "reliability_index": 96,
         "certificate_issued": false
       },
       "patrimonial_analysis": {},
@@ -752,7 +752,7 @@
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
           "decision_delta",
-          "OJO-DA6FD46CCD3877E0"
+          "OJO-7610D8C622EA3622"
         ],
         "source_urls": [
           "data/france-debt-rate-live.json"
@@ -779,7 +779,7 @@
             "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
           ],
           "crosscheck": [
-            "2 références indépendantes ou complémentaires sont reliées."
+            "3 références indépendantes ou complémentaires sont reliées."
           ],
           "media_structure": []
         }
@@ -855,6 +855,10 @@
             "date": "2026-12-17",
             "curve": [
               {
+                "tenor_years": 1,
+                "rate_pct": 3.295
+              },
+              {
                 "tenor_years": 2,
                 "rate_pct": 3.402
               },
@@ -906,7 +910,7 @@
           "transmission_channel": "Yield curve → new issuance/refinancing → portfolio average cost → interest charge over time.",
           "possible_impact": "Directional exposure may change if the move persists and reaches maturities that must be financed; no automatic budget amount is inferred from TEC10 alone.",
           "curve_regime": "PARALLEL_UP",
-          "confidence": "LIVE_VERIFIED",
+          "confidence": "CROSSCHECKED",
           "what_requires_review": [
             "Persistence of the observed curve move.",
             "Maturity stock actually exposed after buybacks and indexation.",
@@ -1052,7 +1056,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "d63d37325573a7935c534431e410a127168299d1f394b3ae78e84d8289bddfd8",
+          "8e08ad5d9893e701f56dce3e868b83e67b4a77480b8de25d6d826dd4c80f7dec",
           "OJO_ORGANISM_STATE_V1"
         ],
         "source_urls": [
@@ -1108,20 +1112,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "d63d37325573a7935c534431e410a127168299d1f394b3ae78e84d8289bddfd8",
+          "document_sha256": "8e08ad5d9893e701f56dce3e868b83e67b4a77480b8de25d6d826dd4c80f7dec",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "d63d37325573a7935c534431e410a127168299d1f394b3ae78e84d8289bddfd8",
+          "document_sha256": "8e08ad5d9893e701f56dce3e868b83e67b4a77480b8de25d6d826dd4c80f7dec",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/organism-state.json",
-        "sha256": "d63d37325573a7935c534431e410a127168299d1f394b3ae78e84d8289bddfd8",
-        "bytes": 432362,
+        "sha256": "8e08ad5d9893e701f56dce3e868b83e67b4a77480b8de25d6d826dd4c80f7dec",
+        "bytes": 432370,
         "schema": "OJO_ORGANISM_STATE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1137,7 +1141,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "3d87db33154f956d2c0025658ac92c5f697f8f8cfc771ac359fa929fe0d62ec2",
+          "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
           "OJO_FRANCE_DEBT_RATE_LIVE_V1"
         ],
         "source_urls": [
@@ -1193,20 +1197,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "3d87db33154f956d2c0025658ac92c5f697f8f8cfc771ac359fa929fe0d62ec2",
+          "document_sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "3d87db33154f956d2c0025658ac92c5f697f8f8cfc771ac359fa929fe0d62ec2",
+          "document_sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-live.json",
-        "sha256": "3d87db33154f956d2c0025658ac92c5f697f8f8cfc771ac359fa929fe0d62ec2",
-        "bytes": 170188,
+        "sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
+        "bytes": 169477,
         "schema": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1345,7 +1349,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "f43dec689db61f802f86b41692df9b6ca7d96a3562811599dbb7e700fb8d7721",
+          "534c9b8735d788540f74d72b38559676991d415c45f298ed728fd1d2b67a9962",
           "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1"
         ],
         "source_urls": [
@@ -1401,20 +1405,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "f43dec689db61f802f86b41692df9b6ca7d96a3562811599dbb7e700fb8d7721",
+          "document_sha256": "534c9b8735d788540f74d72b38559676991d415c45f298ed728fd1d2b67a9962",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "f43dec689db61f802f86b41692df9b6ca7d96a3562811599dbb7e700fb8d7721",
+          "document_sha256": "534c9b8735d788540f74d72b38559676991d415c45f298ed728fd1d2b67a9962",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-evolution.json",
-        "sha256": "f43dec689db61f802f86b41692df9b6ca7d96a3562811599dbb7e700fb8d7721",
-        "bytes": 431381,
+        "sha256": "534c9b8735d788540f74d72b38559676991d415c45f298ed728fd1d2b67a9962",
+        "bytes": 432072,
         "schema": "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1724,7 +1728,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "f1945c55a73dc68dba1122c0417ec8cced7f98d8fa90a7d877e20bbd9ece0bee",
+          "55ab54d4ff3f2d9a9be92106553a43478138c078245f88aeab9e0a7d9f655064",
           "OJO_BUDGET_2027_LIVE_FEED_V1"
         ],
         "source_urls": [
@@ -1780,20 +1784,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "f1945c55a73dc68dba1122c0417ec8cced7f98d8fa90a7d877e20bbd9ece0bee",
+          "document_sha256": "55ab54d4ff3f2d9a9be92106553a43478138c078245f88aeab9e0a7d9f655064",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "f1945c55a73dc68dba1122c0417ec8cced7f98d8fa90a7d877e20bbd9ece0bee",
+          "document_sha256": "55ab54d4ff3f2d9a9be92106553a43478138c078245f88aeab9e0a7d9f655064",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/budget-2027-live.json",
-        "sha256": "f1945c55a73dc68dba1122c0417ec8cced7f98d8fa90a7d877e20bbd9ece0bee",
-        "bytes": 34279,
+        "sha256": "55ab54d4ff3f2d9a9be92106553a43478138c078245f88aeab9e0a7d9f655064",
+        "bytes": 33405,
         "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1932,7 +1936,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "adf85c361e83d982751f0702431ceb7748247823b4e04e7287ef615a2b7e6902",
+          "45092f566c100655d3cf3f10c1fabd67457cb8857de09f62781fc44fbc5d202c",
           "OJO_ENVIRONMENT_LIVE_V1"
         ],
         "source_urls": [
@@ -1988,20 +1992,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "adf85c361e83d982751f0702431ceb7748247823b4e04e7287ef615a2b7e6902",
+          "document_sha256": "45092f566c100655d3cf3f10c1fabd67457cb8857de09f62781fc44fbc5d202c",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "adf85c361e83d982751f0702431ceb7748247823b4e04e7287ef615a2b7e6902",
+          "document_sha256": "45092f566c100655d3cf3f10c1fabd67457cb8857de09f62781fc44fbc5d202c",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/environment-live.json",
-        "sha256": "adf85c361e83d982751f0702431ceb7748247823b4e04e7287ef615a2b7e6902",
-        "bytes": 486886,
+        "sha256": "45092f566c100655d3cf3f10c1fabd67457cb8857de09f62781fc44fbc5d202c",
+        "bytes": 526338,
         "schema": "OJO_ENVIRONMENT_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -2139,7 +2143,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "1f9c31d125bd3cada8ad86dd9d12b02943a1e2a7035eb3a96add2b3aaa958a66",
+          "5ca2bd2d400096c510bd3069f05b9ff4457eb501815422cfa892a98b03742d8d",
           "OJO_FRANCE_ORGANISM_V1"
         ],
         "source_urls": [
@@ -2195,20 +2199,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "1f9c31d125bd3cada8ad86dd9d12b02943a1e2a7035eb3a96add2b3aaa958a66",
+          "document_sha256": "5ca2bd2d400096c510bd3069f05b9ff4457eb501815422cfa892a98b03742d8d",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "1f9c31d125bd3cada8ad86dd9d12b02943a1e2a7035eb3a96add2b3aaa958a66",
+          "document_sha256": "5ca2bd2d400096c510bd3069f05b9ff4457eb501815422cfa892a98b03742d8d",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-organism.json",
-        "sha256": "1f9c31d125bd3cada8ad86dd9d12b02943a1e2a7035eb3a96add2b3aaa958a66",
-        "bytes": 16086,
+        "sha256": "5ca2bd2d400096c510bd3069f05b9ff4457eb501815422cfa892a98b03742d8d",
+        "bytes": 16106,
         "schema": "OJO_FRANCE_ORGANISM_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -13971,10 +13975,10 @@
     "source:BDF_TEC": {
       "object_id": "source:BDF_TEC",
       "kind": "SOURCE",
-      "label": "TEC10 quotidien · page officielle",
+      "label": "Courbe TEC quotidienne · page officielle",
       "department_code": null,
       "lane": null,
-      "evidence_state": "UNAVAILABLE",
+      "evidence_state": "LIVE_VERIFIED",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
@@ -13986,12 +13990,12 @@
         ]
       },
       "trust": {
-        "index": 58,
-        "label": "PARTIELLE",
+        "index": 93,
+        "label": "FORTE",
         "components": {
-          "source_quality": 20,
-          "provenance": 80,
-          "coherence": 52,
+          "source_quality": 96,
+          "provenance": 100,
+          "coherence": 82,
           "crosscheck": 92,
           "media_structure": null
         },
@@ -14000,10 +14004,11 @@
             "identifiant stable",
             "source ou URL",
             "producteur / éditeur",
-            "date / millésime"
+            "date / millésime",
+            "empreinte / référence de preuve"
           ],
           "coherence": [
-            "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+            "Objet issu d'une source officielle mais représentativité à interpréter séparément."
           ],
           "crosscheck": [
             "2 références indépendantes ou complémentaires sont reliées."
@@ -14012,9 +14017,9 @@
         }
       },
       "coherence": {
-        "score": 52,
+        "score": 82,
         "reasons": [
-          "Cohérence contextuelle partielle ; preuve indépendante supplémentaire utile."
+          "Objet issu d'une source officielle mais représentativité à interpréter séparément."
         ],
         "contradictions": []
       },
@@ -14028,15 +14033,13 @@
       "uscrc": {
         "status": "COMPATIBILITY_PROFILE_NOT_CERTIFICATE",
         "engine_binding": "USCRC_PRE_EVENT_PATTERN_CORE_V1_READ_ONLY_CONTEXT",
-        "reliability_index": 58,
+        "reliability_index": 93,
         "certificate_issued": false
       },
       "patrimonial_analysis": {},
       "object_refs": [],
       "object_meta": {},
-      "what_would_raise_confidence": [
-        "Rafraîchir ou recouper la source avec une preuve de même portée."
-      ]
+      "what_would_raise_confidence": []
     },
     "source:BDF_WEBSTAT": {
       "object_id": "source:BDF_WEBSTAT",
@@ -14044,7 +14047,7 @@
       "label": "Historique CNO-TEC · export CSV",
       "department_code": null,
       "lane": null,
-      "evidence_state": "LIVE_VERIFIED",
+      "evidence_state": "CROSSCHECKED",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
