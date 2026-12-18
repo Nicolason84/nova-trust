@@ -29,11 +29,11 @@
     "unpopulated_kinds_are_not_fabricated": true
   },
   "state": "READ_ONLY_PUBLIC_PROOFGRAPH_DERIVED_PROJECTION",
-  "projection_fingerprint": "1255cc4b2577049acf61568eb526ed330022412dc5bb6f9cfe8d387dbafbdd7f",
+  "projection_fingerprint": "2d693fb26629def45a66ca1bf9c1e5cd201922f006933b674fffbc8c0b109af8",
   "generated_from": {
-    "live_snapshot_id": "OJO-7610D8C622EA3622",
-    "live_sequence": 168,
-    "territory_discovery_fingerprint": "da4d00d7c42e4d68445450c60329f6d50f6d1ed453c087aca9cd0df519e701df",
+    "live_snapshot_id": "OJO-443301141A87AA44",
+    "live_sequence": 169,
+    "territory_discovery_fingerprint": "d944dd599ec51a3a8d10111fbbfaea82751356415a5accf24e6f3490c8294519",
     "living_identity_fingerprint": "b6ce0928ff88074dcd5dbde2664ecfc019082f4cf60f1cc7f071791a1f768fd7"
   },
   "contract": {
@@ -400,7 +400,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -614,7 +614,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -685,7 +685,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -752,7 +752,7 @@
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
           "decision_delta",
-          "OJO-7610D8C622EA3622"
+          "OJO-443301141A87AA44"
         ],
         "source_urls": [
           "data/france-debt-rate-live.json"
@@ -811,47 +811,6 @@
         "signal": {
           "status": "MATERIAL_CHANGE",
           "previous_state": {
-            "date": "2026-12-16",
-            "curve": [
-              {
-                "tenor_years": 2,
-                "rate_pct": 3.356
-              },
-              {
-                "tenor_years": 3,
-                "rate_pct": 3.481
-              },
-              {
-                "tenor_years": 5,
-                "rate_pct": 3.784
-              },
-              {
-                "tenor_years": 7,
-                "rate_pct": 4.078
-              },
-              {
-                "tenor_years": 10,
-                "rate_pct": 4.408
-              },
-              {
-                "tenor_years": 15,
-                "rate_pct": 4.776
-              },
-              {
-                "tenor_years": 20,
-                "rate_pct": 4.964
-              },
-              {
-                "tenor_years": 25,
-                "rate_pct": 4.991
-              },
-              {
-                "tenor_years": 30,
-                "rate_pct": 5.122
-              }
-            ]
-          },
-          "current_state": {
             "date": "2026-12-17",
             "curve": [
               {
@@ -896,16 +855,62 @@
               }
             ]
           },
+          "current_state": {
+            "date": "2026-12-18",
+            "curve": [
+              {
+                "tenor_years": 1,
+                "rate_pct": 3.306
+              },
+              {
+                "tenor_years": 2,
+                "rate_pct": 3.436
+              },
+              {
+                "tenor_years": 3,
+                "rate_pct": 3.554
+              },
+              {
+                "tenor_years": 5,
+                "rate_pct": 3.864
+              },
+              {
+                "tenor_years": 7,
+                "rate_pct": 4.175
+              },
+              {
+                "tenor_years": 10,
+                "rate_pct": 4.516
+              },
+              {
+                "tenor_years": 15,
+                "rate_pct": 4.886
+              },
+              {
+                "tenor_years": 20,
+                "rate_pct": 5.07
+              },
+              {
+                "tenor_years": 25,
+                "rate_pct": 5.11
+              },
+              {
+                "tenor_years": 30,
+                "rate_pct": 5.229
+              }
+            ]
+          },
           "delta_bps": {
-            "2": 4.6,
-            "3": 4.1,
-            "5": 5.8,
-            "7": 7.0,
-            "10": 8.0,
-            "15": 7.1,
-            "20": 6.8,
-            "25": 6.6,
-            "30": 6.5
+            "1": 1.1,
+            "2": 3.4,
+            "3": 3.2,
+            "5": 2.2,
+            "7": 2.7,
+            "10": 2.8,
+            "15": 3.9,
+            "20": 3.8,
+            "25": 5.3,
+            "30": 4.2
           },
           "transmission_channel": "Yield curve → new issuance/refinancing → portfolio average cost → interest charge over time.",
           "possible_impact": "Directional exposure may change if the move persists and reaches maturities that must be financed; no automatic budget amount is inferred from TEC10 alone.",
@@ -1056,7 +1061,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "0761b9b67cb63316a26670b7abde21cd778f7d7bfa414ff1b41e241fc8232eb9",
+          "d7c93eee1a6c6918f2f469916e78589fed8139e7c25ab0251543680b3fbd4f4f",
           "OJO_ORGANISM_STATE_V1"
         ],
         "source_urls": [
@@ -1112,20 +1117,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "0761b9b67cb63316a26670b7abde21cd778f7d7bfa414ff1b41e241fc8232eb9",
+          "document_sha256": "d7c93eee1a6c6918f2f469916e78589fed8139e7c25ab0251543680b3fbd4f4f",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "0761b9b67cb63316a26670b7abde21cd778f7d7bfa414ff1b41e241fc8232eb9",
+          "document_sha256": "d7c93eee1a6c6918f2f469916e78589fed8139e7c25ab0251543680b3fbd4f4f",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/organism-state.json",
-        "sha256": "0761b9b67cb63316a26670b7abde21cd778f7d7bfa414ff1b41e241fc8232eb9",
-        "bytes": 432403,
+        "sha256": "d7c93eee1a6c6918f2f469916e78589fed8139e7c25ab0251543680b3fbd4f4f",
+        "bytes": 432397,
         "schema": "OJO_ORGANISM_STATE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1141,7 +1146,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
+          "e1e7a3c6c927b686b7dfdaad3c6952c8bd44eab232855c6d90a503131ff29e70",
           "OJO_FRANCE_DEBT_RATE_LIVE_V1"
         ],
         "source_urls": [
@@ -1197,20 +1202,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
+          "document_sha256": "e1e7a3c6c927b686b7dfdaad3c6952c8bd44eab232855c6d90a503131ff29e70",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
+          "document_sha256": "e1e7a3c6c927b686b7dfdaad3c6952c8bd44eab232855c6d90a503131ff29e70",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-live.json",
-        "sha256": "bd0f883e8e04628c8bbd77c030d4a51b7fb991779ae8e91dae4ef773d341aebc",
-        "bytes": 169477,
+        "sha256": "e1e7a3c6c927b686b7dfdaad3c6952c8bd44eab232855c6d90a503131ff29e70",
+        "bytes": 171079,
         "schema": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1349,7 +1354,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "cfba63b3ded1341baeeb4d0f5ba2107415427c572a0c6b9b050bb142e8e52333",
+          "949e5d921993ca03ecd02d7dfe91d1bb19ed1598831b1d349037a2eb4efee5ed",
           "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1"
         ],
         "source_urls": [
@@ -1405,20 +1410,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "cfba63b3ded1341baeeb4d0f5ba2107415427c572a0c6b9b050bb142e8e52333",
+          "document_sha256": "949e5d921993ca03ecd02d7dfe91d1bb19ed1598831b1d349037a2eb4efee5ed",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "cfba63b3ded1341baeeb4d0f5ba2107415427c572a0c6b9b050bb142e8e52333",
+          "document_sha256": "949e5d921993ca03ecd02d7dfe91d1bb19ed1598831b1d349037a2eb4efee5ed",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-evolution.json",
-        "sha256": "cfba63b3ded1341baeeb4d0f5ba2107415427c572a0c6b9b050bb142e8e52333",
-        "bytes": 431478,
+        "sha256": "949e5d921993ca03ecd02d7dfe91d1bb19ed1598831b1d349037a2eb4efee5ed",
+        "bytes": 431476,
         "schema": "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1642,7 +1647,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "e0c7acf0b2af6a8e6de5d2b41e8c8a5563668249db19395a3fdc92d2b9464400",
+          "b8c0893980c4b30df75ad0e5162e188965bf1283ee93cc4c06fbf9d1b6504943",
           "OJO_FRANCE_TOPOLOGY_V2"
         ],
         "source_urls": [
@@ -1699,19 +1704,19 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e0c7acf0b2af6a8e6de5d2b41e8c8a5563668249db19395a3fdc92d2b9464400",
+          "document_sha256": "b8c0893980c4b30df75ad0e5162e188965bf1283ee93cc4c06fbf9d1b6504943",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e0c7acf0b2af6a8e6de5d2b41e8c8a5563668249db19395a3fdc92d2b9464400",
+          "document_sha256": "b8c0893980c4b30df75ad0e5162e188965bf1283ee93cc4c06fbf9d1b6504943",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-topology.json",
-        "sha256": "e0c7acf0b2af6a8e6de5d2b41e8c8a5563668249db19395a3fdc92d2b9464400",
+        "sha256": "b8c0893980c4b30df75ad0e5162e188965bf1283ee93cc4c06fbf9d1b6504943",
         "bytes": 2001837,
         "schema": "OJO_FRANCE_TOPOLOGY_V2",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
@@ -1728,7 +1733,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "c6cdb6475fea1d8eebeecd87e92070511c1706c08a3afbe8d975ef98a847803e",
+          "f07aa296450c25efdfa27b53ecc3e0637e039e6d16c988f03bbdec580811cabe",
           "OJO_BUDGET_2027_LIVE_FEED_V1"
         ],
         "source_urls": [
@@ -1784,20 +1789,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "c6cdb6475fea1d8eebeecd87e92070511c1706c08a3afbe8d975ef98a847803e",
+          "document_sha256": "f07aa296450c25efdfa27b53ecc3e0637e039e6d16c988f03bbdec580811cabe",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "c6cdb6475fea1d8eebeecd87e92070511c1706c08a3afbe8d975ef98a847803e",
+          "document_sha256": "f07aa296450c25efdfa27b53ecc3e0637e039e6d16c988f03bbdec580811cabe",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/budget-2027-live.json",
-        "sha256": "c6cdb6475fea1d8eebeecd87e92070511c1706c08a3afbe8d975ef98a847803e",
-        "bytes": 33478,
+        "sha256": "f07aa296450c25efdfa27b53ecc3e0637e039e6d16c988f03bbdec580811cabe",
+        "bytes": 34430,
         "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1936,7 +1941,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "dd6acd2b147f7c923a53d4200eb42e42588caa75bdc21bd7386a61f231eb7a1c",
+          "2a586d9f8d8ccc032f281712b29b74c477e1d14e4ca64b345797a3e9fa05f3a9",
           "OJO_ENVIRONMENT_LIVE_V1"
         ],
         "source_urls": [
@@ -1992,20 +1997,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "dd6acd2b147f7c923a53d4200eb42e42588caa75bdc21bd7386a61f231eb7a1c",
+          "document_sha256": "2a586d9f8d8ccc032f281712b29b74c477e1d14e4ca64b345797a3e9fa05f3a9",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "dd6acd2b147f7c923a53d4200eb42e42588caa75bdc21bd7386a61f231eb7a1c",
+          "document_sha256": "2a586d9f8d8ccc032f281712b29b74c477e1d14e4ca64b345797a3e9fa05f3a9",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/environment-live.json",
-        "sha256": "dd6acd2b147f7c923a53d4200eb42e42588caa75bdc21bd7386a61f231eb7a1c",
-        "bytes": 523411,
+        "sha256": "2a586d9f8d8ccc032f281712b29b74c477e1d14e4ca64b345797a3e9fa05f3a9",
+        "bytes": 506488,
         "schema": "OJO_ENVIRONMENT_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -2143,7 +2148,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "cc9cc661289bc9e4b652f12a947bbc14d618dc383a126c3b7434aa71fa870dbd",
+          "f5b4ca2aa9d6d8ce795bbfe19b64deb22413e304abe9c7201818042d37747450",
           "OJO_FRANCE_ORGANISM_V1"
         ],
         "source_urls": [
@@ -2199,20 +2204,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "cc9cc661289bc9e4b652f12a947bbc14d618dc383a126c3b7434aa71fa870dbd",
+          "document_sha256": "f5b4ca2aa9d6d8ce795bbfe19b64deb22413e304abe9c7201818042d37747450",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "cc9cc661289bc9e4b652f12a947bbc14d618dc383a126c3b7434aa71fa870dbd",
+          "document_sha256": "f5b4ca2aa9d6d8ce795bbfe19b64deb22413e304abe9c7201818042d37747450",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-organism.json",
-        "sha256": "cc9cc661289bc9e4b652f12a947bbc14d618dc383a126c3b7434aa71fa870dbd",
-        "bytes": 16107,
+        "sha256": "f5b4ca2aa9d6d8ce795bbfe19b64deb22413e304abe9c7201818042d37747450",
+        "bytes": 16099,
         "schema": "OJO_FRANCE_ORGANISM_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -2351,7 +2356,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "7a09be1beb8b6a94b11625af7467abf19adee61993b515cf21ffb3e79a9d5dcd",
+          "998b649d93d6f1a6573406d3a9892f06edc7e5b22743043dca24c269dfab40b6",
           "LA_BETE_TERRITORY_DISCOVERY_CANDIDATES_V1"
         ],
         "source_urls": [
@@ -2408,20 +2413,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "7a09be1beb8b6a94b11625af7467abf19adee61993b515cf21ffb3e79a9d5dcd",
+          "document_sha256": "998b649d93d6f1a6573406d3a9892f06edc7e5b22743043dca24c269dfab40b6",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "7a09be1beb8b6a94b11625af7467abf19adee61993b515cf21ffb3e79a9d5dcd",
+          "document_sha256": "998b649d93d6f1a6573406d3a9892f06edc7e5b22743043dca24c269dfab40b6",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/la-bete-territory-discovery-candidates-v1.json",
-        "sha256": "7a09be1beb8b6a94b11625af7467abf19adee61993b515cf21ffb3e79a9d5dcd",
-        "bytes": 1883105,
+        "sha256": "998b649d93d6f1a6573406d3a9892f06edc7e5b22743043dca24c269dfab40b6",
+        "bytes": 1882364,
         "schema": "LA_BETE_TERRITORY_DISCOVERY_CANDIDATES_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -3955,7 +3960,7 @@
           "source:BDF_TEC"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17"
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18"
         ]
       },
       "trust": {
@@ -4154,9 +4159,9 @@
           "commons:library:LI6649",
           "commons:library:LI20596",
           "commons:library:LI42",
-          "heritage:merimee:PA00093002",
-          "heritage:merimee:PA00092979",
-          "heritage:merimee:PA00092972",
+          "heritage:merimee:PA00125272",
+          "heritage:merimee:PA00125270",
+          "heritage:merimee:PA00125271",
           "commons:library:LI16591",
           "commons:library:LI15288",
           "commons:library:LI16129",
@@ -4190,9 +4195,9 @@
           "commons:library:LI12684",
           "commons:library:LI12751",
           "commons:library:LI12694",
-          "heritage:merimee:PA00093822",
-          "heritage:merimee:PA00093833",
-          "heritage:merimee:PA00093803",
+          "heritage:merimee:PA00125555",
+          "heritage:merimee:PA00132657",
+          "heritage:merimee:PA00125554",
           "commons:library:LI16334",
           "commons:library:LI16339",
           "commons:library:LI16358",
@@ -4733,9 +4738,9 @@
           "https://pop.culture.gouv.fr/notice/merimee/PA00115661",
           "https://pop.culture.gouv.fr/notice/merimee/PA00115835",
           "https://pop.culture.gouv.fr/notice/merimee/PA00115578",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093002",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00092979",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00092972",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125272",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125270",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125271",
           "https://pop.culture.gouv.fr/notice/merimee/PA00080455",
           "https://pop.culture.gouv.fr/notice/merimee/PA00080480",
           "https://pop.culture.gouv.fr/notice/merimee/PA00080470",
@@ -4751,9 +4756,9 @@
           "https://pop.culture.gouv.fr/notice/merimee/PA00078429",
           "https://pop.culture.gouv.fr/notice/merimee/PA00078527",
           "https://pop.culture.gouv.fr/notice/merimee/PA00078467",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093822",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093833",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093803",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125555",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00132657",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125554",
           "https://pop.culture.gouv.fr/notice/merimee/PA00078066",
           "https://pop.culture.gouv.fr/notice/merimee/PA00078021",
           "https://pop.culture.gouv.fr/notice/merimee/PA00078128",
@@ -5116,9 +5121,9 @@
         "commons:library:LI6649",
         "commons:library:LI20596",
         "commons:library:LI42",
-        "heritage:merimee:PA00093002",
-        "heritage:merimee:PA00092979",
-        "heritage:merimee:PA00092972",
+        "heritage:merimee:PA00125272",
+        "heritage:merimee:PA00125270",
+        "heritage:merimee:PA00125271",
         "commons:library:LI16591",
         "commons:library:LI15288",
         "commons:library:LI16129",
@@ -5152,9 +5157,9 @@
         "commons:library:LI12684",
         "commons:library:LI12751",
         "commons:library:LI12694",
-        "heritage:merimee:PA00093822",
-        "heritage:merimee:PA00093833",
-        "heritage:merimee:PA00093803",
+        "heritage:merimee:PA00125555",
+        "heritage:merimee:PA00132657",
+        "heritage:merimee:PA00125554",
         "commons:library:LI16334",
         "commons:library:LI16339",
         "commons:library:LI16358",
@@ -13986,7 +13991,7 @@
           "TEC_CURVE"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17"
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18"
         ]
       },
       "trust": {
@@ -16393,20 +16398,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:03:heritage:merimee:PA00092972": {
-      "object_id": "territory:03:heritage:merimee:PA00092972",
+    "territory:03:heritage:merimee:PA00125270": {
+      "object_id": "territory:03:heritage:merimee:PA00125270",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Croix dite Croix des Ages ou Croix de la Roi",
+      "label": "Château d'Idogne",
       "department_code": "03",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00092972"
+          "heritage:merimee:PA00125270"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00092972"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125270"
         ]
       },
       "trust": {
@@ -16462,20 +16467,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:03:heritage:merimee:PA00092979": {
-      "object_id": "territory:03:heritage:merimee:PA00092979",
+    "territory:03:heritage:merimee:PA00125271": {
+      "object_id": "territory:03:heritage:merimee:PA00125271",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Ancien prieuré de Saint-Maurice",
+      "label": "Château de Fontorte",
       "department_code": "03",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00092979"
+          "heritage:merimee:PA00125271"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00092979"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125271"
         ]
       },
       "trust": {
@@ -16531,20 +16536,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:03:heritage:merimee:PA00093002": {
-      "object_id": "territory:03:heritage:merimee:PA00093002",
+    "territory:03:heritage:merimee:PA00125272": {
+      "object_id": "territory:03:heritage:merimee:PA00125272",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Château",
+      "label": "Chapelle Saint-Rémy",
       "department_code": "03",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00093002"
+          "heritage:merimee:PA00125272"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093002"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125272"
         ]
       },
       "trust": {
@@ -22204,20 +22209,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:09:heritage:merimee:PA00093803": {
-      "object_id": "territory:09:heritage:merimee:PA00093803",
+    "territory:09:heritage:merimee:PA00125554": {
+      "object_id": "territory:09:heritage:merimee:PA00125554",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Chapelle du cimetière de Bensa",
+      "label": "Église",
       "department_code": "09",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00093803"
+          "heritage:merimee:PA00125554"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093803"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125554"
         ]
       },
       "trust": {
@@ -22273,20 +22278,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:09:heritage:merimee:PA00093822": {
-      "object_id": "territory:09:heritage:merimee:PA00093822",
+    "territory:09:heritage:merimee:PA00125555": {
+      "object_id": "territory:09:heritage:merimee:PA00125555",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Restes de l'ancienne église de Merens-d'En-Haut",
+      "label": "Palais épiscopal",
       "department_code": "09",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00093822"
+          "heritage:merimee:PA00125555"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093822"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00125555"
         ]
       },
       "trust": {
@@ -22342,20 +22347,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:09:heritage:merimee:PA00093833": {
-      "object_id": "territory:09:heritage:merimee:PA00093833",
+    "territory:09:heritage:merimee:PA00132657": {
+      "object_id": "territory:09:heritage:merimee:PA00132657",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Maison Ancely",
+      "label": "Maison-forte",
       "department_code": "09",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00093833"
+          "heritage:merimee:PA00132657"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00093833"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00132657"
         ]
       },
       "trust": {
