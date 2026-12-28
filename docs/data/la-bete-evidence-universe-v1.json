@@ -29,11 +29,11 @@
     "unpopulated_kinds_are_not_fabricated": true
   },
   "state": "READ_ONLY_PUBLIC_PROOFGRAPH_DERIVED_PROJECTION",
-  "projection_fingerprint": "04be10e1039ce12a8c6ac72ed72ed608512d596155e98bf978be06a42d26cad9",
+  "projection_fingerprint": "e3823468012b77fe2e06ee35e20d33cd54c8449ad44d44ad41f751cf8613beb9",
   "generated_from": {
-    "live_snapshot_id": "OJO-1B877FF21AD07898",
-    "live_sequence": 175,
-    "territory_discovery_fingerprint": "702aaface5ffa8d7377aac6e46edd528c6ba3021631f431d4271d49477329774",
+    "live_snapshot_id": "OJO-A4B3352F2BB312B2",
+    "live_sequence": 176,
+    "territory_discovery_fingerprint": "3656519845ac38ad83fa67310ea78b773e78418bca6d3d0abb3074942b071a02",
     "living_identity_fingerprint": "b6ce0928ff88074dcd5dbde2664ecfc019082f4cf60f1cc7f071791a1f768fd7"
   },
   "contract": {
@@ -400,7 +400,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -614,7 +614,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -685,7 +685,7 @@
           "BDF_WEBSTAT"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23",
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28",
           "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
         ]
       },
@@ -752,7 +752,7 @@
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
           "decision_delta",
-          "OJO-1B877FF21AD07898"
+          "OJO-A4B3352F2BB312B2"
         ],
         "source_urls": [
           "data/france-debt-rate-live.json"
@@ -811,51 +811,6 @@
         "signal": {
           "status": "MATERIAL_CHANGE",
           "previous_state": {
-            "date": "2026-12-22",
-            "curve": [
-              {
-                "tenor_years": 1,
-                "rate_pct": 3.364
-              },
-              {
-                "tenor_years": 2,
-                "rate_pct": 3.515
-              },
-              {
-                "tenor_years": 3,
-                "rate_pct": 3.646
-              },
-              {
-                "tenor_years": 5,
-                "rate_pct": 3.953
-              },
-              {
-                "tenor_years": 7,
-                "rate_pct": 4.258
-              },
-              {
-                "tenor_years": 10,
-                "rate_pct": 4.607
-              },
-              {
-                "tenor_years": 15,
-                "rate_pct": 4.975
-              },
-              {
-                "tenor_years": 20,
-                "rate_pct": 5.162
-              },
-              {
-                "tenor_years": 25,
-                "rate_pct": 5.215
-              },
-              {
-                "tenor_years": 30,
-                "rate_pct": 5.319
-              }
-            ]
-          },
-          "current_state": {
             "date": "2026-12-23",
             "curve": [
               {
@@ -900,21 +855,66 @@
               }
             ]
           },
+          "current_state": {
+            "date": "2026-12-28",
+            "curve": [
+              {
+                "tenor_years": 1,
+                "rate_pct": 3.321
+              },
+              {
+                "tenor_years": 2,
+                "rate_pct": 3.537
+              },
+              {
+                "tenor_years": 3,
+                "rate_pct": 3.686
+              },
+              {
+                "tenor_years": 5,
+                "rate_pct": 4.014
+              },
+              {
+                "tenor_years": 7,
+                "rate_pct": 4.354
+              },
+              {
+                "tenor_years": 10,
+                "rate_pct": 4.711
+              },
+              {
+                "tenor_years": 15,
+                "rate_pct": 5.072
+              },
+              {
+                "tenor_years": 20,
+                "rate_pct": 5.253
+              },
+              {
+                "tenor_years": 25,
+                "rate_pct": 5.286
+              },
+              {
+                "tenor_years": 30,
+                "rate_pct": 5.405
+              }
+            ]
+          },
           "delta_bps": {
-            "1": -2.3,
-            "2": 0.0,
-            "3": 0.4,
-            "5": 3.2,
-            "7": 4.2,
-            "10": 4.9,
-            "15": 4.9,
-            "20": 4.7,
-            "25": 3.3,
-            "30": 4.0
+            "1": -2.0,
+            "2": 2.2,
+            "3": 3.6,
+            "5": 2.9,
+            "7": 5.4,
+            "10": 5.5,
+            "15": 4.8,
+            "20": 4.4,
+            "25": 3.8,
+            "30": 4.6
           },
           "transmission_channel": "Yield curve → new issuance/refinancing → portfolio average cost → interest charge over time.",
           "possible_impact": "Directional exposure may change if the move persists and reaches maturities that must be financed; no automatic budget amount is inferred from TEC10 alone.",
-          "curve_regime": "STEEPENING",
+          "curve_regime": "PARALLEL_UP",
           "confidence": "CROSSCHECKED",
           "what_requires_review": [
             "Persistence of the observed curve move.",
@@ -1061,7 +1061,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "21ea1e8ad9415a73688063d59b847cf6de68fcd55be092414ea96eb6fad3c4a3",
+          "3f76b10e691551fda7e4c8f80b5b16908f77b0981bd9d6f6e6561326c023448e",
           "OJO_ORGANISM_STATE_V1"
         ],
         "source_urls": [
@@ -1117,20 +1117,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "21ea1e8ad9415a73688063d59b847cf6de68fcd55be092414ea96eb6fad3c4a3",
+          "document_sha256": "3f76b10e691551fda7e4c8f80b5b16908f77b0981bd9d6f6e6561326c023448e",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "21ea1e8ad9415a73688063d59b847cf6de68fcd55be092414ea96eb6fad3c4a3",
+          "document_sha256": "3f76b10e691551fda7e4c8f80b5b16908f77b0981bd9d6f6e6561326c023448e",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/organism-state.json",
-        "sha256": "21ea1e8ad9415a73688063d59b847cf6de68fcd55be092414ea96eb6fad3c4a3",
-        "bytes": 432228,
+        "sha256": "3f76b10e691551fda7e4c8f80b5b16908f77b0981bd9d6f6e6561326c023448e",
+        "bytes": 432229,
         "schema": "OJO_ORGANISM_STATE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1146,7 +1146,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "63659fe89f8ea1737fff16713bbfa7a4321290877e311e859ba501da0dc44732",
+          "15ae579330e0f3f319cccff3b3c4e1d1f479a8a5efc534b406b894c27a0ca3a6",
           "OJO_FRANCE_DEBT_RATE_LIVE_V1"
         ],
         "source_urls": [
@@ -1202,20 +1202,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "63659fe89f8ea1737fff16713bbfa7a4321290877e311e859ba501da0dc44732",
+          "document_sha256": "15ae579330e0f3f319cccff3b3c4e1d1f479a8a5efc534b406b894c27a0ca3a6",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "63659fe89f8ea1737fff16713bbfa7a4321290877e311e859ba501da0dc44732",
+          "document_sha256": "15ae579330e0f3f319cccff3b3c4e1d1f479a8a5efc534b406b894c27a0ca3a6",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-live.json",
-        "sha256": "63659fe89f8ea1737fff16713bbfa7a4321290877e311e859ba501da0dc44732",
-        "bytes": 169641,
+        "sha256": "15ae579330e0f3f319cccff3b3c4e1d1f479a8a5efc534b406b894c27a0ca3a6",
+        "bytes": 171412,
         "schema": "OJO_FRANCE_DEBT_RATE_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1354,7 +1354,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "94f942b18594faf5d4fa492273dec39479bea5db49416857aeaed7c1e2c90285",
+          "a13936894fd2417d1a5094b9341b50c92299a20f5a4165571af9b272e52b2a6a",
           "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1"
         ],
         "source_urls": [
@@ -1410,19 +1410,19 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "94f942b18594faf5d4fa492273dec39479bea5db49416857aeaed7c1e2c90285",
+          "document_sha256": "a13936894fd2417d1a5094b9341b50c92299a20f5a4165571af9b272e52b2a6a",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "94f942b18594faf5d4fa492273dec39479bea5db49416857aeaed7c1e2c90285",
+          "document_sha256": "a13936894fd2417d1a5094b9341b50c92299a20f5a4165571af9b272e52b2a6a",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-debt-rate-evolution.json",
-        "sha256": "94f942b18594faf5d4fa492273dec39479bea5db49416857aeaed7c1e2c90285",
+        "sha256": "a13936894fd2417d1a5094b9341b50c92299a20f5a4165571af9b272e52b2a6a",
         "bytes": 433634,
         "schema": "OJO_LA_BETE_VIRTUOUS_EVOLUTION_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
@@ -1733,7 +1733,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "71957d91dcbdaf126865bbc65d4615494ea29f93b40910cde2dde38d8579b678",
+          "a09b1d87f9ce614dc7126e1e1f8782f3d083ae7e5bc24b76d7412a729346f774",
           "OJO_BUDGET_2027_LIVE_FEED_V1"
         ],
         "source_urls": [
@@ -1789,20 +1789,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "71957d91dcbdaf126865bbc65d4615494ea29f93b40910cde2dde38d8579b678",
+          "document_sha256": "a09b1d87f9ce614dc7126e1e1f8782f3d083ae7e5bc24b76d7412a729346f774",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "71957d91dcbdaf126865bbc65d4615494ea29f93b40910cde2dde38d8579b678",
+          "document_sha256": "a09b1d87f9ce614dc7126e1e1f8782f3d083ae7e5bc24b76d7412a729346f774",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/budget-2027-live.json",
-        "sha256": "71957d91dcbdaf126865bbc65d4615494ea29f93b40910cde2dde38d8579b678",
-        "bytes": 34069,
+        "sha256": "a09b1d87f9ce614dc7126e1e1f8782f3d083ae7e5bc24b76d7412a729346f774",
+        "bytes": 34050,
         "schema": "OJO_BUDGET_2027_LIVE_FEED_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -1941,7 +1941,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "a54689ba8a4a2d59ac3d99d6782dccf2dbc68f1757eeccbea0ec0c3aae454a9f",
+          "9478f1b14f3f80e1bf0254878dbd778bebd5528241b86ffd18883692bf4e40f8",
           "OJO_ENVIRONMENT_LIVE_V1"
         ],
         "source_urls": [
@@ -1997,20 +1997,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "a54689ba8a4a2d59ac3d99d6782dccf2dbc68f1757eeccbea0ec0c3aae454a9f",
+          "document_sha256": "9478f1b14f3f80e1bf0254878dbd778bebd5528241b86ffd18883692bf4e40f8",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "a54689ba8a4a2d59ac3d99d6782dccf2dbc68f1757eeccbea0ec0c3aae454a9f",
+          "document_sha256": "9478f1b14f3f80e1bf0254878dbd778bebd5528241b86ffd18883692bf4e40f8",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/environment-live.json",
-        "sha256": "a54689ba8a4a2d59ac3d99d6782dccf2dbc68f1757eeccbea0ec0c3aae454a9f",
-        "bytes": 509346,
+        "sha256": "9478f1b14f3f80e1bf0254878dbd778bebd5528241b86ffd18883692bf4e40f8",
+        "bytes": 501495,
         "schema": "OJO_ENVIRONMENT_LIVE_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -2148,7 +2148,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "e1803a3675a31b4b748ebd07eca16a0b4a8cde39d29641a041af6548dfb56e0d",
+          "35ffe0e4ba529912b42e372b5ec134f76a3bfd47c073c31d2b35569b8f7f9888",
           "OJO_FRANCE_ORGANISM_V1"
         ],
         "source_urls": [
@@ -2204,19 +2204,19 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e1803a3675a31b4b748ebd07eca16a0b4a8cde39d29641a041af6548dfb56e0d",
+          "document_sha256": "35ffe0e4ba529912b42e372b5ec134f76a3bfd47c073c31d2b35569b8f7f9888",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "e1803a3675a31b4b748ebd07eca16a0b4a8cde39d29641a041af6548dfb56e0d",
+          "document_sha256": "35ffe0e4ba529912b42e372b5ec134f76a3bfd47c073c31d2b35569b8f7f9888",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/france-organism.json",
-        "sha256": "e1803a3675a31b4b748ebd07eca16a0b4a8cde39d29641a041af6548dfb56e0d",
+        "sha256": "35ffe0e4ba529912b42e372b5ec134f76a3bfd47c073c31d2b35569b8f7f9888",
         "bytes": 15812,
         "schema": "OJO_FRANCE_ORGANISM_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
@@ -2356,7 +2356,7 @@
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "8931d17e8f44ab38c29f2da85af292888fffa178e8faaaf96bb558701d4b08df",
+          "8c54da2815a33caa7d98fec5c45c279d635bf3af288d93f95d8c9383f87b9290",
           "LA_BETE_TERRITORY_DISCOVERY_CANDIDATES_V1"
         ],
         "source_urls": [
@@ -2413,20 +2413,20 @@
       "patrimonial_analysis": {
         "trust_deep": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "8931d17e8f44ab38c29f2da85af292888fffa178e8faaaf96bb558701d4b08df",
+          "document_sha256": "8c54da2815a33caa7d98fec5c45c279d635bf3af288d93f95d8c9383f87b9290",
           "truth_verdict": false
         },
         "coherence_historical": {
           "execution": "NOT_EXECUTED_NO_MATCHING_RECEIPT",
-          "document_sha256": "8931d17e8f44ab38c29f2da85af292888fffa178e8faaaf96bb558701d4b08df",
+          "document_sha256": "8c54da2815a33caa7d98fec5c45c279d635bf3af288d93f95d8c9383f87b9290",
           "truth_verdict": false
         }
       },
       "object_refs": [],
       "object_meta": {
         "public_path": "data/la-bete-territory-discovery-candidates-v1.json",
-        "sha256": "8931d17e8f44ab38c29f2da85af292888fffa178e8faaaf96bb558701d4b08df",
-        "bytes": 1880374,
+        "sha256": "8c54da2815a33caa7d98fec5c45c279d635bf3af288d93f95d8c9383f87b9290",
+        "bytes": 1881750,
         "schema": "LA_BETE_TERRITORY_DISCOVERY_CANDIDATES_V1",
         "document_analysis_scope": "FULL_LOCAL_PUBLIC_DOCUMENT"
       },
@@ -3960,7 +3960,7 @@
           "source:BDF_TEC"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23"
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28"
         ]
       },
       "trust": {
@@ -4123,9 +4123,9 @@
           "commons:library:LI4578",
           "commons:library:LI7302",
           "commons:library:LI11426",
-          "heritage:merimee:PA00125342",
-          "heritage:merimee:PA00135266",
-          "heritage:merimee:PA00135265",
+          "heritage:merimee:PA00089888",
+          "heritage:merimee:PA00089904",
+          "heritage:merimee:PA00089935",
           "commons:library:LI5281",
           "commons:library:LI7148",
           "commons:library:LI1148",
@@ -4249,27 +4249,27 @@
           "commons:library:LI668",
           "commons:library:LI674",
           "commons:library:LI19231",
-          "heritage:merimee:PA00125507",
-          "heritage:merimee:PA00125508",
-          "heritage:merimee:PA00125509",
+          "heritage:merimee:PA00099685",
+          "heritage:merimee:PA00099716",
+          "heritage:merimee:PA00099731",
           "commons:library:LI11567",
           "commons:library:LI11447",
           "commons:library:LI11481",
           "heritage:merimee:PA00112095",
           "heritage:merimee:PA00112117",
-          "heritage:merimee:PA00112250",
+          "heritage:merimee:PA00112102",
           "commons:library:LI700",
           "commons:library:LI712",
           "commons:library:LI732",
-          "heritage:merimee:PA00125341",
-          "heritage:merimee:PA00125338",
-          "heritage:merimee:PA00125340",
+          "heritage:merimee:PA00089074",
+          "heritage:merimee:PA00089079",
+          "heritage:merimee:PA00089029",
           "commons:library:LI6876",
           "commons:library:LI6923",
           "commons:library:LI846",
-          "heritage:merimee:PA00132620",
-          "heritage:merimee:PA00132619",
-          "heritage:merimee:PA00125512",
+          "heritage:merimee:PA00099987",
+          "heritage:merimee:PA00099980",
+          "heritage:merimee:PA00099979",
           "commons:library:LI13163",
           "commons:library:LI13172",
           "commons:library:LI13183",
@@ -4286,32 +4286,32 @@
           "commons:library:LI14029",
           "commons:library:LI16512",
           "heritage:merimee:PA00116890",
-          "heritage:merimee:PA00116918",
-          "heritage:merimee:PA00116950",
+          "heritage:merimee:PA00116887",
+          "heritage:merimee:PA00116900",
           "commons:library:LI5155",
           "commons:library:LI5190",
           "commons:library:LI5488",
-          "heritage:merimee:PA00125429",
-          "heritage:merimee:PA00132694",
-          "heritage:merimee:PA00132770",
+          "heritage:merimee:PA00099289",
+          "heritage:merimee:PA00099335",
+          "heritage:merimee:PA00099364",
           "commons:library:LI18557",
           "commons:library:LI4713",
           "commons:library:LI18555",
-          "heritage:merimee:PA00125352",
-          "heritage:merimee:PA00132560",
-          "heritage:merimee:PA00125355",
+          "heritage:merimee:PA00096966",
+          "heritage:merimee:PA00096990",
+          "heritage:merimee:PA00097050",
           "commons:library:LI15900",
           "commons:library:LI15935",
           "commons:library:LI15941",
-          "heritage:merimee:PA00125387",
-          "heritage:merimee:PA00132596",
-          "heritage:merimee:PA00132600",
+          "heritage:merimee:PA00099071",
+          "heritage:merimee:PA00099080",
+          "heritage:merimee:PA00099090",
           "commons:library:LI1175",
           "commons:library:LI18958",
           "commons:library:LI1173",
-          "heritage:merimee:PA00125393",
-          "heritage:merimee:PA00125391",
-          "heritage:merimee:PA00132605",
+          "heritage:merimee:PA00099150",
+          "heritage:merimee:PA00099151",
+          "heritage:merimee:PA00099180",
           "commons:library:LI5518",
           "commons:library:LI1178",
           "commons:library:LI14655",
@@ -4720,9 +4720,9 @@
           "https://pop.culture.gouv.fr/notice/merimee/PA00083136",
           "https://pop.culture.gouv.fr/notice/merimee/PA00083141",
           "https://pop.culture.gouv.fr/notice/merimee/PA00083156",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125342",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00135266",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00135265",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089888",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089904",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089935",
           "https://pop.culture.gouv.fr/notice/merimee/PA00084628",
           "https://pop.culture.gouv.fr/notice/merimee/PA00084671",
           "https://pop.culture.gouv.fr/notice/merimee/PA00084734",
@@ -4783,18 +4783,18 @@
           "https://pop.culture.gouv.fr/notice/merimee/PA00096706",
           "https://pop.culture.gouv.fr/notice/merimee/PA00096764",
           "https://pop.culture.gouv.fr/notice/merimee/PA00096769",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125507",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125508",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125509",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099685",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099716",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099731",
           "https://pop.culture.gouv.fr/notice/merimee/PA00112095",
           "https://pop.culture.gouv.fr/notice/merimee/PA00112117",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00112250",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125341",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125338",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125340",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132620",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132619",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125512",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00112102",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089074",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089079",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089029",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099987",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099980",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099979",
           "https://pop.culture.gouv.fr/notice/merimee/PA00082321",
           "https://pop.culture.gouv.fr/notice/merimee/PA00082363",
           "https://pop.culture.gouv.fr/notice/merimee/PA00082373",
@@ -4802,20 +4802,20 @@
           "https://pop.culture.gouv.fr/notice/merimee/PA00132839",
           "https://pop.culture.gouv.fr/notice/merimee/PA00132846",
           "https://pop.culture.gouv.fr/notice/merimee/PA00116890",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00116918",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00116950",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125429",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132694",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132770",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125352",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132560",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125355",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125387",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132596",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132600",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125393",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125391",
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132605",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00116887",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00116900",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099289",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099335",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099364",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00096966",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00096990",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00097050",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099071",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099080",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099090",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099150",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099151",
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099180",
           "https://pop.culture.gouv.fr/notice/merimee/PA00125479",
           "https://pop.culture.gouv.fr/notice/merimee/PA00125481",
           "https://pop.culture.gouv.fr/notice/merimee/PA00132610",
@@ -5085,9 +5085,9 @@
         "commons:library:LI4578",
         "commons:library:LI7302",
         "commons:library:LI11426",
-        "heritage:merimee:PA00125342",
-        "heritage:merimee:PA00135266",
-        "heritage:merimee:PA00135265",
+        "heritage:merimee:PA00089888",
+        "heritage:merimee:PA00089904",
+        "heritage:merimee:PA00089935",
         "commons:library:LI5281",
         "commons:library:LI7148",
         "commons:library:LI1148",
@@ -5211,27 +5211,27 @@
         "commons:library:LI668",
         "commons:library:LI674",
         "commons:library:LI19231",
-        "heritage:merimee:PA00125507",
-        "heritage:merimee:PA00125508",
-        "heritage:merimee:PA00125509",
+        "heritage:merimee:PA00099685",
+        "heritage:merimee:PA00099716",
+        "heritage:merimee:PA00099731",
         "commons:library:LI11567",
         "commons:library:LI11447",
         "commons:library:LI11481",
         "heritage:merimee:PA00112095",
         "heritage:merimee:PA00112117",
-        "heritage:merimee:PA00112250",
+        "heritage:merimee:PA00112102",
         "commons:library:LI700",
         "commons:library:LI712",
         "commons:library:LI732",
-        "heritage:merimee:PA00125341",
-        "heritage:merimee:PA00125338",
-        "heritage:merimee:PA00125340",
+        "heritage:merimee:PA00089074",
+        "heritage:merimee:PA00089079",
+        "heritage:merimee:PA00089029",
         "commons:library:LI6876",
         "commons:library:LI6923",
         "commons:library:LI846",
-        "heritage:merimee:PA00132620",
-        "heritage:merimee:PA00132619",
-        "heritage:merimee:PA00125512",
+        "heritage:merimee:PA00099987",
+        "heritage:merimee:PA00099980",
+        "heritage:merimee:PA00099979",
         "commons:library:LI13163",
         "commons:library:LI13172",
         "commons:library:LI13183",
@@ -5248,32 +5248,32 @@
         "commons:library:LI14029",
         "commons:library:LI16512",
         "heritage:merimee:PA00116890",
-        "heritage:merimee:PA00116918",
-        "heritage:merimee:PA00116950",
+        "heritage:merimee:PA00116887",
+        "heritage:merimee:PA00116900",
         "commons:library:LI5155",
         "commons:library:LI5190",
         "commons:library:LI5488",
-        "heritage:merimee:PA00125429",
-        "heritage:merimee:PA00132694",
-        "heritage:merimee:PA00132770",
+        "heritage:merimee:PA00099289",
+        "heritage:merimee:PA00099335",
+        "heritage:merimee:PA00099364",
         "commons:library:LI18557",
         "commons:library:LI4713",
         "commons:library:LI18555",
-        "heritage:merimee:PA00125352",
-        "heritage:merimee:PA00132560",
-        "heritage:merimee:PA00125355",
+        "heritage:merimee:PA00096966",
+        "heritage:merimee:PA00096990",
+        "heritage:merimee:PA00097050",
         "commons:library:LI15900",
         "commons:library:LI15935",
         "commons:library:LI15941",
-        "heritage:merimee:PA00125387",
-        "heritage:merimee:PA00132596",
-        "heritage:merimee:PA00132600",
+        "heritage:merimee:PA00099071",
+        "heritage:merimee:PA00099080",
+        "heritage:merimee:PA00099090",
         "commons:library:LI1175",
         "commons:library:LI18958",
         "commons:library:LI1173",
-        "heritage:merimee:PA00125393",
-        "heritage:merimee:PA00125391",
-        "heritage:merimee:PA00132605",
+        "heritage:merimee:PA00099150",
+        "heritage:merimee:PA00099151",
+        "heritage:merimee:PA00099180",
         "commons:library:LI5518",
         "commons:library:LI1178",
         "commons:library:LI14655",
@@ -13991,7 +13991,7 @@
           "TEC_CURVE"
         ],
         "source_urls": [
-          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23"
+          "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28"
         ]
       },
       "trust": {
@@ -31894,20 +31894,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:19:heritage:merimee:PA00125507": {
-      "object_id": "territory:19:heritage:merimee:PA00125507",
+    "territory:19:heritage:merimee:PA00099685": {
+      "object_id": "territory:19:heritage:merimee:PA00099685",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Château de Bach",
+      "label": "Église Saint-Eutrope",
       "department_code": "19",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125507"
+          "heritage:merimee:PA00099685"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125507"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099685"
         ]
       },
       "trust": {
@@ -31963,20 +31963,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:19:heritage:merimee:PA00125508": {
-      "object_id": "territory:19:heritage:merimee:PA00125508",
+    "territory:19:heritage:merimee:PA00099716": {
+      "object_id": "territory:19:heritage:merimee:PA00099716",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Manoir de Seugnac",
+      "label": "Château de Sedières",
       "department_code": "19",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125508"
+          "heritage:merimee:PA00099716"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125508"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099716"
         ]
       },
       "trust": {
@@ -32032,20 +32032,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:19:heritage:merimee:PA00125509": {
-      "object_id": "territory:19:heritage:merimee:PA00125509",
+    "territory:19:heritage:merimee:PA00099731": {
+      "object_id": "territory:19:heritage:merimee:PA00099731",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Grange ovale du Montet",
+      "label": "Ancienne maison des Soeurs",
       "department_code": "19",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125509"
+          "heritage:merimee:PA00099731"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125509"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099731"
         ]
       },
       "trust": {
@@ -32967,20 +32967,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:21:heritage:merimee:PA00112117": {
-      "object_id": "territory:21:heritage:merimee:PA00112117",
+    "territory:21:heritage:merimee:PA00112102": {
+      "object_id": "territory:21:heritage:merimee:PA00112102",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Immeuble dépendant de l'ancien monastère des Chartreux",
+      "label": "Beffroi",
       "department_code": "21",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00112117"
+          "heritage:merimee:PA00112102"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00112117"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00112102"
         ]
       },
       "trust": {
@@ -33036,20 +33036,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:21:heritage:merimee:PA00112250": {
-      "object_id": "territory:21:heritage:merimee:PA00112250",
+    "territory:21:heritage:merimee:PA00112117": {
+      "object_id": "territory:21:heritage:merimee:PA00112117",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Bastion de Guise",
+      "label": "Immeuble dépendant de l'ancien monastère des Chartreux",
       "department_code": "21",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00112250"
+          "heritage:merimee:PA00112117"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00112250"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00112117"
         ]
       },
       "trust": {
@@ -33902,20 +33902,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:22:heritage:merimee:PA00125338": {
-      "object_id": "territory:22:heritage:merimee:PA00125338",
+    "territory:22:heritage:merimee:PA00089029": {
+      "object_id": "territory:22:heritage:merimee:PA00089029",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Ancienne prison",
+      "label": "Chapelle Notre-Dame de Darnouët",
       "department_code": "22",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125338"
+          "heritage:merimee:PA00089029"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125338"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089029"
         ]
       },
       "trust": {
@@ -33971,20 +33971,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:22:heritage:merimee:PA00125340": {
-      "object_id": "territory:22:heritage:merimee:PA00125340",
+    "territory:22:heritage:merimee:PA00089074": {
+      "object_id": "territory:22:heritage:merimee:PA00089074",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Viaduc de Souzain",
+      "label": "Ancien couvent des Dominicaines",
       "department_code": "22",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125340"
+          "heritage:merimee:PA00089074"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125340"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089074"
         ]
       },
       "trust": {
@@ -34040,20 +34040,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:22:heritage:merimee:PA00125341": {
-      "object_id": "territory:22:heritage:merimee:PA00125341",
+    "territory:22:heritage:merimee:PA00089079": {
+      "object_id": "territory:22:heritage:merimee:PA00089079",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Viaduc de Souzain (également sur commune de Plérin)",
+      "label": "Maison",
       "department_code": "22",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125341"
+          "heritage:merimee:PA00089079"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125341"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089079"
         ]
       },
       "trust": {
@@ -34905,20 +34905,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:23:heritage:merimee:PA00125512": {
-      "object_id": "territory:23:heritage:merimee:PA00125512",
+    "territory:23:heritage:merimee:PA00099979": {
+      "object_id": "territory:23:heritage:merimee:PA00099979",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Motte castrale du Creux-du-Renard, dit le Vieux Château",
+      "label": "Château de Chantemille",
       "department_code": "23",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125512"
+          "heritage:merimee:PA00099979"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125512"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099979"
         ]
       },
       "trust": {
@@ -34974,20 +34974,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:23:heritage:merimee:PA00132619": {
-      "object_id": "territory:23:heritage:merimee:PA00132619",
+    "territory:23:heritage:merimee:PA00099980": {
+      "object_id": "territory:23:heritage:merimee:PA00099980",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Manoir de Lavaud",
+      "label": "Domaine du château de la Chezotte",
       "department_code": "23",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132619"
+          "heritage:merimee:PA00099980"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132619"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099980"
         ]
       },
       "trust": {
@@ -35043,20 +35043,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:23:heritage:merimee:PA00132620": {
-      "object_id": "territory:23:heritage:merimee:PA00132620",
+    "territory:23:heritage:merimee:PA00099987": {
+      "object_id": "territory:23:heritage:merimee:PA00099987",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Église Saint-Sulpice",
+      "label": "Église Saint-Pierre et Saint-Paul",
       "department_code": "23",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132620"
+          "heritage:merimee:PA00099987"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132620"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099987"
         ]
       },
       "trust": {
@@ -37425,22 +37425,22 @@
       "object_meta": {},
       "what_would_raise_confidence": []
     },
-    "territory:25:nature:wikipedia:Q16744017": {
-      "object_id": "territory:25:nature:wikipedia:Q16744017",
+    "territory:25:nature:wikipedia:Q14623692": {
+      "object_id": "territory:25:nature:wikipedia:Q14623692",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Réserve naturelle régionale de la basse vallée de la Savoureuse",
+      "label": "Réserve naturelle nationale du lac de Remoray",
       "department_code": "25",
       "lane": "nature",
       "evidence_state": "UNVERIFIED_AUTODISCOVERY_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "nature:wikipedia:Q16744017",
-          "Q16744017",
+          "nature:wikipedia:Q14623692",
+          "Q14623692",
           "TEXT_EXPLICIT_DEPARTMENT_WITH_FRANCE_P17"
         ],
         "source_urls": [
-          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_r%C3%A9gionale_de_la_basse_vall%C3%A9e_de_la_Savoureuse"
+          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_du_lac_de_Remoray"
         ]
       },
       "trust": {
@@ -37496,22 +37496,22 @@
         "Obtenir une confirmation locale, humaine ou institutionnelle récente."
       ]
     },
-    "territory:25:nature:wikipedia:Q16882616": {
-      "object_id": "territory:25:nature:wikipedia:Q16882616",
+    "territory:25:nature:wikipedia:Q16744017": {
+      "object_id": "territory:25:nature:wikipedia:Q16744017",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Réserve naturelle régionale des tourbières de Frasne-Bouverans",
+      "label": "Réserve naturelle régionale de la basse vallée de la Savoureuse",
       "department_code": "25",
       "lane": "nature",
       "evidence_state": "UNVERIFIED_AUTODISCOVERY_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "nature:wikipedia:Q16882616",
-          "Q16882616",
+          "nature:wikipedia:Q16744017",
+          "Q16744017",
           "TEXT_EXPLICIT_DEPARTMENT_WITH_FRANCE_P17"
         ],
         "source_urls": [
-          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_r%C3%A9gionale_des_tourbi%C3%A8res_de_Frasne-Bouverans"
+          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_r%C3%A9gionale_de_la_basse_vall%C3%A9e_de_la_Savoureuse"
         ]
       },
       "trust": {
@@ -37845,6 +37845,75 @@
         "Ajouter un recoupement indépendant."
       ]
     },
+    "territory:26:heritage:merimee:PA00116887": {
+      "object_id": "territory:26:heritage:merimee:PA00116887",
+      "kind": "TERRITORY_CANDIDATE",
+      "label": "église Saint-Étienne",
+      "department_code": "26",
+      "lane": "heritage",
+      "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
+      "proofgraph": {
+        "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
+        "proof_refs": [
+          "heritage:merimee:PA00116887"
+        ],
+        "source_urls": [
+          "https://pop.culture.gouv.fr/notice/merimee/PA00116887"
+        ]
+      },
+      "trust": {
+        "index": 79,
+        "label": "SOLIDE",
+        "components": {
+          "source_quality": 92,
+          "provenance": 80,
+          "coherence": 82,
+          "crosscheck": 55,
+          "media_structure": null
+        },
+        "reasons": {
+          "provenance": [
+            "identifiant stable",
+            "source ou URL",
+            "producteur / éditeur",
+            "date / millésime"
+          ],
+          "coherence": [
+            "Objet issu d'une source officielle mais représentativité à interpréter séparément."
+          ],
+          "crosscheck": [
+            "Une seule référence principale est reliée."
+          ],
+          "media_structure": []
+        }
+      },
+      "coherence": {
+        "score": 82,
+        "reasons": [
+          "Objet issu d'une source officielle mais représentativité à interpréter séparément."
+        ],
+        "contradictions": []
+      },
+      "smca": {
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "deep_smca": "NOT_APPLICABLE",
+        "authenticity_verdict": false,
+        "reasons": []
+      },
+      "uscrc": {
+        "status": "COMPATIBILITY_PROFILE_NOT_CERTIFICATE",
+        "engine_binding": "USCRC_PRE_EVENT_PATTERN_CORE_V1_READ_ONLY_CONTEXT",
+        "reliability_index": 79,
+        "certificate_issued": false
+      },
+      "patrimonial_analysis": {},
+      "object_refs": [],
+      "object_meta": {},
+      "what_would_raise_confidence": [
+        "Ajouter un recoupement indépendant."
+      ]
+    },
     "territory:26:heritage:merimee:PA00116890": {
       "object_id": "territory:26:heritage:merimee:PA00116890",
       "kind": "TERRITORY_CANDIDATE",
@@ -37914,89 +37983,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:26:heritage:merimee:PA00116918": {
-      "object_id": "territory:26:heritage:merimee:PA00116918",
+    "territory:26:heritage:merimee:PA00116900": {
+      "object_id": "territory:26:heritage:merimee:PA00116900",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Château de Genas",
+      "label": "Maison située au Sud de l'église (ancienne chapelle des Ursulines)",
       "department_code": "26",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00116918"
+          "heritage:merimee:PA00116900"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00116918"
-        ]
-      },
-      "trust": {
-        "index": 79,
-        "label": "SOLIDE",
-        "components": {
-          "source_quality": 92,
-          "provenance": 80,
-          "coherence": 82,
-          "crosscheck": 55,
-          "media_structure": null
-        },
-        "reasons": {
-          "provenance": [
-            "identifiant stable",
-            "source ou URL",
-            "producteur / éditeur",
-            "date / millésime"
-          ],
-          "coherence": [
-            "Objet issu d'une source officielle mais représentativité à interpréter séparément."
-          ],
-          "crosscheck": [
-            "Une seule référence principale est reliée."
-          ],
-          "media_structure": []
-        }
-      },
-      "coherence": {
-        "score": 82,
-        "reasons": [
-          "Objet issu d'une source officielle mais représentativité à interpréter séparément."
-        ],
-        "contradictions": []
-      },
-      "smca": {
-        "status": "NOT_APPLICABLE",
-        "score": null,
-        "deep_smca": "NOT_APPLICABLE",
-        "authenticity_verdict": false,
-        "reasons": []
-      },
-      "uscrc": {
-        "status": "COMPATIBILITY_PROFILE_NOT_CERTIFICATE",
-        "engine_binding": "USCRC_PRE_EVENT_PATTERN_CORE_V1_READ_ONLY_CONTEXT",
-        "reliability_index": 79,
-        "certificate_issued": false
-      },
-      "patrimonial_analysis": {},
-      "object_refs": [],
-      "object_meta": {},
-      "what_would_raise_confidence": [
-        "Ajouter un recoupement indépendant."
-      ]
-    },
-    "territory:26:heritage:merimee:PA00116950": {
-      "object_id": "territory:26:heritage:merimee:PA00116950",
-      "kind": "TERRITORY_CANDIDATE",
-      "label": "Chapelle du Val-des-Nymphes (ruines de la)",
-      "department_code": "26",
-      "lane": "heritage",
-      "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
-      "proofgraph": {
-        "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
-        "proof_refs": [
-          "heritage:merimee:PA00116950"
-        ],
-        "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00116950"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00116900"
         ]
       },
       "trust": {
@@ -38849,20 +38849,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:27:heritage:merimee:PA00125429": {
-      "object_id": "territory:27:heritage:merimee:PA00125429",
+    "territory:27:heritage:merimee:PA00099289": {
+      "object_id": "territory:27:heritage:merimee:PA00099289",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Quai antique",
+      "label": "Chapelle du cimetière",
       "department_code": "27",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125429"
+          "heritage:merimee:PA00099289"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125429"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099289"
         ]
       },
       "trust": {
@@ -38918,20 +38918,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:27:heritage:merimee:PA00132694": {
-      "object_id": "territory:27:heritage:merimee:PA00132694",
+    "territory:27:heritage:merimee:PA00099335": {
+      "object_id": "territory:27:heritage:merimee:PA00099335",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Manoir du Vièvre",
+      "label": "Immeuble",
       "department_code": "27",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132694"
+          "heritage:merimee:PA00099335"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132694"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099335"
         ]
       },
       "trust": {
@@ -38987,20 +38987,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:27:heritage:merimee:PA00132770": {
-      "object_id": "territory:27:heritage:merimee:PA00132770",
+    "territory:27:heritage:merimee:PA00099364": {
+      "object_id": "territory:27:heritage:merimee:PA00099364",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Domaine de Chennebrun",
+      "label": "Église",
       "department_code": "27",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132770"
+          "heritage:merimee:PA00099364"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132770"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099364"
         ]
       },
       "trust": {
@@ -39853,20 +39853,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:28:heritage:merimee:PA00125352": {
-      "object_id": "territory:28:heritage:merimee:PA00125352",
+    "territory:28:heritage:merimee:PA00096966": {
+      "object_id": "territory:28:heritage:merimee:PA00096966",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Eolienne",
+      "label": "Moulin à vent Richard, dit aussi de Saint-Thomas",
       "department_code": "28",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125352"
+          "heritage:merimee:PA00096966"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125352"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00096966"
         ]
       },
       "trust": {
@@ -39922,20 +39922,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:28:heritage:merimee:PA00125355": {
-      "object_id": "territory:28:heritage:merimee:PA00125355",
+    "territory:28:heritage:merimee:PA00096990": {
+      "object_id": "territory:28:heritage:merimee:PA00096990",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Pont de la Bellassière",
+      "label": "Tunnel",
       "department_code": "28",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125355"
+          "heritage:merimee:PA00096990"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125355"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00096990"
         ]
       },
       "trust": {
@@ -39991,20 +39991,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:28:heritage:merimee:PA00132560": {
-      "object_id": "territory:28:heritage:merimee:PA00132560",
+    "territory:28:heritage:merimee:PA00097050": {
+      "object_id": "territory:28:heritage:merimee:PA00097050",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Hôtel des Postes",
+      "label": "Immeuble",
       "department_code": "28",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132560"
+          "heritage:merimee:PA00097050"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132560"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00097050"
         ]
       },
       "trust": {
@@ -40786,20 +40786,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:29:heritage:merimee:PA00125342": {
-      "object_id": "territory:29:heritage:merimee:PA00125342",
+    "territory:29:heritage:merimee:PA00089888": {
+      "object_id": "territory:29:heritage:merimee:PA00089888",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Maison dite le Marquisat",
+      "label": "Église Saint-Derrien",
       "department_code": "29",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125342"
+          "heritage:merimee:PA00089888"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125342"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089888"
         ]
       },
       "trust": {
@@ -40855,20 +40855,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:29:heritage:merimee:PA00135265": {
-      "object_id": "territory:29:heritage:merimee:PA00135265",
+    "territory:29:heritage:merimee:PA00089904": {
+      "object_id": "territory:29:heritage:merimee:PA00089904",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Ancienne tannerie de Mestual",
+      "label": "Chapelle Sainte-Anne",
       "department_code": "29",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00135265"
+          "heritage:merimee:PA00089904"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00135265"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089904"
         ]
       },
       "trust": {
@@ -40924,20 +40924,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:29:heritage:merimee:PA00135266": {
-      "object_id": "territory:29:heritage:merimee:PA00135266",
+    "territory:29:heritage:merimee:PA00089935": {
+      "object_id": "territory:29:heritage:merimee:PA00089935",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Maison Kerautem, dite manoir de Lesenor",
+      "label": "Maison",
       "department_code": "29",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00135266"
+          "heritage:merimee:PA00089935"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00135266"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00089935"
         ]
       },
       "trust": {
@@ -41441,22 +41441,22 @@
         "Obtenir une confirmation locale, humaine ou institutionnelle récente."
       ]
     },
-    "territory:29:nature:wikipedia:Q16736002": {
-      "object_id": "territory:29:nature:wikipedia:Q16736002",
+    "territory:29:nature:wikipedia:Q2385242": {
+      "object_id": "territory:29:nature:wikipedia:Q2385242",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Réserve naturelle régionale des landes et tourbières du Cragou et du Vergam",
+      "label": "Réserve naturelle nationale d'Iroise",
       "department_code": "29",
       "lane": "nature",
       "evidence_state": "UNVERIFIED_AUTODISCOVERY_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "nature:wikipedia:Q16736002",
-          "Q16736002",
+          "nature:wikipedia:Q2385242",
+          "Q2385242",
           "P131_PATH_TO_DEPARTMENT"
         ],
         "source_urls": [
-          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_r%C3%A9gionale_des_landes_et_tourbi%C3%A8res_du_Cragou_et_du_Vergam"
+          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_d%27Iroise"
         ]
       },
       "trust": {
@@ -41512,22 +41512,22 @@
         "Obtenir une confirmation locale, humaine ou institutionnelle récente."
       ]
     },
-    "territory:29:nature:wikipedia:Q2385242": {
-      "object_id": "territory:29:nature:wikipedia:Q2385242",
+    "territory:29:nature:wikipedia:Q3457519": {
+      "object_id": "territory:29:nature:wikipedia:Q3457519",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Réserve naturelle nationale d'Iroise",
+      "label": "Réserve naturelle nationale du Venec",
       "department_code": "29",
       "lane": "nature",
       "evidence_state": "UNVERIFIED_AUTODISCOVERY_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "nature:wikipedia:Q2385242",
-          "Q2385242",
+          "nature:wikipedia:Q3457519",
+          "Q3457519",
           "P131_PATH_TO_DEPARTMENT"
         ],
         "source_urls": [
-          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_d%27Iroise"
+          "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_du_Venec"
         ]
       },
       "trust": {
@@ -41790,20 +41790,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2A:heritage:merimee:PA00125387": {
-      "object_id": "territory:2A:heritage:merimee:PA00125387",
+    "territory:2A:heritage:merimee:PA00099071": {
+      "object_id": "territory:2A:heritage:merimee:PA00099071",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Couvent Saint-François-d'Istria",
+      "label": "Palais Fesch",
       "department_code": "2A",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125387"
+          "heritage:merimee:PA00099071"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125387"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099071"
         ]
       },
       "trust": {
@@ -41859,20 +41859,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2A:heritage:merimee:PA00132596": {
-      "object_id": "territory:2A:heritage:merimee:PA00132596",
+    "territory:2A:heritage:merimee:PA00099080": {
+      "object_id": "territory:2A:heritage:merimee:PA00099080",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Ancienne église Saint-Barthélémy ou San Bartolomeo ou San Bartulumeu",
+      "label": "Cimetières militaires et stèle commémorative",
       "department_code": "2A",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132596"
+          "heritage:merimee:PA00099080"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132596"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099080"
         ]
       },
       "trust": {
@@ -41928,20 +41928,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2A:heritage:merimee:PA00132600": {
-      "object_id": "territory:2A:heritage:merimee:PA00132600",
+    "territory:2A:heritage:merimee:PA00099090": {
+      "object_id": "territory:2A:heritage:merimee:PA00099090",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Escalier du roi d'Aragon",
+      "label": "Pont de Zaglia",
       "department_code": "2A",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132600"
+          "heritage:merimee:PA00099090"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132600"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099090"
         ]
       },
       "trust": {
@@ -42794,20 +42794,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2B:heritage:merimee:PA00125391": {
-      "object_id": "territory:2B:heritage:merimee:PA00125391",
+    "territory:2B:heritage:merimee:PA00099150": {
+      "object_id": "territory:2B:heritage:merimee:PA00099150",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Tour de Farinole",
+      "label": "Fort Matra",
       "department_code": "2B",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125391"
+          "heritage:merimee:PA00099150"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125391"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099150"
         ]
       },
       "trust": {
@@ -42863,20 +42863,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2B:heritage:merimee:PA00125393": {
-      "object_id": "territory:2B:heritage:merimee:PA00125393",
+    "territory:2B:heritage:merimee:PA00099151": {
+      "object_id": "territory:2B:heritage:merimee:PA00099151",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Église Saint-André",
+      "label": "Vestiges de la nécropole préromaine et villa romaine",
       "department_code": "2B",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00125393"
+          "heritage:merimee:PA00099151"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00125393"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099151"
         ]
       },
       "trust": {
@@ -42932,20 +42932,20 @@
         "Ajouter un recoupement indépendant."
       ]
     },
-    "territory:2B:heritage:merimee:PA00132605": {
-      "object_id": "territory:2B:heritage:merimee:PA00132605",
+    "territory:2B:heritage:merimee:PA00099180": {
+      "object_id": "territory:2B:heritage:merimee:PA00099180",
       "kind": "TERRITORY_CANDIDATE",
-      "label": "Tour de Galeria ou de Calcinaggia ou Calcinaghja",
+      "label": "Ruines de l'ancienne chapelle Sainte-Marie",
       "department_code": "2B",
       "lane": "heritage",
       "evidence_state": "OFFICIAL_DATASET_CANDIDATE",
       "proofgraph": {
         "spine_schema": "SUPRA_PROOFGRAPH_PUBLIC_PROJECTION_V1",
         "proof_refs": [
-          "heritage:merimee:PA00132605"
+          "heritage:merimee:PA00099180"
         ],
         "source_urls": [
-          "https://pop.culture.gouv.fr/notice/merimee/PA00132605"
+          "https://pop.culture.gouv.fr/notice/merimee/PA00099180"
         ]
       },
       "trust": {
