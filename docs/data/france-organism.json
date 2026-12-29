@@ -1,7 +1,7 @@
 {
   "schema": "OJO_FRANCE_ORGANISM_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-29T23:04:15Z",
+  "updated_at": "2026-12-29T23:17:19Z",
   "identity": {
     "name": "France",
     "type": "DISTRIBUTED_TERRITORIAL_ORGANISM",
@@ -453,22 +453,32 @@
       "stage": "PATTERN_LIBRARY",
       "samples": 672,
       "max_memory": 672,
-      "motifs": [],
+      "motifs": [
+        {
+          "id": "PERSISTENT_DRIVER",
+          "label": "Conducteur persistant",
+          "status": "ACTIVE",
+          "evidence": [
+            "logistics"
+          ],
+          "meaning": "Le même domaine domine quatre états consécutifs."
+        }
+      ],
       "early_warning": {
         "status": "NO_GENERIC_WARNING",
         "samples": 672,
-        "variance_recent": 9.1e-05,
-        "variance_previous": 0.000158,
-        "lag1_autocorr_recent": 0.245,
-        "slope_recent": 0.000664,
+        "variance_recent": 8.6e-05,
+        "variance_previous": 0.000155,
+        "lag1_autocorr_recent": 0.3685,
+        "slope_recent": 0.000871,
         "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
       },
       "prediction": {
         "status": "EXPLORATORY",
         "samples": 672,
-        "next": 0.1574,
-        "horizon_4": 0.1544,
-        "band": 0.0231,
+        "next": 0.1539,
+        "horizon_4": 0.1501,
+        "band": 0.023,
         "note": "Projection de dynamique du score visuel, pas une prévision économique."
       },
       "regime_transitions": [
@@ -511,13 +521,13 @@
     }
   },
   "environment": {
-    "sequence": 1154,
+    "sequence": 1155,
     "summary": {
       "sources": 8,
       "healthy": 8,
       "errors": 0,
       "current_events": 355,
-      "new_events": 105
+      "new_events": 107
     },
     "note": "External events remain signals until a territorial transmission path is resolved."
   },
