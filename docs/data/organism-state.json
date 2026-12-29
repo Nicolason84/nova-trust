@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-29T17:04:32Z",
+  "updated_at": "2026-12-29T17:17:17Z",
   "source_sequences": {
-    "budget": 1132,
-    "environment": 1130,
-    "combined": "1132:1130"
+    "budget": 1133,
+    "environment": 1131,
+    "combined": "1133:1131"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-12-29T17:04:32Z",
-    "strain": 0.1745,
+    "ts": "2026-12-29T17:17:17Z",
+    "strain": 0.176,
     "vigilance": 0.3737,
-    "asymmetry": 0.1591,
+    "asymmetry": 0.1582,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.0392,
+      "energy": 0.05,
       "finance": 0.0075,
       "logistics": 0.3737,
       "climate": 0.0,
@@ -31,33 +31,43 @@
     "top_arm": "logistics",
     "heart_rate_visual": 66,
     "respiration_visual": 11.8,
-    "contraction": 0.246,
+    "contraction": 0.247,
     "luminance": 0.816,
     "sensor_health": 1.0,
     "blindness": 0.0,
     "active_arms": 2,
-    "source_seq": "1132:1130"
+    "source_seq": "1133:1131"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
     "samples": 672,
     "max_memory": 672,
-    "motifs": [],
+    "motifs": [
+      {
+        "id": "PERSISTENT_DRIVER",
+        "label": "Conducteur persistant",
+        "status": "ACTIVE",
+        "evidence": [
+          "logistics"
+        ],
+        "meaning": "Le même domaine domine quatre états consécutifs."
+      }
+    ],
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 0.000129,
-      "variance_previous": 0.000214,
-      "lag1_autocorr_recent": 0.0982,
-      "slope_recent": -0.001346,
+      "variance_recent": 3.6e-05,
+      "variance_previous": 0.000247,
+      "lag1_autocorr_recent": 0.6864,
+      "slope_recent": 0.001999,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1704,
-      "horizon_4": 0.1697,
-      "band": 0.0369,
+      "next": 0.1722,
+      "horizon_4": 0.171,
+      "band": 0.0323,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
@@ -105,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-11-17T11:32:57Z",
-      "strain": 0.1577,
-      "vigilance": 0.3667,
-      "asymmetry": 0.1315,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.3667,
-        "energy": 0.0895,
-        "finance": 0.0147,
-        "logistics": 0.1637,
-        "climate": 0.0,
-        "health": 0.0435,
-        "geopolitics": 0.0542
-      },
-      "regime": "CALM",
-      "top_arm": "budget",
-      "heart_rate_visual": 64,
-      "respiration_visual": 11.5,
-      "contraction": 0.234,
-      "luminance": 0.824,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "461:459"
-    },
     {
       "ts": "2026-11-17T11:47:52Z",
       "strain": 0.1591,
@@ -17576,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 2,
       "source_seq": "1132:1130"
+    },
+    {
+      "ts": "2026-12-29T17:17:17Z",
+      "strain": 0.176,
+      "vigilance": 0.3737,
+      "asymmetry": 0.1582,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.05,
+        "finance": 0.0075,
+        "logistics": 0.3737,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.049
+      },
+      "regime": "CALM",
+      "top_arm": "logistics",
+      "heart_rate_visual": 66,
+      "respiration_visual": 11.8,
+      "contraction": 0.247,
+      "luminance": 0.816,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 2,
+      "source_seq": "1133:1131"
     }
   ]
 }
