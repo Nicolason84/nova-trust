@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-30T07:33:06Z",
+  "updated_at": "2026-12-30T07:47:28Z",
   "source_sequences": {
-    "budget": 1189,
-    "environment": 1187,
-    "combined": "1189:1187"
+    "budget": 1190,
+    "environment": 1188,
+    "combined": "1190:1188"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-12-30T07:33:06Z",
-    "strain": 0.1559,
+    "ts": "2026-12-30T07:47:28Z",
+    "strain": 0.1474,
     "vigilance": 0.3667,
-    "asymmetry": 0.1324,
+    "asymmetry": 0.136,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.0924,
+      "energy": 0.0311,
       "finance": 0.0075,
       "logistics": 0.1572,
       "climate": 0.0,
@@ -30,13 +30,13 @@
     "regime": "CALM",
     "top_arm": "budget",
     "heart_rate_visual": 64,
-    "respiration_visual": 11.5,
-    "contraction": 0.232,
-    "luminance": 0.825,
+    "respiration_visual": 11.4,
+    "contraction": 0.226,
+    "luminance": 0.829,
     "sensor_health": 1.0,
     "blindness": 0.0,
     "active_arms": 1,
-    "source_seq": "1189:1187"
+    "source_seq": "1190:1188"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,18 +56,18 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 9.8e-05,
-      "variance_previous": 0.000438,
-      "lag1_autocorr_recent": -0.435,
-      "slope_recent": 0.001368,
+      "variance_recent": 0.000132,
+      "variance_previous": 0.000431,
+      "lag1_autocorr_recent": -0.1415,
+      "slope_recent": -0.000861,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1673,
-      "horizon_4": 0.1696,
-      "band": 0.0357,
+      "next": 0.16,
+      "horizon_4": 0.1605,
+      "band": 0.0359,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-11-18T02:22:46Z",
-      "strain": 0.1181,
-      "vigilance": 0.32,
-      "asymmetry": 0.1059,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.1833,
-        "energy": 0.022,
-        "finance": 0.0135,
-        "logistics": 0.1743,
-        "climate": 0.0,
-        "health": 0.0435,
-        "geopolitics": 0.0533
-      },
-      "regime": "CALM",
-      "top_arm": "macro",
-      "heart_rate_visual": 61,
-      "respiration_visual": 10.8,
-      "contraction": 0.205,
-      "luminance": 0.843,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 0,
-      "source_seq": "518:516"
-    },
     {
       "ts": "2026-11-18T02:33:14Z",
       "strain": 0.117,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 1,
       "source_seq": "1189:1187"
+    },
+    {
+      "ts": "2026-12-30T07:47:28Z",
+      "strain": 0.1474,
+      "vigilance": 0.3667,
+      "asymmetry": 0.136,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.0311,
+        "finance": 0.0075,
+        "logistics": 0.1572,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.049
+      },
+      "regime": "CALM",
+      "top_arm": "budget",
+      "heart_rate_visual": 64,
+      "respiration_visual": 11.4,
+      "contraction": 0.226,
+      "luminance": 0.829,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 1,
+      "source_seq": "1190:1188"
     }
   ]
 }
