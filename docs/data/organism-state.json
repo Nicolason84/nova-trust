@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2026-12-31T17:33:23Z",
+  "updated_at": "2026-12-31T17:47:36Z",
   "source_sequences": {
-    "budget": 1324,
-    "environment": 1322,
-    "combined": "1324:1322"
+    "budget": 1325,
+    "environment": 1323,
+    "combined": "1325:1323"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2026-12-31T17:33:23Z",
-    "strain": 0.123,
+    "ts": "2026-12-31T17:47:36Z",
+    "strain": 0.117,
     "vigilance": 0.32,
-    "asymmetry": 0.1018,
+    "asymmetry": 0.104,
     "arms": {
       "macro": 0.32,
       "budget": 0.1833,
-      "energy": 0.0812,
+      "energy": 0.0388,
       "finance": 0.0075,
       "logistics": 0.1554,
       "climate": 0.0,
@@ -31,12 +31,12 @@
     "top_arm": "macro",
     "heart_rate_visual": 61,
     "respiration_visual": 10.8,
-    "contraction": 0.209,
-    "luminance": 0.833,
-    "sensor_health": 0.9333,
-    "blindness": 0.0667,
+    "contraction": 0.204,
+    "luminance": 0.844,
+    "sensor_health": 1.0,
+    "blindness": 0.0,
     "active_arms": 0,
-    "source_seq": "1324:1322"
+    "source_seq": "1325:1323"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -46,18 +46,18 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 0.000447,
-      "variance_previous": 0.000193,
-      "lag1_autocorr_recent": -0.1627,
-      "slope_recent": -0.002625,
+      "variance_recent": 0.000524,
+      "variance_previous": 0.000178,
+      "lag1_autocorr_recent": 0.0152,
+      "slope_recent": -0.004224,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1362,
-      "horizon_4": 0.1305,
-      "band": 0.0435,
+      "next": 0.1279,
+      "horizon_4": 0.1193,
+      "band": 0.0433,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
@@ -84,7 +84,7 @@
     ]
   },
   "control_readiness": {
-    "sensor_coverage": 0.9333,
+    "sensor_coverage": 1.0,
     "mathematical_observability": "UNPROVEN",
     "dynamic_edges_validated": 0,
     "actuators_validated": 0,
@@ -105,32 +105,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-11-28T17:32:49Z",
-      "strain": 0.1738,
-      "vigilance": 0.3667,
-      "asymmetry": 0.1432,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.3667,
-        "energy": 0.0961,
-        "finance": 0.0099,
-        "logistics": 0.2981,
-        "climate": 0.0,
-        "health": 0.0435,
-        "geopolitics": 0.0507
-      },
-      "regime": "CALM",
-      "top_arm": "budget",
-      "heart_rate_visual": 66,
-      "respiration_visual": 11.7,
-      "contraction": 0.245,
-      "luminance": 0.817,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "653:651"
-    },
     {
       "ts": "2026-11-28T17:47:15Z",
       "strain": 0.1673,
@@ -17576,6 +17550,32 @@
       "blindness": 0.0667,
       "active_arms": 0,
       "source_seq": "1324:1322"
+    },
+    {
+      "ts": "2026-12-31T17:47:36Z",
+      "strain": 0.117,
+      "vigilance": 0.32,
+      "asymmetry": 0.104,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.1833,
+        "energy": 0.0388,
+        "finance": 0.0075,
+        "logistics": 0.1554,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.049
+      },
+      "regime": "CALM",
+      "top_arm": "macro",
+      "heart_rate_visual": 61,
+      "respiration_visual": 10.8,
+      "contraction": 0.204,
+      "luminance": 0.844,
+      "sensor_health": 1.0,
+      "blindness": 0.0,
+      "active_arms": 0,
+      "source_seq": "1325:1323"
     }
   ]
 }
