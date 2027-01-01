@@ -1,11 +1,11 @@
 {
   "schema": "OJO_ORGANISM_STATE_V1",
   "version": "2026-09-21",
-  "updated_at": "2027-01-01T17:03:52Z",
+  "updated_at": "2027-01-01T17:17:57Z",
   "source_sequences": {
-    "budget": 1417,
-    "environment": 1415,
-    "combined": "1417:1415"
+    "budget": 1418,
+    "environment": 1416,
+    "combined": "1418:1416"
   },
   "animal": {
     "species": "BIOMIMETIC_CEPHALOPOD",
@@ -13,14 +13,14 @@
     "metaphor": "Distributed nervous system; eight domain arms; mantle = whole-system state; skin = confidence/stress."
   },
   "state": {
-    "ts": "2027-01-01T17:03:52Z",
-    "strain": 0.157,
+    "ts": "2027-01-01T17:17:57Z",
+    "strain": 0.1556,
     "vigilance": 0.3667,
-    "asymmetry": 0.132,
+    "asymmetry": 0.1323,
     "arms": {
       "macro": 0.32,
       "budget": 0.3667,
-      "energy": 0.103,
+      "energy": 0.093,
       "finance": 0.0075,
       "logistics": 0.154,
       "climate": 0.0,
@@ -31,12 +31,12 @@
     "top_arm": "budget",
     "heart_rate_visual": 64,
     "respiration_visual": 11.5,
-    "contraction": 0.233,
-    "luminance": 0.825,
-    "sensor_health": 1.0,
-    "blindness": 0.0,
+    "contraction": 0.232,
+    "luminance": 0.817,
+    "sensor_health": 0.9333,
+    "blindness": 0.0667,
     "active_arms": 1,
-    "source_seq": "1417:1415"
+    "source_seq": "1418:1416"
   },
   "learning": {
     "stage": "PATTERN_LIBRARY",
@@ -56,18 +56,18 @@
     "early_warning": {
       "status": "NO_GENERIC_WARNING",
       "samples": 672,
-      "variance_recent": 3.9e-05,
-      "variance_previous": 0.000155,
-      "lag1_autocorr_recent": 0.6122,
-      "slope_recent": 0.001957,
+      "variance_recent": 3.8e-05,
+      "variance_previous": 0.000156,
+      "lag1_autocorr_recent": 0.6086,
+      "slope_recent": 0.001881,
       "note": "Signal générique exploratoire seulement; variance/autocorrélation ne suffisent pas à prédire une transition."
     },
     "prediction": {
       "status": "EXPLORATORY",
       "samples": 672,
-      "next": 0.1557,
-      "horizon_4": 0.1548,
-      "band": 0.0235,
+      "next": 0.1558,
+      "horizon_4": 0.1557,
+      "band": 0.0221,
       "note": "Projection de dynamique du score visuel, pas une prévision économique."
     },
     "regime_transitions": [
@@ -94,7 +94,7 @@
     ]
   },
   "control_readiness": {
-    "sensor_coverage": 1.0,
+    "sensor_coverage": 0.9333,
     "mathematical_observability": "UNPROVEN",
     "dynamic_edges_validated": 0,
     "actuators_validated": 0,
@@ -115,32 +115,6 @@
     "political_recommendation": "NONE"
   },
   "history": [
-    {
-      "ts": "2026-11-29T17:03:58Z",
-      "strain": 0.1691,
-      "vigilance": 0.3667,
-      "asymmetry": 0.1452,
-      "arms": {
-        "macro": 0.32,
-        "budget": 0.3667,
-        "energy": 0.0624,
-        "finance": 0.0099,
-        "logistics": 0.2984,
-        "climate": 0.0,
-        "health": 0.0435,
-        "geopolitics": 0.0507
-      },
-      "regime": "CALM",
-      "top_arm": "budget",
-      "heart_rate_visual": 65,
-      "respiration_visual": 11.6,
-      "contraction": 0.242,
-      "luminance": 0.819,
-      "sensor_health": 1.0,
-      "blindness": 0.0,
-      "active_arms": 1,
-      "source_seq": "746:744"
-    },
     {
       "ts": "2026-11-29T17:17:27Z",
       "strain": 0.1769,
@@ -17586,6 +17560,32 @@
       "blindness": 0.0,
       "active_arms": 1,
       "source_seq": "1417:1415"
+    },
+    {
+      "ts": "2027-01-01T17:17:57Z",
+      "strain": 0.1556,
+      "vigilance": 0.3667,
+      "asymmetry": 0.1323,
+      "arms": {
+        "macro": 0.32,
+        "budget": 0.3667,
+        "energy": 0.093,
+        "finance": 0.0075,
+        "logistics": 0.154,
+        "climate": 0.0,
+        "health": 0.0435,
+        "geopolitics": 0.049
+      },
+      "regime": "CALM",
+      "top_arm": "budget",
+      "heart_rate_visual": 64,
+      "respiration_visual": 11.5,
+      "contraction": 0.232,
+      "luminance": 0.817,
+      "sensor_health": 0.9333,
+      "blindness": 0.0667,
+      "active_arms": 1,
+      "source_seq": "1418:1416"
     }
   ]
 }
